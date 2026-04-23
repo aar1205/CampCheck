@@ -26,7 +26,7 @@ export default async function SonstigesPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Camping ist mehr als nur Übernachten im Zelt oder Wohnmobil. Der eigentliche 
           Reiz liegt in den Möglichkeiten, die sich vor der Zeltöffnung ergeben. Die 
@@ -61,7 +61,7 @@ export default async function SonstigesPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Wandern: Die beliebteste Outdoor-Aktivität
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Wandern ist die Königin der Outdoor-Aktivitäten. Keine andere Aktivität ist 
             so vielseitig, so gesund und so unkompliziert. Du brauchst fast keine 
@@ -199,7 +199,7 @@ export default async function SonstigesPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Wandern in Deutschland: Die schönsten Regionen
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Deutschland ist ein Wanderparadies. Ob Gebirge, Mittelgebirge, Küste oder 
             Flusstäler – hier gibt es für jeden Geschmack die passende Landschaft. 
@@ -322,7 +322,7 @@ export default async function SonstigesPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Wandern in Europa: Von den Alpen bis zum Meer
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Europa bietet eine unglaubliche Vielfalt an Wanderlandschaften. Vom hohen Norden 
             bis zum Mittelmeer, von den Atlantikküsten bis zu den Karpaten – hier gibt es 
@@ -407,7 +407,7 @@ export default async function SonstigesPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Angeln vom Campingplatz aus
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Angeln und Camping passen perfekt zusammen. Beides bedeutet Entschleunigung, 
             Naturverbundenheit und Geduld. Viele Camper entdecken das Angeln erst auf 
@@ -516,7 +516,7 @@ export default async function SonstigesPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Weitere Outdoor-Aktivitäten
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Neben Wandern und Angeln gibt es unzählige andere Aktivitäten, die du 
             vom Campingplatz aus unternehmen kannst:

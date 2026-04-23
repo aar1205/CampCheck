@@ -26,7 +26,7 @@ export default async function VanlifeCamperPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Vanlife ist mehr als nur ein Trend – es ist eine Lebenseinstellung. Die Freiheit, jederzeit 
           aufbrechen zu können, jeden Morgen an einem neuen Ort zu erwachen und das Leben auf das 
@@ -56,7 +56,7 @@ export default async function VanlifeCamperPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Der eigene Camper-Ausbau: Traumprojekt Vanlife
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Der Ausbau eines Kastenwagens zum Campervan ist ein spannendes Projekt, das dir volle 
             Kontrolle über dein mobiles Zuhause gibt. Du entscheidest über jedes Detail – von der 
@@ -190,7 +190,7 @@ export default async function VanlifeCamperPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Vanlife-Praxis: Alltag im mobilen Zuhause
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Der Alltag im Van unterscheidet sich grundlegend vom Zuhause in einer Wohnung. Alles 
             ist kompakter, multifunktionaler und erfordert ein Umdenken. Doch gerade das macht 
@@ -302,7 +302,7 @@ export default async function VanlifeCamperPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Technik und Ausrüstung für den Camper-Ausbau
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Die richtige Technik macht den Unterschied zwischen "nur übernachten" und komfortablem 
             Vanlife. Strom, Wasser, Heizung und weitere Systeme erfordern sorgfältige Planung.
@@ -447,7 +447,7 @@ export default async function VanlifeCamperPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Budget und Kosten: Was kostet der Traum vom Vanlife?
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Der Traum vom eigenen Campervan muss nicht teuer sein – aber er kann es werden. Die 
             Kosten variieren je nach Anspruch, Fahrzeugwahl und Selbstmach-Anteil enorm. Hier 
@@ -579,7 +579,7 @@ export default async function VanlifeCamperPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Reiseziele und Routen für Vanlife-Abenteuer
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Das Schöne am Vanlife: Die Welt steht dir offen. Du kannst spontan entscheiden, 
             wohin es dich treibt. Dennoch lohnt sich etwas Planung, um die besten Orte zu 

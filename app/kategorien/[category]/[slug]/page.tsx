@@ -6,8 +6,11 @@ import Link from 'next/link';
 import Image from 'next/image';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import rehypeRaw from 'rehype-raw';
+import rehypeCleanStyles from '@/lib/rehype-clean-styles';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedPosts from '@/components/RelatedPosts';
+import PillarSidebar from '@/components/PillarSidebar';
 
 interface Props {
   params: Promise<{ category: string; slug: string }>;
@@ -65,8 +68,10 @@ export default async function ArticlePage({ params }: Props) {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-green-50 to-white pt-24 pb-16">
-      <div className="container mx-auto px-4 py-8 max-w-4xl">
+    <div className="min-h-screen pt-24 pb-16">
+      <div className="container mx-auto px-4 py-8">
+        <div className="flex flex-col lg:flex-row gap-8">
+          <main className="flex-1 min-w-0 max-w-4xl">
         {/* Breadcrumbs */}
         <Breadcrumbs
           items={[
@@ -133,8 +138,8 @@ export default async function ArticlePage({ params }: Props) {
           </header>
 
           {/* Content */}
-          <div className="prose prose-lg max-w-none prose-headings:text-gray-900 prose-p:text-gray-700 prose-a:text-blue-600 prose-a:hover:text-blue-800 prose-strong:text-gray-900 prose-li:text-gray-700 prose-table:text-gray-700">
-            <ReactMarkdown remarkPlugins={[remarkGfm]}>
+          <div className="prose max-w-none text-gray-700 article-content">
+            <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw, rehypeCleanStyles]}>
               {post.content}
             </ReactMarkdown>
           </div>
@@ -161,6 +166,9 @@ export default async function ArticlePage({ params }: Props) {
 
         {/* Related Posts */}
         <RelatedPosts currentSlug={post.slug} category={post.category} limit={3} />
+          </main>
+          <PillarSidebar currentCategory={post.category} currentSlug={post.slug} />
+        </div>
       </div>
     </div>
   );

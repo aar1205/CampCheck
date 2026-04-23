@@ -26,7 +26,7 @@ export default async function CampingGrundlagenPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Dein erstes Mal Camping – aufregend und vielleicht auch ein bisschen nervenaufreibend? 
           Keine Sorge, jeder erfahrene Camper hat irgendwann angefangen. Ich erinnere mich noch 
@@ -57,7 +57,7 @@ export default async function CampingGrundlagenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping für Anfänger: Der perfekte Start
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Camping bedeutet Freiheit, Abenteuer und die Möglichkeit, die Natur hautnah zu erleben. 
             Doch bevor du losziehst, gibt es einiges zu beachten. Die gute Nachricht: Du musst nicht 
@@ -171,7 +171,7 @@ export default async function CampingGrundlagenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Zelten lernen: Von der Aufbau bis zur Pflege
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Das Zelt ist für viele das Herzstück des Campings. Es ist dein Zuhause in der Natur, 
             dein Schutz vor Wind und Wetter. Doch nicht jedes Zelt ist gleich, und der Aufbau 
@@ -292,7 +292,7 @@ export default async function CampingGrundlagenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Checklisten und Planung für Camping-Trips
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Gute Planung ist die halbe Miete beim Camping. Mit den richtigen Checklisten vergisst 
             du nichts Wichtiges und kannst entspannt in den Urlaub fahren.
@@ -428,7 +428,7 @@ export default async function CampingGrundlagenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping bei jedem Wetter: Tipps für alle Bedingungen
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Das Wetter lässt sich nicht planen – aber du kannst dich darauf vorbereiten. Mit 
             der richtigen Ausrüstung und den passenden Tipps wird Camping bei jedem Wetter zum 
@@ -559,7 +559,7 @@ export default async function CampingGrundlagenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Von Auto-Camping bis Trekking: Camping-Varianten
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Es gibt viele verschiedene Arten zu campen. Jede hat ihre eigenen Vor- und Nachteile. 
             Hier stelle ich dir die wichtigsten Varianten vor, damit du die passende für dich findest.

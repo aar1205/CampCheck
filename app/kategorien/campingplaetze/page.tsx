@@ -26,7 +26,7 @@ export default async function CampingplaetzePage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Die Suche nach dem perfekten Campingplatz kann überwältigend sein. Alleine in Deutschland gibt es über 3.000 
           Campingplätze, in ganz Europa sind es mehrere Zehntausend. Doch nicht jeder Platz ist gleich – und nicht jeder 
@@ -56,7 +56,7 @@ export default async function CampingplaetzePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping in Europa: Die schönsten Destinationen entdecken
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Europa ist ein wahres Paradies für Camper. Von den fjordreichen Küsten Norwegens bis zu den sonnverwöhnten 
             Stränden Griechenlands, von den Alpen bis zum Mittelmeer – die Vielfalt der Landschaften ist beeindruckend. 
@@ -182,7 +182,7 @@ export default async function CampingplaetzePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Luxus-Camping: Glamping und besondere Erlebnisse
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Luxus-Camping, auch bekannt als "Glamping" (Glamourous Camping), verbindet das Erlebnis der Natur 
             mit dem Komfort eines Hotels. Statt auf hartem Boden in einem engen Zelt zu schlafen, genießt du 
@@ -311,7 +311,7 @@ export default async function CampingplaetzePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Hundefreundliche Campingplätze: Urlaub mit dem vierbeinigen Freund
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Für viele Camper ist der Hund ein vollwertiges Familienmitglied und kommt natürlich in den Urlaub mit. 
             Doch nicht jeder Campingplatz heißt Vierbeiner willkommen. Glücklicherweise gibt es immer mehr 
@@ -436,7 +436,7 @@ export default async function CampingplaetzePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Buchungstipps und Saisonalempfehlungen für Campingplätze
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Die richtige Buchung kann den Unterschied zwischen einem stressigen und einem entspannten 
             Campingurlaub ausmachen. Wann solltest du buchen? Wie findest du die besten Angebote? Und 
@@ -567,7 +567,7 @@ export default async function CampingplaetzePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-800">
           Nature Camping und Öko-Campingplätze: Nachhaltig in der Natur übernachten
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Immer mehr Camper legen Wert auf Nachhaltigkeit und suchen bewusst <strong>Öko-Campingplätze</strong>, 
             die Umweltaspekte berücksichtigen. Gleichzeitig wächst der Trend zum <strong>Nature Camping</strong> – 

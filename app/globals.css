@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
 
 @theme {
   /* Colors - these become bg-*, text-*, border-* utilities */
@@ -228,9 +229,104 @@ h1, h2, h3, h4, h5, h6 {
   padding-top: 5rem; /* Matches the h-16 md:h-20 header height */
 }
 
+/* Article content - matches pillar page styles exactly */
+.article-content h2 {
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 1rem !important;
+  margin-top: 2rem !important;
+  color: #111827 !important;
+  font-family: var(--font-display) !important;
+}
+
+.article-content h3 {
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 0.75rem !important;
+  margin-top: 1.5rem !important;
+  color: #1f2937 !important;
+  font-family: var(--font-display) !important;
+}
+
+.article-content p {
+  margin-bottom: 1rem !important;
+  line-height: 1.75 !important;
+}
+
+.article-content ul,
+.article-content ol {
+  margin-bottom: 1rem !important;
+  padding-left: 1.25rem !important;
+}
+
+.article-content li {
+  margin-bottom: 0.25rem !important;
+}
+
+.article-content li > p {
+  margin-bottom: 0.25rem !important;
+}
+
+.article-content table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  border: 1px solid #d1d5db !important;
+  margin-bottom: 1.5rem !important;
+  margin-top: 1rem !important;
+}
+
+.article-content thead {
+  background: #f3f4f6 !important;
+}
+
+.article-content th {
+  border: 1px solid #d1d5db !important;
+  padding: 0.5rem 1rem !important;
+  text-align: left !important;
+  font-weight: 600 !important;
+}
+
+.article-content td {
+  border: 1px solid #d1d5db !important;
+  padding: 0.5rem 1rem !important;
+}
+
+.article-content tbody tr:nth-child(even) {
+  background: #f9fafb !important;
+}
+
+.article-content a {
+  color: #2563eb !important;
+  text-decoration: underline !important;
+}
+
+.article-content a:hover {
+  color: #1d4ed8 !important;
+}
+
+.article-content blockquote {
+  border-left: 4px solid #d1d5db !important;
+  padding-left: 1rem !important;
+  margin-bottom: 1rem !important;
+  color: #4b5563 !important;
+  font-style: italic !important;
+}
+
+.article-content img {
+  border-radius: 0.5rem !important;
+  margin-bottom: 1rem !important;
+}
+
+.article-content strong {
+  color: #111827 !important;
+  font-weight: 600 !important;
+}
+
 /* Smooth transitions */
 * {
   transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
   transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
   transition-duration: 150ms;
 }
+
+
