@@ -9,8 +9,6 @@ category: "camping-familie"
 image: "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=1200&h=630&fit=crop"
 featured: true
 tags: ["outdoor spiele", "camping spiele", "familie", "aktivitaeten", "freizeit"]
-author:
-  name: "Camping Stories Team"
 readingTime: 6
 ---
 
@@ -38,11 +36,11 @@ Als passionierter Camper habe ich ueber die Jahre unzaehlige Stunden mit Spielen
 
 ## Inhaltsverzeichnis
 
-- [Outdoor Spiele ohne Material](#outdoor-spiele-ohne-material)
-- [Outdoor Spiele fuer Bewegung](#outdoor-spiele-fuer-bewegung)
-- [Gesellige Outdoor Spiele fuer Gruppen](#gesellige-outdoor-spiele-fuer-gruppen)
-- [FAQ](#faq)
-- [Fazit](#fazit)
+- [Outdoor Spiele ohne Material](#campcheck-abschnitt-outdoor-spiele-ohne-material)
+- [Outdoor Spiele fuer Bewegung](#campcheck-abschnitt-outdoor-spiele-fuer-bewegung)
+- [Gesellige Outdoor Spiele fuer Gruppen](#campcheck-abschnitt-gesellige-outdoor-spiele-fuer-gruppen)
+- [FAQ](#campcheck-abschnitt-faq)
+- [Fazit](#campcheck-abschnitt-fazit)
 
 ---
 
@@ -141,9 +139,9 @@ Ein einfache Frisbee kann die Grundlage fuer mehrere Spiele sein:
     <strong class="text-gray-700">Weitere Aktivitäten:</strong>
   </p>
   <ul class="mt-2 space-y-1">
-    <li><a href="/artikel/wandern-lofoten" class="text-blue-700 hover:underline">Wandern auf den Lofoten</a> - Spektakuläre Touren für aktive Familien</li>
-    <li><a href="/artikel/vogesen-wandern" class="text-blue-700 hover:underline">Wandern in den Vogesen</a> - Ideale Touren für Familien mit Kindern</li>
-    <li><a href="/artikel/camping-korsika-mit-kindern" class="text-blue-700 hover:underline">Camping auf Korsika mit Kindern</a> - Familien-Campingplätze und Aktivitäten</li>
+    <li><a href="/kategorien/sonstiges/lofoten-wandern/" class="text-blue-700 hover:underline">Wandern auf den Lofoten</a> - Spektakuläre Touren für aktive Familien</li>
+    <li><a href="/kategorien/sonstiges/vogesen-wandern/" class="text-blue-700 hover:underline">Wandern in den Vogesen</a> - Ideale Touren für Familien mit Kindern</li>
+    <li><a href="/kategorien/camping-familie/camping-korsika-mit-kindern/" class="text-blue-700 hover:underline">Camping auf Korsika mit Kindern</a> - Familien-Campingplätze und Aktivitäten</li>
   </ul>
 </div>
 

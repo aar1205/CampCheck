@@ -9,8 +9,6 @@ category: "geschenke-inspiration"
 image: "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Geschenke", "Camper", "Camping", "Inspiration"]
-author:
-  name: "Camping Stories Team"
 readingTime: "12 min"
 ---
 

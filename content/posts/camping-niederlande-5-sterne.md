@@ -9,8 +9,6 @@ category: "campingplaetze"
 image: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&h=630&fit=crop"
 featured: true
 tags: ["5 Sterne Camping", "Luxus Camping", "Holland", "Niederlande", "Familienurlaub"]
-author:
-  name: "Camping Stories Team"
 readingTime: 8
 ---
 

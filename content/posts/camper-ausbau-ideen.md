@@ -9,8 +9,6 @@ category: "vanlife-camper"
 image: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=1200&q=80"
 featured: true
 tags: ["Camper Ausbau", "Vanlife", "Selbstausbau", "DIY Camper", "Nachhaltigkeit", "Van Ausbau"]
-author:
-  name: "Camping Stories Team"
 readingTime: 10
 ---
 

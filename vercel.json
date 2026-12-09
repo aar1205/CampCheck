@@ -1,0 +1,15 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/blog/outdoor-bett/",
+      "destination": "/kategorien/zelte-schlafen/outdoor-bett/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/outdoor-spiele/",
+      "destination": "/kategorien/camping-familie/outdoor-spiele/",
+      "permanent": true
+    }
+  ]
+}

@@ -9,8 +9,6 @@ category: "campingplaetze"
 image: "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Norwegen", "Camping-Anfänger", "Wildcampen", "Jedermannsrecht", "Campingplätze", "Wohnmobil", "Reisezeit"]
-author:
-  name: "Camping Stories Team"
 readingTime: 17
 ---
 

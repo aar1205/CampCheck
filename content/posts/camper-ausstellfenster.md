@@ -10,8 +10,6 @@ category: "vanlife-camper"
 image: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=1200&h=630&fit=crop"
 featured: false
 tags: ["ausstellfenster", "camper-ausbau", "dometic", "fenster", "vanlife"]
-author:
-  name: "Camping Stories Team"
 readingTime: 12
 ---
 

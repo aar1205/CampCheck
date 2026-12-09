@@ -9,8 +9,6 @@ category: "vanlife-camper"
 image: "https://images.unsplash.com/photo-1445308394109-4ec2920981b1?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Car Camping", "PKW", "Übernachten im Auto", "Budget-Reisen", "Camping Tipps"]
-author:
-  name: "Camping Stories Team"
 readingTime: 7
 ---
 
@@ -28,9 +26,9 @@ In diesem Guide erfährst du alles, was du zum Thema Camping im PKW wissen musst
 <div class="my-6 p-4 bg-purple-50 border-l-4 border-purple-400 rounded-r-lg">
   <p class="text-gray-800"><strong class="text-purple-700">Verwandte Artikel:</strong></p>
   <ul class="text-gray-700 mt-1 list-disc list-inside">
-    <li><a href="/posts/berlingo-als-camper" class="text-purple-600 hover:text-purple-800 underline">Berlingo als Camper: Kompletter Ausbau-Guide</a></li>
-    <li><a href="/posts/kleinster-camper-mit-wc-und-dusche" class="text-purple-600 hover:text-purple-800 underline">Kleinster Camper mit WC und Dusche: Die kompaktesten Modelle</a></li>
-    <li><a href="/posts/deko-camper" class="text-purple-600 hover:text-purple-800 underline">Deko Camper: 12 kreative Ideen für dein gemütliches Zuhause</a></li>
+    <li><a href="/kategorien/vanlife-camper/berlingo-als-camper/" class="text-purple-600 hover:text-purple-800 underline">Berlingo als Camper: Kompletter Ausbau-Guide</a></li>
+    <li><a href="/kategorien/vanlife-camper/kleinster-camper-mit-wc-und-dusche/" class="text-purple-600 hover:text-purple-800 underline">Kleinster Camper mit WC und Dusche: Die kompaktesten Modelle</a></li>
+    <li><a href="/kategorien/vanlife-camper/deko-camper/" class="text-purple-600 hover:text-purple-800 underline">Deko Camper: 12 kreative Ideen für dein gemütliches Zuhause</a></li>
   </ul>
 </div>
 

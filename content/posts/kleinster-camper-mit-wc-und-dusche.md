@@ -9,8 +9,6 @@ category: "vanlife-camper"
 image: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Camper", "WC", "Dusche", "Kompakt", "Vanlife", "Kastenwagen"]
-author:
-  name: "Camping Stories Team"
 readingTime: 8
 ---
 
@@ -34,8 +32,8 @@ Falls du gerade erst mit dem Camping anfängst: Auf unserer [Startseite](/) find
 <div class="my-6 p-4 bg-purple-50 border-l-4 border-purple-400 rounded-r-lg">
   <p class="text-gray-800"><strong class="text-purple-700">Verwandte Artikel:</strong></p>
   <ul class="text-gray-700 mt-1 list-disc list-inside">
-    <li><a href="/posts/berlingo-als-camper" class="text-purple-600 hover:text-purple-800 underline">Berlingo als Camper: Kompletter Ausbau-Guide</a></li>
-    <li><a href="/posts/camping-im-pkw" class="text-purple-600 hover:text-purple-800 underline">Camping im PKW: Der ultimative Guide fürs Übernachten im Auto</a></li>
+    <li><a href="/kategorien/vanlife-camper/berlingo-als-camper/" class="text-purple-600 hover:text-purple-800 underline">Berlingo als Camper: Kompletter Ausbau-Guide</a></li>
+    <li><a href="/kategorien/vanlife-camper/camping-im-pkw/" class="text-purple-600 hover:text-purple-800 underline">Camping im PKW: Der ultimative Guide fürs Übernachten im Auto</a></li>
   </ul>
 </div>
 
@@ -50,12 +48,12 @@ Falls du gerade erst mit dem Camping anfängst: Auf unserer [Startseite](/) find
 
 ## Inhaltsverzeichnis
 
-- [Was ist technisch möglich?](#was-ist-technisch-möglich)
-- [Die 7 kompaktesten Camper mit WC und Dusche](#die-7-kompaktesten-camper-mit-wc-und-dusche)
-- [Größen-Kategorien im Vergleich](#größen-kategorien-im-vergleich)
-- [Kaufberatung: Worauf achten?](#kaufberatung-worauf-achten)
-- [FAQ](#faq)
-- [Fazit](#fazit)
+- [Was ist technisch möglich?](#campcheck-abschnitt-was-ist-technisch-möglich)
+- [Die 7 kompaktesten Camper mit WC und Dusche](#campcheck-abschnitt-die-7-kompaktesten-camper-mit-wc-und-dusche)
+- [Größen-Kategorien im Vergleich](#campcheck-abschnitt-größen-kategorien-im-vergleich)
+- [Kaufberatung: Worauf achten?](#campcheck-abschnitt-kaufberatung-worauf-achten)
+- [FAQ](#campcheck-abschnitt-faq)
+- [Fazit](#campcheck-abschnitt-fazit)
 
 ---
 

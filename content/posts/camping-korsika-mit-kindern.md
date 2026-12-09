@@ -9,8 +9,6 @@ category: "camping-familie"
 image: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Korsika", "Camping mit Kindern", "Familienurlaub", "Frankreich", "Mittelmeer"]
-author:
-  name: "Camping Stories Team"
 readingTime: 9
 ---
 

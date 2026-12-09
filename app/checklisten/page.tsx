@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 interface ChecklistItem {
@@ -345,14 +346,20 @@ export default function ChecklistenPage() {
   const [activeChecklist, setActiveChecklist] = useState<string>('allgemein');
   const [checkedItems, setCheckedItems] = useState<Set<string>>(new Set());
 
+  const currentChecklist = checklists.find(checklist => checklist.id === activeChecklist) ?? checklists[0];
+  const visibleItems = currentChecklist.categories.flatMap(category => category.items);
+  const completedCount = visibleItems.filter(item => checkedItems.has(item.id)).length;
+
   const handleCheckboxChange = (itemId: string) => {
-    const newCheckedItems = new Set(checkedItems);
-    if (newCheckedItems.has(itemId)) {
-      newCheckedItems.delete(itemId);
-    } else {
-      newCheckedItems.add(itemId);
-    }
-    setCheckedItems(newCheckedItems);
+    setCheckedItems(previous => {
+      const next = new Set(previous);
+      if (next.has(itemId)) {
+        next.delete(itemId);
+      } else {
+        next.add(itemId);
+      }
+      return next;
+    });
   };
 
   const handlePrint = () => {
@@ -360,10 +367,12 @@ export default function ChecklistenPage() {
   };
 
   const handleResetChecklist = () => {
-    setCheckedItems(new Set());
+    setCheckedItems(previous => {
+      const next = new Set(previous);
+      visibleItems.forEach(item => next.delete(item.id));
+      return next;
+    });
   };
-
-  const currentChecklist = checklists.find((cl) => cl.id === activeChecklist) || checklists[0];
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-green-50 to-white pt-24">
@@ -385,6 +394,12 @@ export default function ChecklistenPage() {
             Nie wieder etwas vergessen! Nutze unsere detaillierten Checklisten für dein nächstes
             Camping-Abenteuer. Einfach abhaken, ausdrucken und perfekt vorbereitet losziehen.
           </p>
+          <Link
+            href="/kategorien/camping-grundlagen/"
+            className="mt-4 inline-block font-semibold text-green-800 underline"
+          >
+            Erste Campingtour planen
+          </Link>
         </header>
 
         {/* Checklist Tabs */}
@@ -395,6 +410,7 @@ export default function ChecklistenPage() {
                 <button
                   key={checklist.id}
                   onClick={() => setActiveChecklist(checklist.id)}
+                  aria-pressed={activeChecklist === checklist.id}
                   className={`
                     px-6 py-3 border-b-2 font-medium text-sm transition-colors duration-200
                     ${
@@ -487,18 +503,14 @@ export default function ChecklistenPage() {
                 Fortschritt
               </span>
               <span className="text-sm font-medium text-gray-700">
-                {checkedItems.size} / {currentChecklist.categories.reduce((acc, cat) => acc + cat.items.length, 0)} Punkte
+                {completedCount} / {visibleItems.length} Punkte
               </span>
             </div>
             <div className="w-full bg-gray-200 rounded-full h-3 overflow-hidden">
               <div
                 className="bg-[var(--color-pine)] h-3 rounded-full transition-all duration-500"
                 style={{
-                  width: `${
-                    (checkedItems.size /
-                      currentChecklist.categories.reduce((acc, cat) => acc + cat.items.length, 0)) *
-                    100
-                  }%`,
+                  width: `${(completedCount / visibleItems.length) * 100}%`,
                 }}
               />
             </div>
@@ -508,7 +520,6 @@ export default function ChecklistenPage() {
         {/* Print-specific footer */}
         <div className="hidden print:block mt-8 text-center text-sm text-gray-500">
           <p>Camping-Checkliste von camp-check.com</p>
-          <p>Gedruckt am: {new Date().toLocaleDateString('de-DE')}</p>
         </div>
       </div>
 

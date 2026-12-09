@@ -10,8 +10,6 @@ category: "campingplaetze"
 image: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=1200&h=630&fit=crop"
 featured: false
 tags: ["albanien", "camper", "roadtrip", "wohnmobil", "balkan"]
-author:
-  name: "Camping Stories Team"
 readingTime: 13
 ---
 

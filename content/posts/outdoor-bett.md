@@ -9,8 +9,6 @@ category: "zelte-schlafen"
 image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Campingbett", "Feldbett", "schlafen", "Ausrüstung"]
-author:
-  name: "Camping Stories Team"
 ---
 
 Ein Campingbett schafft eine erhöhte Liegefläche im Zelt. Das kann das Hinlegen und Aufstehen erleichtern und hält dich von Steinen und Wurzeln am Boden fern. Dafür braucht ein Feldbett Platz im Zelt und im Gepäck. Für eine Tour mit Rucksack ist eine Isomatte meist die einfachere Wahl.

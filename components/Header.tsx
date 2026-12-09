@@ -6,7 +6,7 @@ import { usePathname } from 'next/navigation';
 import { getAllCategories } from '@/lib/categories';
 import CategoryIcon from './CategoryIcon';
 
-export default function Header() {
+export default function Header({ showContact }: { showContact: boolean }) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isCategoriesOpen, setIsCategoriesOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
@@ -185,16 +185,18 @@ export default function Header() {
               Über uns
             </Link>
 
-            <Link
-              href="/kontakt"
-              className={`font-semibold transition-colors tracking-tight ${
-                showSolidHeader
-                  ? 'text-charcoal hover:text-amber-dark'
-                  : 'text-paper hover:text-amber-light'
-              }`}
-            >
-              Kontakt
-            </Link>
+            {showContact && (
+              <Link
+                href="/kontakt"
+                className={`font-semibold transition-colors tracking-tight ${
+                  showSolidHeader
+                    ? 'text-charcoal hover:text-amber-dark'
+                    : 'text-paper hover:text-amber-light'
+                }`}
+              >
+                Kontakt
+              </Link>
+            )}
 
             {/* Search Icon */}
             <button
@@ -383,17 +385,19 @@ export default function Header() {
                 Über uns
               </Link>
 
-              <Link
-                href="/kontakt"
-                className={`px-4 py-3 rounded-sm transition-colors font-semibold ${
-                  showSolidHeader
-                    ? 'text-charcoal hover:bg-amber/10 hover:text-amber-dark'
-                    : 'text-paper hover:bg-paper/10 hover:text-amber-light'
-                }`}
-                onClick={handleLinkClick}
-              >
-                Kontakt
-              </Link>
+              {showContact && (
+                <Link
+                  href="/kontakt"
+                  className={`px-4 py-3 rounded-sm transition-colors font-semibold ${
+                    showSolidHeader
+                      ? 'text-charcoal hover:bg-amber/10 hover:text-amber-dark'
+                      : 'text-paper hover:bg-paper/10 hover:text-amber-light'
+                  }`}
+                  onClick={handleLinkClick}
+                >
+                  Kontakt
+                </Link>
+              )}
 
               {/* Mobile Search */}
               <button

@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import matter from 'gray-matter';
+import { siteDetails } from './site-details';
 
 export interface Post {
   slug: string;
@@ -10,8 +11,9 @@ export interface Post {
   metaDescription?: string;
   content: string;
   category: string;
-  author: {
+  author?: {
     name: string;
+    type?: 'Person' | 'Organization';
     avatar?: string;
     bio?: string;
   };
@@ -50,6 +52,11 @@ export async function getAllPosts(): Promise<Post[]> {
         const fullPath = path.join(postsDirectory, fileName);
         const fileContents = fs.readFileSync(fullPath, 'utf8');
         const { data, content } = matter(fileContents);
+        const author: Post['author'] = data.author?.name?.trim()
+          ? { ...data.author, name: data.author.name.trim() }
+          : siteDetails.author.name.trim()
+            ? { ...siteDetails.author, name: siteDetails.author.name.trim() }
+            : undefined;
 
         return {
           slug,
@@ -59,7 +66,7 @@ export async function getAllPosts(): Promise<Post[]> {
           metaDescription: data.metaDescription,
           content: content.replace(/^\s*#[ \t]+[^\r\n]+(?:\r?\n|$)/, ''),
           category: data.category || 'uncategorized',
-          author: data.author || { name: 'Camping Blog Team' },
+          author,
           publishedAt: data.date || new Date().toISOString(),
           updatedAt: data.updatedAt,
           image: data.image || '/images/placeholder.jpg',

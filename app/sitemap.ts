@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next';
 import { getAllPosts } from '@/lib/posts';
 import { getAllCategories } from '@/lib/categories';
 import { pageUrl } from '@/lib/site';
+import { hasContact, hasOperatorDetails, hasPrivacyNotice } from '@/lib/site-details';
 
 export const dynamic = 'force-static';
 
@@ -12,9 +13,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/kategorien/',
     '/checklisten/',
     '/ueber-uns/',
-    '/kontakt/',
-    '/datenschutz/',
-    '/impressum/',
+    ...(hasContact ? ['/kontakt/'] : []),
+    ...(hasPrivacyNotice ? ['/datenschutz/'] : []),
+    ...(hasOperatorDetails ? ['/impressum/'] : []),
   ];
   const categories = getAllCategories();
   const posts = await getAllPosts();

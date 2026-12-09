@@ -1,37 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CampCheck
 
-## Getting Started
+Ein Camping-Ratgeber mit Artikeln, Themenseiten und Packlisten. Next.js exportiert die
+Website als statische Dateien nach \`out/\`. Die veröffentlichte Website läuft auf Vercel.
 
-First, run the development server:
+## Lokal starten
 
-```bash
+Unter WSL (Ubuntu) im Projektordner mit Node.js 24:
+
+\`\`\`sh
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+\`\`\`
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Die Vorschau öffnet sich unter http://localhost:3000. \`npm run build\` baut die statische
+Version für die Veröffentlichung. Beiträge stehen als Markdown in \`content/posts/\`.
+Den Dateinamen oder die Kategorie bestehender Beiträge nur ändern, wenn die alte URL
+weitergeleitet wird.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Betreiberangaben ergänzen
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Die Angaben stehen zentral in \`lib/site-details.ts\`. Die Felder für Betreiber,
+Kontaktadresse, redaktionellen Namen und Datenschutzhinweise sind zur Vorbereitung leer.
+Die Kontaktseite zeigt bei hinterlegter Adresse einen E-Mail-Link. Die leeren Seiten für
+Kontakt, Impressum und Datenschutz bleiben in der Vorschau über ihre direkten URLs
+erreichbar. Sie stehen erst mit Inhalt in der Navigation und der Sitemap.
 
-## Learn More
+Bei Bedarf lässt sich im Frontmatter eines Beitrags ein eigener Autor hinterlegen.
+Ein Newsletter kann später als separater Dienst angebunden werden.
 
-To learn more about Next.js, take a look at the following resources:
+## Veröffentlichung
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-# Build Trigger Sat Feb 28 00:20:41 CET 2026
+Vor der Veröffentlichung Betreiberangaben und Datenschutzhinweise vervollständigen und
+den vorgesehenen Produktionsbranch in Vercel prüfen. Die Vorschau mit den Packlisten,
+einem Artikel und der Kontaktseite prüfen. Nach der Veröffentlichung Indexierung und
+Suchleistung über die Google Search Console beobachten.

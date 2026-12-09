@@ -8,10 +8,21 @@ import Image from 'next/image';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import rehypeRaw from 'rehype-raw';
-import rehypeCleanStyles from '@/lib/rehype-clean-styles';
+import rehypeSanitize, { defaultSchema } from 'rehype-sanitize';
+import rehypeSlug from 'rehype-slug';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RelatedPosts from '@/components/RelatedPosts';
 import PillarSidebar from '@/components/PillarSidebar';
+
+const articleHtmlSchema = {
+  ...defaultSchema,
+  attributes: {
+    ...defaultSchema.attributes,
+    '*': [...(defaultSchema.attributes?.['*'] ?? []), 'className'],
+    td: [...(defaultSchema.attributes?.td ?? []), 'colSpan'],
+    th: [...(defaultSchema.attributes?.th ?? []), 'colSpan'],
+  },
+};
 
 interface Props {
   params: Promise<{ category: string; slug: string }>;
@@ -32,7 +43,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title,
     description,
-    authors: [{ name: post.author.name }],
+    authors: post.author ? [{ name: post.author.name }] : undefined,
     alternates: { canonical: url },
     openGraph: {
       title,
@@ -43,7 +54,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: 'article',
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
-      authors: [post.author.name],
+      authors: post.author ? [post.author.name] : undefined,
       images: [{ url: post.image }],
     },
     twitter: {
@@ -83,7 +94,10 @@ export default async function ArticlePage({ params }: Props) {
     image: new URL(post.image, siteUrl).href,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
-    author: { '@type': 'Organization', name: post.author.name },
+    author: post.author ? {
+      '@type': post.author.type ?? 'Person',
+      name: post.author.name,
+    } : undefined,
     publisher: { '@type': 'Organization', name: 'CampCheck', url: pageUrl('/') },
   };
 
@@ -131,22 +145,24 @@ export default async function ArticlePage({ params }: Props) {
 
             {/* Meta */}
             <div className="flex flex-wrap items-center gap-6 text-gray-600 mb-8">
-              <div className="flex items-center gap-3">
-                {post.author.avatar ? (
-                  <Image
-                    src={post.author.avatar}
-                    alt={post.author.name}
-                    width={40}
-                    height={40}
-                    className="rounded-full object-cover"
-                  />
-                ) : (
-                  <div className="w-10 h-10 rounded-full bg-amber-400 flex items-center justify-center text-forest-deep font-bold">
-                    {post.author.name.charAt(0)}
-                  </div>
-                )}
-                <span className="font-semibold">{post.author.name}</span>
-              </div>
+              {post.author && (
+                <div className="flex items-center gap-3">
+                  {post.author.avatar ? (
+                    <Image
+                      src={post.author.avatar}
+                      alt={post.author.name}
+                      width={40}
+                      height={40}
+                      className="rounded-full object-cover"
+                    />
+                  ) : (
+                    <div className="w-10 h-10 rounded-full bg-amber-400 flex items-center justify-center text-forest-deep font-bold">
+                      {post.author.name.charAt(0)}
+                    </div>
+                  )}
+                  <span className="font-semibold">{post.author.name}</span>
+                </div>
+              )}
               <time dateTime={post.publishedAt} className="editorial-number">
                 {formatDate(post.publishedAt)}
               </time>
@@ -179,8 +195,19 @@ export default async function ArticlePage({ params }: Props) {
           <div className="prose max-w-none text-gray-700 article-content">
             <ReactMarkdown
               remarkPlugins={[remarkGfm]}
-              rehypePlugins={[rehypeRaw, rehypeCleanStyles]}
-              components={{ h1: ({ children }) => <h2>{children}</h2> }}
+              rehypePlugins={[
+                rehypeRaw,
+                [rehypeSanitize, articleHtmlSchema],
+                [rehypeSlug, { prefix: 'campcheck-abschnitt-' }],
+              ]}
+              components={{
+                h1: 'h2',
+                table: ({ children, className }) => (
+                  <div className="max-w-full overflow-x-auto">
+                    <table className={className}>{children}</table>
+                  </div>
+                ),
+              }}
             >
               {post.content}
             </ReactMarkdown>

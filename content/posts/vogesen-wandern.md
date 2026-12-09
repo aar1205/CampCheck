@@ -9,8 +9,6 @@ category: "sonstiges"
 image: "https://images.unsplash.com/photo-1445308394109-4ec2920981b1?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Vogesen", "Wandern", "Elsass", "Frankreich", "Touren", "Camping", "Bergwandern"]
-author:
-  name: "Camping Stories Team"
 readingTime: 12
 ---
 
@@ -109,8 +107,8 @@ Zum Abschluss meiner sieben Lieblingstouren möchte ich dir den Sentier des Casc
     <strong class="text-gray-700">Weitere Wander-Artikel:</strong>
   </p>
   <ul class="mt-2 space-y-1">
-    <li><a href="/artikel/lofoten-wandern" class="text-blue-700 hover:underline">Wandern auf den Lofoten</a> - Spektakuläre Touren in Norwegen</li>
-    <li><a href="/artikel/gemeinsam-wandern-berlin" class="text-blue-700 hover:underline">Gemeinsam wandern in Berlin</a> - Touren in der Region</li>
+    <li><a href="/kategorien/sonstiges/lofoten-wandern/" class="text-blue-700 hover:underline">Wandern auf den Lofoten</a> - Spektakuläre Touren in Norwegen</li>
+    <li><a href="/kategorien/sonstiges/gemeinsam-wandern-berlin/" class="text-blue-700 hover:underline">Gemeinsam wandern in Berlin</a> - Touren in der Region</li>
     <li><a href="/kategorien/sonstiges" class="text-blue-700 hover:underline">Alle Outdoor Aktivitäten</a> - Mehr Inspiration für dein Abenteuer</li>
   </ul>
 </div>

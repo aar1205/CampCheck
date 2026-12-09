@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, Source_Serif_4, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { siteUrl } from "@/lib/site";
+import { hasContact } from "@/lib/site-details";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -37,7 +38,6 @@ export const metadata: Metadata = {
     template: "%s | CampCheck",
   },
   description: siteDescription,
-  authors: [{ name: "CampCheck Team" }],
   creator: "CampCheck",
   publisher: "CampCheck",
   icons: {
@@ -102,7 +102,7 @@ export default function RootLayout({
   return (
     <html lang="de">
       <body className={`${bricolage.variable} ${sourceSerif.variable} ${jetbrains.variable}`}>
-        <Header />
+        <Header showContact={hasContact} />
         <main>{children}</main>
         <Footer />
       </body>

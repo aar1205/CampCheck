@@ -9,8 +9,6 @@ category: "campingplaetze"
 image: "https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Holland", "Camping mit Pool", "Familien-Camping", "Wasserpark", "Niederlande"]
-author:
-  name: "Camping Stories Team"
 readingTime: 10
 ---
 

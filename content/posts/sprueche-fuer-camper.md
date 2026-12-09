@@ -9,8 +9,6 @@ category: "geschenke-inspiration"
 image: "https://images.unsplash.com/photo-1475483768296-6163e08872a1?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Camping-Sprüche", "Zitate", "Lustig", "Inspiration", "Camper-Life"]
-author:
-  name: "Camping Stories Team"
 readingTime: 8
 ---
 

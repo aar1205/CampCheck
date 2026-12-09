@@ -144,24 +144,26 @@ export default function ArticleCard({ post, variant = 'default' }: ArticleCardPr
           {/* Meta Information */}
           <div className={`flex items-center gap-6 mt-auto ${variant === 'compact' ? 'text-xs' : 'text-sm'} text-stone`}>
             {/* Author */}
-            <div className="flex items-center gap-2">
-              {post.author.avatar ? (
-                <div className={`relative ${variant === 'compact' ? 'w-7 h-7' : 'w-9 h-9'} rounded-full overflow-hidden flex-shrink-0 ring-2 ring-parchment`}>
-                  <Image
-                    src={post.author.avatar}
-                    alt={post.author.name}
-                    fill
-                    sizes={variant === 'compact' ? '28px' : '36px'}
-                    className="object-cover"
-                  />
-                </div>
-              ) : (
-                <div className={`${variant === 'compact' ? 'w-7 h-7' : 'w-9 h-9'} rounded-full bg-amber flex items-center justify-center text-forest-deep font-bold flex-shrink-0 `}>
-                  {post.author.name.charAt(0)}
-                </div>
-              )}
-              <span className="font-semibold text-charcoal ">{post.author.name}</span>
-            </div>
+            {post.author && (
+              <div className="flex items-center gap-2">
+                {post.author.avatar ? (
+                  <div className={`relative ${variant === 'compact' ? 'w-7 h-7' : 'w-9 h-9'} rounded-full overflow-hidden flex-shrink-0 ring-2 ring-parchment`}>
+                    <Image
+                      src={post.author.avatar}
+                      alt={post.author.name}
+                      fill
+                      sizes={variant === 'compact' ? '28px' : '36px'}
+                      className="object-cover"
+                    />
+                  </div>
+                ) : (
+                  <div className={`${variant === 'compact' ? 'w-7 h-7' : 'w-9 h-9'} rounded-full bg-amber flex items-center justify-center text-forest-deep font-bold flex-shrink-0 `}>
+                    {post.author.name.charAt(0)}
+                  </div>
+                )}
+                <span className="font-semibold text-charcoal ">{post.author.name}</span>
+              </div>
+            )}
 
             {/* Date - Mono Font */}
             <time dateTime={post.publishedAt} className="hidden sm:block  editorial-number">

@@ -9,8 +9,6 @@ category: "sonstiges"
 image: "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Berlin", "Wandern", "Gemeinsam", "Wandergruppen", "Natur", "Anfänger", "Outdoor", "FLINTA", "Familie"]
-author:
-  name: "Camping Stories Team"
 readingTime: 12
 ---
 

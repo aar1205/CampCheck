@@ -9,8 +9,6 @@ category: "sonstiges"
 image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Enduro", "Motorrad", "Wandern", "Camping", "Offroad", "Abenteuer", "Packliste"]
-author:
-  name: "Camping Stories Team"
 readingTime: 14
 ---
 

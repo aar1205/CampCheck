@@ -9,8 +9,6 @@ category: "sonstiges"
 image: "https://images.unsplash.com/photo-1551632811-561732d1e306?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Harz", "Single", "Wandern", "Solo", "Camping", "Natur", "Deutschland"]
-author:
-  name: "Camping Stories Team"
 readingTime: 10
 ---
 
@@ -26,7 +24,7 @@ readingTime: 10
 <div class="my-6 p-4 bg-purple-50 border-l-4 border-purple-400 rounded-r-lg">
   <p class="text-gray-800"><strong class="text-purple-700">Verwandte Artikel:</strong></p>
   <ul class="text-gray-700 mt-1 list-disc list-inside">
-    <li><a href="/posts/gemeinsam-wandern-berlin" class="text-purple-600 hover:text-purple-800 underline">Gemeinsam wandern in Berlin: Die besten Wandergruppen & Routen</a></li>
+    <li><a href="/kategorien/sonstiges/gemeinsam-wandern-berlin/" class="text-purple-600 hover:text-purple-800 underline">Gemeinsam wandern in Berlin: Die besten Wandergruppen & Routen</a></li>
   </ul>
 </div>
 

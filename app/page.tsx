@@ -1,7 +1,6 @@
 import Hero from '@/components/Hero';
 import ArticleCard from '@/components/ArticleCard';
 import CategoryCarousel from '@/components/CategoryCarousel';
-import Newsletter from '@/components/Newsletter';
 import AnimatedArchiveCard from '@/components/AnimatedArchiveCard';
 import type { Metadata } from 'next';
 import { getAllPosts } from '@/lib/posts';
@@ -140,9 +139,6 @@ export default async function Home() {
           </div>
         </div>
       </section>
-
-      {/* Newsletter Section */}
-      <Newsletter />
 
       {/* Animated Archive Teaser Section */}
       <section className="py-24 bg-gradient-to-br from-slate-50 via-white to-emerald-50/30 overflow-hidden">

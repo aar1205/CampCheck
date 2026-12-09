@@ -9,8 +9,6 @@ category: "camping-familie"
 image: "https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=1200&auto=format&fit=crop&q=80"
 featured: true
 tags: ["Camping mit Hund", "Holland", "Nordsee", "Zeeland", "Hundestrand", "Niederlande"]
-author:
-  name: "Camping Stories Team"
 readingTime: 11
 ---
 

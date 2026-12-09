@@ -9,8 +9,6 @@ category: "ausruestung-gear"
 image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&h=630&fit=crop"
 featured: true
 tags: ["schlauchboot", "camping am see", "angeln", "wassercamping", "boot", "outdoor"]
-author:
-  name: "Camping Stories Team"
 readingTime: 12
 ---
 
@@ -32,15 +30,15 @@ In diesem Guide zeige ich dir alles, was du über Schlauchboote fürs Camping wi
 
 ## Inhaltsverzeichnis
 
-- [Warum ein Schlauchboot dein Camping-Erlebnis verändert](#warum-ein-schlauchboot-dein-camping-erlebnis-verändert)
-- [Die richtige Größe für Camper](#die-richtige-größe-für-camper)
-- [Bodenarten: Was passt zu deinem Camping-Stil](#bodenarten-was-passt-zu-deinem-camping-stil)
-- [Material und Verarbeitung](#material-und-verarbeitung)
-- [Transport und Lagerung am Campingplatz](#transport-und-lagerung-am-campingplatz)
-- [Sicherheit auf dem Wasser](#sicherheit-auf-dem-wasser)
-- [Camping-Abenteuer mit dem Boot](#camping-abenteuer-mit-dem-boot)
-- [FAQ](#faq)
-- [Fazit](#fazit)
+- [Warum ein Schlauchboot dein Camping-Erlebnis verändert](#campcheck-abschnitt-warum-ein-schlauchboot-dein-camping-erlebnis-verändert)
+- [Die richtige Größe für Camper](#campcheck-abschnitt-die-richtige-größe-für-camper)
+- [Bodenarten: Was passt zu deinem Camping-Stil](#campcheck-abschnitt-bodenarten-was-passt-zu-deinem-camping-stil)
+- [Material und Verarbeitung](#campcheck-abschnitt-material-und-verarbeitung)
+- [Transport und Lagerung am Campingplatz](#campcheck-abschnitt-transport-und-lagerung-am-campingplatz)
+- [Sicherheit auf dem Wasser](#campcheck-abschnitt-sicherheit-auf-dem-wasser)
+- [Camping-Abenteuer mit dem Boot](#campcheck-abschnitt-camping-abenteuer-mit-dem-boot)
+- [FAQ](#campcheck-abschnitt-faq)
+- [Fazit](#campcheck-abschnitt-fazit)
 
 ---
 

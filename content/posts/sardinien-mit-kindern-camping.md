@@ -9,8 +9,6 @@ category: "camping-familie"
 image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Sardinien", "Camping mit Kindern", "Familienurlaub", "Italien", "Mittelmeer"]
-author:
-  name: "Camping Stories Team"
 readingTime: 8
 ---
 

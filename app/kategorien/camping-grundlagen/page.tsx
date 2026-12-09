@@ -5,12 +5,11 @@ import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/kategorien/camping-grundlagen/' },
-  title: 'Camping Grundlagen: Der perfekte Einstieg für Anfänger 2026',
-  description: 'Der ultimative Camping-Guide für Anfänger. Von der ersten Planung über Zelte, Checklisten bis hin zu Wetter-Tipps – starte dein Camping-Abenteuer richtig!',
-  keywords: ['camping für anfänger', 'camping tipps', 'camping guide', 'zelten lernen', 'camping anfänger'],
+  title: 'Camping für Anfänger: Die erste Tour planen',
+  description: 'Plane deinen ersten Campingtrip: einen Platz finden, das Zelt vorbereiten und mit einer Packliste alles Wichtige einpacken.',
   openGraph: {
-    title: 'Camping Grundlagen: Der perfekte Einstieg für Anfänger 2026',
-    description: 'Alles was Camping-Anfänger wissen müssen. Der komplette Guide mit Tipps zu Ausrüstung, Zelten, Planung und mehr für deinen ersten Camping-Trip.',
+    title: 'Camping für Anfänger: Die erste Tour planen',
+    description: 'So planst du deine erste Nacht auf dem Campingplatz. Mit Tipps zu Platzwahl, Zelt, Ausrüstung und einer Packliste zum Abhaken.',
     type: 'article',
     url: '/kategorien/camping-grundlagen/',
   },
@@ -23,34 +22,21 @@ export default async function CampingGrundlagenPage() {
         <main className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
-        Camping Grundlagen: Der perfekte Einstieg für Anfänger 2026
+        Camping für Anfänger: Die erste Tour planen
       </h1>
 
-      {/* Einleitung */}
-      <div className="text-base leading-relaxed mb-12 text-gray-700">
-        <p className="text-xl leading-relaxed mb-6">
-          Dein erstes Mal Camping – aufregend und vielleicht auch ein bisschen nervenaufreibend? 
-          Keine Sorge, jeder erfahrene Camper hat irgendwann angefangen. Ich erinnere mich noch 
-          gut an mein erstes Zeltlager: Das Zelt war falsch aufgebaut, die Luftmatratze hatte ein 
-          Loch, und ich habe die Taschenlampe vergessen. Trotzdem war es eines der schönsten 
-          Wochenenden meines Lebens.
+      <div className="mb-12">
+        <p className="mb-6 text-xl leading-relaxed text-gray-700">
+          Für deine erste Campingtour reicht ein Wochenende auf einem gut erreichbaren
+          Campingplatz. Entscheide zuerst, wie du anreist und wo du schläfst.
+          Probiere Zelt, Schlafsack und Isomatte vor der Abfahrt aus und prüfe das Wetter.
         </p>
-        <p className="mb-6">
-          In diesem umfassenden Guide für <strong>Camping-Anfänger</strong> findest du alles, was 
-          du für einen erfolgreichen Start ins Camping brauchst. Von der Planung und dem richtigen 
-          Zelt bis hin zu praktischen Checklisten und Wetter-Tipps – ich begleite dich Schritt für 
-          Schritt auf dem Weg zu deinem ersten Camping-Erlebnis.
-        </p>
-        <p className="mb-6">
-          Egal ob du mit dem Auto, dem Fahrrad oder zu Fuß unterwegs bist, ob du im Zelt, im Camper 
-          oder in einer Hütte übernachtest – die Grundlagen sind dieselben. Mit der richtigen 
-          Vorbereitung und dem nötigen Wissen wird dein erster <strong>Camping-Trip</strong> zum 
-          Erfolg.
-        </p>
-        <p>
-          Also schnapp dir einen Kaffee, lehn dich zurück, und lass uns gemeinsam in die Welt 
-          des Campings eintauchen!
-        </p>
+        <Link
+          href="/checklisten/"
+          className="inline-block rounded-lg bg-green-800 px-5 py-3 font-semibold text-white hover:bg-green-900"
+        >
+          Camping-Packliste zum Abhaken öffnen
+        </Link>
       </div>
 
       {/* Section 1: Camping für Anfänger */}
@@ -84,7 +70,7 @@ export default async function CampingGrundlagenPage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Die ersten Schritte als Camping-Anfänger</h3>
           <p className="mb-4">
             Starte nicht zu kompliziert. Dein erster Camping-Trip sollte Spaß machen, nicht 
-            überfordern. Hier ist mein Tipp für den Einstieg:
+            überfordern. So bereitest du dich vor:
           </p>
 
           <div className="overflow-x-auto mb-6">
@@ -812,11 +798,7 @@ export default async function CampingGrundlagenPage() {
             "@type": "CollectionPage",
             "name": "Camping Grundlagen",
             "description": "Der perfekte Einstieg für Camping-Anfänger. Von der Planung über Zelte, Checklisten bis hin zu Wetter-Tipps – starte dein Camping-Abenteuer richtig!",
-            "url": "https://camp-check.com/kategorien/camping-grundlagen",
-            "mainEntity": {
-              "@type": "ItemList",
-              "itemListElement": []
-            },
+            "url": "https://camp-check.com/kategorien/camping-grundlagen/",
             "publisher": {
               "@type": "Organization",
               "name": "CampCheck",

@@ -9,8 +9,6 @@ category: "geschenke-inspiration"
 image: "https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Geschenke", "Ausrüstung", "Camping-Zubehör", "Geschenkideen", "Outdoor", "Geschenk-Guide", "Camping 2026"]
-author:
-  name: "Camping Stories Team"
 readingTime: 10
 ---
 
@@ -36,19 +34,19 @@ Falls du gerade erst mit dem Camping anfängst: Auf unserer [Startseite findest 
 
 ## Inhaltsverzeichnis
 
-- [Die zuverlässige Stirnlampe mit Rotlicht](#1-die-zuverlaessige-stirnlampe-mit-rotlicht)
-- [Das kompakte Werkzeug fürs Lagerfeuer](#2-das-kompakte-werkzeug-fuers-lagerfeuer)
-- [Der praktische Wasserfilter für unterwegs](#3-der-praktische-wasserfilter-fuer-unterwegs)
-- [Die isolierte Trinkflasche, die nicht verbeult](#4-die-isolierte-trinkflasche-die-nicht-verbeult)
-- [Der kompakte Camping-Hocker](#5-der-kompakte-camping-hocker)
-- [Das trockene Pack-System für Kleinteile](#6-das-trockene-pack-system-fuer-kleinteile)
-- [Die universelle Seilrolle mit Karabiner](#7-die-universelle-seilrolle-mit-karabiner)
-- [Der persönliche Feuerstarter](#8-der-persoenliche-feuerstarter)
-- [Die isolierte Kaffeetasse fürs Zelt](#9-die-isolierte-kaffeetasse-fuers-zelt)
-- [Das ultraleichte Microfasertuch](#10-das-ultraleichte-microfasertuch)
-- [Häufige Fehler beim Geschenkekauf](#haeufige-fehler-beim-geschenkekauf)
-- [Checkliste: Geschenke für Camper](#checkliste-geschenke-fuer-camper)
-- [FAQ](#faq)
+- [Die zuverlässige Stirnlampe mit Rotlicht](#campcheck-abschnitt-1-die-zuverlässige-stirnlampe-mit-rotlicht)
+- [Das kompakte Werkzeug fürs Lagerfeuer](#campcheck-abschnitt-2-das-kompakte-werkzeug-fürs-lagerfeuer)
+- [Der praktische Wasserfilter für unterwegs](#campcheck-abschnitt-3-der-praktische-wasserfilter-für-unterwegs)
+- [Die isolierte Trinkflasche, die nicht verbeult](#campcheck-abschnitt-4-die-isolierte-trinkflasche-die-nicht-verbeult)
+- [Der kompakte Camping-Hocker](#campcheck-abschnitt-5-der-kompakte-camping-hocker)
+- [Das trockene Pack-System für Kleinteile](#campcheck-abschnitt-6-das-trockene-pack-system-für-kleinteile)
+- [Die universelle Seilrolle mit Karabiner](#campcheck-abschnitt-7-die-universelle-seilrolle-mit-karabiner)
+- [Der persönliche Feuerstarter](#campcheck-abschnitt-8-der-persönliche-feuerstarter)
+- [Die isolierte Kaffeetasse fürs Zelt](#campcheck-abschnitt-9-die-isolierte-kaffeetasse-fürs-zelt)
+- [Das ultraleichte Microfasertuch](#campcheck-abschnitt-10-das-ultraleichte-microfasertuch)
+- [Häufige Fehler beim Geschenkekauf](#campcheck-abschnitt-häufige-fehler-beim-geschenkekauf)
+- [Checkliste: Geschenke für Camper](#campcheck-abschnitt-checkliste-geschenke-für-camper)
+- [FAQ](#campcheck-abschnitt-faq)
 
 ---
 

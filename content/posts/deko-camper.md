@@ -10,8 +10,6 @@ category: "vanlife-camper"
 image: "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?w=1200&h=630&fit=crop"
 featured: false
 tags: ["camper-deko", "wohnmobil-einrichtung", "vanlife", "camping-tipps", "diy"]
-author:
-  name: "Camping Stories Team"
 readingTime: 13
 ---
 
@@ -29,8 +27,8 @@ Wenn du auf der Suche nach weiteren Inspirationen für dein Camper-Abenteuer bis
 <div class="my-6 p-4 bg-purple-50 border-l-4 border-purple-400 rounded-r-lg">
   <p class="text-gray-800"><strong class="text-purple-700">Verwandte Artikel:</strong></p>
   <ul class="text-gray-700 mt-1 list-disc list-inside">
-    <li><a href="/posts/camper-ausstellfenster" class="text-purple-600 hover:text-purple-800 underline">Camper Ausstellfenster: Der komplette Guide für Einbau & Kauf</a></li>
-    <li><a href="/posts/camping-im-pkw" class="text-purple-600 hover:text-purple-800 underline">Camping im PKW: Der ultimative Guide fürs Übernachten im Auto</a></li>
+    <li><a href="/kategorien/vanlife-camper/camper-ausstellfenster/" class="text-purple-600 hover:text-purple-800 underline">Camper Ausstellfenster: Der komplette Guide für Einbau & Kauf</a></li>
+    <li><a href="/kategorien/vanlife-camper/camping-im-pkw/" class="text-purple-600 hover:text-purple-800 underline">Camping im PKW: Der ultimative Guide fürs Übernachten im Auto</a></li>
   </ul>
 </div>
 

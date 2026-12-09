@@ -8,8 +8,6 @@ category: "camping-familie"
 image: "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&h=630&fit=crop"
 featured: true
 tags: ["Hund", "Camping mit Hund", "Hundeausrüstung", "Outdoor mit Hund", "Camping-Tipps", "Familie", "Checkliste"]
-author:
-  name: "Camping Stories Team"
 readingTime: 12
 ---
 
