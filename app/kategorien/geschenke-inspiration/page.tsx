@@ -27,7 +27,7 @@ export default async function GeschenkeInspirationPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Du suchst das perfekte Geschenk für einen Camper in deinem Leben? Egal ob Geburtstag, 
           Weihnachten, Jubiläum oder einfach so – Camping-Fans freuen sich über durchdachte Geschenke, 
@@ -61,7 +61,7 @@ export default async function GeschenkeInspirationPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Geschenke für Camper: Von praktisch bis kreativ
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Camper sind oft pragmatische Menschen. Sie schätzen Geschenke, die ihnen das Leben 
             unterwegs leichter machen oder ihre Outdoor-Erlebnisse bereichern. Gleichzeitig haben 
@@ -137,7 +137,7 @@ export default async function GeschenkeInspirationPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Geschenke für verschiedene Budgets
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Gute Geschenke müssen nicht teuer sein. Hier sind meine Empfehlungen für jeden 
             Geldbeutel:
@@ -315,7 +315,7 @@ export default async function GeschenkeInspirationPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Persönliche Geschenke und DIY-Ideen
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Selbstgemachte Geschenke haben einen besonderen Wert. Sie zeigen, dass du dir 
             Mühe gegeben hast und das Geschenk ist einzigartig. Hier sind meine besten 
@@ -410,7 +410,7 @@ export default async function GeschenkeInspirationPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Geschenke für spezielle Anlässe
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Je nach Anlass passen unterschiedliche Geschenke. Hier sind meine Empfehlungen 
             für die wichtigsten Gelegenheiten:
@@ -497,7 +497,7 @@ export default async function GeschenkeInspirationPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping-Sprüche und Zitate
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Ein passendes Zitat oder einen lustigen Spruch kannst du auf Karten, Geschenke 
             oder in eine persönliche Nachricht integrieren. Hier ist meine Sammlung der 

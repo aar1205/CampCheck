@@ -27,7 +27,7 @@ export default async function ZelteSchlafenPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Es gibt wenig Schlimmeres als eine schlaflose, kalte Nacht im Zelt. Ich 
           spreche aus Erfahrung – meine ersten Camping-Touren waren geprägt von 
@@ -62,7 +62,7 @@ export default async function ZelteSchlafenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Zelt-Kaufberatung: Den Schutz fürs Camping finden
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Dein Zelt ist dein Zuhause in der Natur. Es schützt dich vor Wetter, 
             Wind und neugierigen Blicken. Doch der Markt ist riesig – von 
@@ -186,7 +186,7 @@ export default async function ZelteSchlafenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Schlafsäcke: Warme Nächte garantiert
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Der <strong>schlafsack</strong> ist dein persönlicher Wärmespeicher in 
             der Nacht. Die Wahl des richtigen Schlafsacks ist entscheidend für 
@@ -302,7 +302,7 @@ export default async function ZelteSchlafenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Isomatten und Luftbetten: Komfort für die Nacht
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Eine gute Isolierung von unten ist mindestens so wichtig wie der Schlafsack. 
             Der Boden zieht enorm viel Wärme aus dem Körper – selbst der beste 
@@ -406,7 +406,7 @@ export default async function ZelteSchlafenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Schlafsysteme und Accessoires
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Das perfekte Schlafsystem besteht aus mehr als nur Schlafsack und Unterlage. 
             Mit den richtigen Accessoires optimierst du deinen Schlafkomfort und 
@@ -519,7 +519,7 @@ export default async function ZelteSchlafenPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping im Winter: Spezial-Ausrüstung
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Wintercamping ist etwas für Fortgeschrittene – aber mit der richtigen 
             Ausrüstung ein unvergessliches Erlebnis. Die verschneite Landschaft, 

@@ -27,7 +27,7 @@ export default async function AusruestungGearPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Die richtige Camping Ausrüstung kann den Unterschied zwischen einem traumhaften 
           Outdoor-Erlebnis und einer zeltenen Nacht voller Unannehmlichkeiten ausmachen. 
@@ -61,7 +61,7 @@ export default async function AusruestungGearPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Die Camping-Grundausstattung: Was du wirklich brauchst
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Bevor du dich in die endlosen Weiten des Camping-Zubehör stürzt, solltest 
             du wissen: Nicht alles, was verkauft wird, brauchst du auch wirklich. Die 
@@ -169,7 +169,7 @@ export default async function AusruestungGearPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Schlafsäcke und Isomatten: Warm und bequem schlafen
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Es gibt keinen schlimmeren Start in den Camping-Tag als eine durchfrorene, 
             schlaflose Nacht. Dein Schlafsystem ist das Herzstück deiner Camping 
@@ -317,7 +317,7 @@ export default async function AusruestungGearPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-800">
           Camping-Kocher und Outdoor-Küche
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Ein warmes Essen nach einem langen Tag in der Natur ist eines der schönsten 
             Dinge beim Camping. Die richtige Camping-Küche macht den Unterschied zwischen 
@@ -437,7 +437,7 @@ export default async function AusruestungGearPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Licht, Strom und Elektronik beim Camping
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Wenn die Sonne untergeht, wird gutes Licht zum unverzichtbaren Begleiter. 
             Stromversorgung ermöglicht Komfort und Sicherheit. Moderne Camping 
@@ -558,7 +558,7 @@ export default async function AusruestungGearPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Spezial-Ausrüstung für Outdoor-Aktivitäten
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Je nach Art deines Camping-Abenteuers benötigst du spezialisiertes Equipment. 
             Ein Angler hat andere Bedürfnisse als ein Biker oder Kletterer. Hier stelle 

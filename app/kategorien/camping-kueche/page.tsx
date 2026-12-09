@@ -27,7 +27,7 @@ export default async function CampingKuechePage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Es gibt wenig Befriedigenderes als eine selbstgekochte Mahlzeit nach einem 
           langen Tag in der Natur. Der Duft von frischem Kaffee am Morgen, das 
@@ -60,7 +60,7 @@ export default async function CampingKuechePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Die Camping-Küche einrichten
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Eine gut organisierte Camping-Küche ist die halbe Miete. Wer alles 
             parat hat und weiß, wo es ist, kocht entspannter und effizienter. 
@@ -167,7 +167,7 @@ export default async function CampingKuechePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping-Kocher im Vergleich
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Das Herzstück jeder Camping-Küche ist der Kocher. Die Auswahl ist riesig 
             – von kompakten Gaskochern für Solo-Trekker bis zu mehrflammigen 
@@ -303,7 +303,7 @@ export default async function CampingKuechePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Outdoor-Kochtechniken und Tipps
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Outdoor-Kochen unterscheidet sich vom Kochen zu Hause. Die Bedingungen 
             sind andere – Wind, begrenzte Arbeitsfläche, andere Hitzequellen. Mit 
@@ -399,7 +399,7 @@ export default async function CampingKuechePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping-Rezepte für jeden Anlass
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Gutes Essen gehoert zu einem gelungenen Camping-Trip dazu. Diese <strong>camping rezepte</strong> 
             sind einfach zuzubereiten, schmecken aber trotzdem hervorragend. Sie sind 
@@ -518,7 +518,7 @@ export default async function CampingKuechePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Lebensmittel lagern und transportieren
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Die richtige Lagerung von Lebensmitteln ist beim Camping essenziell. 
             Keiner möchte verderbliche Ware oder Lebensmittelvergiftungen. Mit 

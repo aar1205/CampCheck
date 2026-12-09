@@ -27,7 +27,7 @@ export default async function WildcampingPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Stell dir vor: Du wachst morgens auf, schaust aus dem Zelt und siehst nicht die Nachbarparzelle 
           mit ihrem aufblasbaren Flamingo, sondern eine unberührte Berglandschaft, einen stillen See oder 
@@ -60,7 +60,7 @@ export default async function WildcampingPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Was ist Wildcamping? Grundlagen und Begriffe
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Wildcamping bedeutet, außerhalb von dafür vorgesehenen Campingplätzen und Stellplätzen zu 
             übernachten – sei es im Zelt, unter einem Tarp, in einer Hängematte oder einfach im Schlafsack 
@@ -187,7 +187,7 @@ export default async function WildcampingPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Wildcamping in Deutschland: Gesetze und Regelungen
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Die rechtliche Lage beim Wildcamping in Deutschland ist komplex und oft missverstanden. 
             Viele glauben, Wildcamping sei generell verboten – das stimmt so nicht ganz. Die 
@@ -343,7 +343,7 @@ export default async function WildcampingPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Wildcamping in Europa: Ländervergleich
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Während Wildcamping in Deutschland streng reguliert ist, gibt es in Europa 
             Länder, die deutlich liberaler mit dem Thema umgehen. Für viele Outdoor-Fans 
@@ -499,7 +499,7 @@ export default async function WildcampingPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Ausrüstung für Wildcamping und Bushcraft
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Wildcamping erfordert eine andere Ausrüstung als Camping auf einem Campingplatz. 
             Du musst selbstversorgend sein, musst mit allen Wetterlagen klarkommen und darfst 
@@ -655,7 +655,7 @@ export default async function WildcampingPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Tipps für verantwortungsvolles Wildcamping
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Wildcamping bedeutet Verantwortung. Du bist Gast in einem empfindlichen Ökosystem, 
             und dein Verhalten hat direkte Auswirkungen auf die Natur. Wenn wir Wildcamping als 

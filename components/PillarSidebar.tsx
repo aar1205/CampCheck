@@ -1,139 +1,139 @@
-import { getAllCategories, getCategoryBySlug } from '@/lib/categories';
-import { getAllPosts } from '@/lib/posts';
-import ContentTree from './ContentTree';
+import { getPostsByCategory } from '@/lib/posts';
+import { getCategoryBySlug } from '@/lib/categories';
+import Link from 'next/link';
+import {
+  Clock, ChevronRight, Home, LayoutGrid, Archive,
+  Tent, Gift, Car, Backpack, Flame, MapPin, TreePine, Users, Shield, Leaf, Compass, FileText
+} from 'lucide-react';
+
+const iconMap: Record<string, React.ElementType> = {
+  Tent,
+  Gift,
+  Car,
+  Backpack,
+  Flame,
+  MapPin,
+  TreePine,
+  Users,
+  Shield,
+  Leaf,
+  Compass,
+  FileText,
+};
+
+function CategoryIcon({ name, className }: { name: string; className?: string }) {
+  const Icon = iconMap[name] || FileText;
+  return <Icon className={`w-6 h-6 flex-shrink-0 ${className || 'text-green-700'}`} aria-hidden="true" />;
+}
 
 interface PillarSidebarProps {
   currentCategory: string;
+  currentSlug?: string;
 }
 
-interface Post {
-  slug: string;
-  title: string;
-  readingTime: number;
-}
-
-interface CategoryWithPosts {
-  category: {
-    slug: string;
-    name: string;
-    description: string;
-    icon: string;
-  };
-  posts: Post[];
-  count: number;
-}
-
-export default async function PillarSidebar({ currentCategory }: PillarSidebarProps) {
-  // Lade alle Kategorien und Posts
-  const [categories, posts] = await Promise.all([
-    getAllCategories(),
-    getAllPosts(),
+export default async function PillarSidebar({ currentCategory, currentSlug }: PillarSidebarProps) {
+  const [category, posts] = await Promise.all([
+    getCategoryBySlug(currentCategory),
+    getPostsByCategory(currentCategory),
   ]);
 
-  // Gruppiere Posts nach Kategorien
-  const postsByCategory = new Map<string, Post[]>();
-  
-  posts.forEach((post) => {
-    const categoryPosts = postsByCategory.get(post.category) || [];
-    categoryPosts.push({
-      slug: post.slug,
-      title: post.title,
-      readingTime: post.readingTime,
-    });
-    postsByCategory.set(post.category, categoryPosts);
-  });
-
-  // Erstelle CategoryWithPosts Array
-  const categoriesWithPosts: CategoryWithPosts[] = categories.map((category) => {
-    const categoryPosts = postsByCategory.get(category.slug) || [];
-    return {
-      category: {
-        slug: category.slug,
-        name: category.name,
-        description: category.description,
-        icon: category.icon,
-      },
-      posts: categoryPosts,
-      count: categoryPosts.length,
-    };
-  });
-
-  // Sortiere nach Anzahl der Posts (absteigend)
-  categoriesWithPosts.sort((a, b) => b.count - a.count);
+  if (!category || posts.length === 0) return null;
 
   return (
-    <aside className="w-full lg:w-80 xl:w-96 flex-shrink-0">
-      <div className="lg:sticky lg:top-24">
-        <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
-          <svg
-            className="w-5 h-5 text-green-600"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M4 6h16M4 12h16M4 18h16"
-            />
-          </svg>
-          Alle Kategorien & Artikel
-        </h3>
-        
-        {/* Aktuelle Kategorie Badge */}
-        {currentCategory && (
-          <div className="mb-4 p-3 bg-green-50 border border-green-200 rounded-lg">
-            <span className="text-sm text-gray-600">Aktuelle Kategorie:</span>
-            <div className="font-semibold text-green-800">
-              {getCategoryBySlug(currentCategory)?.name || currentCategory}
-            </div>
+    <aside className="w-full lg:w-80 xl:w-80 flex-shrink-0">
+      <div className="lg:sticky lg:top-24 space-y-6">
+        {/* Header */}
+        <div className="bg-white rounded-xl border border-gray-200/80 shadow-sm overflow-hidden">
+          <div className="px-5 py-4 bg-gradient-to-r from-[#2d3a2e] to-[#3d4d3e]">
+            <Link
+              href={`/kategorien/${category.slug}`}
+              className="group flex items-center gap-3"
+            >
+              <CategoryIcon name={category.icon} className="text-white" />
+              <div>
+                <h3 className="font-semibold text-white text-sm leading-tight group-hover:text-amber-200 transition-colors">
+                  {category.name}
+                </h3>
+                <p className="text-xs text-amber-100/80 mt-0.5">
+                  {posts.length} Artikel
+                </p>
+              </div>
+            </Link>
           </div>
-        )}
 
-        {/* ContentTree mit allen Kategorien */}
-        <ContentTree 
-          categories={categoriesWithPosts} 
-          defaultExpanded={false}
-          showEmptyCategories={true}
-        />
+          {/* Article List */}
+          <nav className="py-2">
+            <ul className="space-y-0.5">
+              {posts.map((post) => {
+                const isActive = currentSlug === post.slug;
+                const isPillar = !currentSlug;
 
-        {/* Zusätzliche Navigation */}
-        <div className="mt-6 p-4 bg-gray-50 rounded-lg border border-gray-200">
-          <h4 className="font-semibold text-gray-800 mb-2">Weitere Links</h4>
-          <ul className="space-y-2 text-sm">
+                return (
+                  <li key={post.slug}>
+                    <Link
+                      href={`/kategorien/${category.slug}/${post.slug}`}
+                      className={`
+                        group flex items-start gap-3 px-5 py-2.5 text-sm transition-all duration-150
+                        ${isActive
+                          ? 'bg-green-50/80 border-l-2 border-green-600 text-green-900'
+                          : 'border-l-2 border-transparent text-gray-700 hover:bg-gray-50 hover:text-gray-900'
+                        }
+                      `}
+                    >
+                      <ChevronRight
+                        className={`w-3.5 h-3.5 mt-0.5 flex-shrink-0 transition-colors ${
+                          isActive ? 'text-green-600' : 'text-gray-400 group-hover:text-gray-600'
+                        }`}
+                      />
+                      <div className="flex-1 min-w-0">
+                        <span className={`block leading-snug ${isActive ? 'font-medium' : ''}`}>
+                          {post.title}
+                        </span>
+                        <span className="flex items-center gap-1 mt-1 text-xs text-gray-400">
+                          <Clock className="w-3 h-3" />
+                          {post.readingTime} Min.
+                        </span>
+                      </div>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
+          </nav>
+        </div>
+
+        {/* Quick Links */}
+        <div className="bg-gray-50/80 rounded-xl border border-gray-200/60 px-5 py-4">
+          <h4 className="text-xs font-semibold text-gray-500 uppercase tracking-wider mb-3">
+            Navigation
+          </h4>
+          <ul className="space-y-2">
             <li>
-              <a 
-                href="/kategorien" 
-                className="text-blue-600 hover:text-blue-800 hover:underline flex items-center gap-2"
+              <Link
+                href="/"
+                className="flex items-center gap-2 text-sm text-gray-600 hover:text-gray-900 transition-colors"
               >
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
-                </svg>
+                <Home className="w-4 h-4 text-gray-400" />
+                Startseite
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/kategorien"
+                className="flex items-center gap-2 text-sm text-gray-600 hover:text-gray-900 transition-colors"
+              >
+                <LayoutGrid className="w-4 h-4 text-gray-400" />
                 Alle Kategorien
-              </a>
+              </Link>
             </li>
             <li>
-              <a 
-                href="/archiv" 
-                className="text-blue-600 hover:text-blue-800 hover:underline flex items-center gap-2"
+              <Link
+                href="/archiv"
+                className="flex items-center gap-2 text-sm text-gray-600 hover:text-gray-900 transition-colors"
               >
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                </svg>
-                Alle Artikel
-              </a>
-            </li>
-            <li>
-              <a 
-                href="/checklisten" 
-                className="text-blue-600 hover:text-blue-800 hover:underline flex items-center gap-2"
-              >
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
-                </svg>
-                Checklisten
-              </a>
+                <Archive className="w-4 h-4 text-gray-400" />
+                Archiv
+              </Link>
             </li>
           </ul>
         </div>

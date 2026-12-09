@@ -27,7 +27,7 @@ export default async function NachhaltigkeitPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Camping bedeutet Naturerlebnis – doch genau diese Natur müssen wir schützen. 
           Jeder Camper hinterlässt einen ökologischen Fußabdruck, egal ob im Zelt, 
@@ -63,7 +63,7 @@ export default async function NachhaltigkeitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Zero Waste Camping: Müll vermeiden unterwegs
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Zero Waste bedeutet nicht, absolut keinen Müll zu produzieren – das ist 
             auf Reisen kaum möglich. Es bedeutet, Müll so weit wie möglich zu reduzieren 
@@ -202,7 +202,7 @@ export default async function NachhaltigkeitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Eco Campingplätze: Nachhaltig übernachten
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Nicht alle Campingplätze sind gleich. Es gibt eine wachsende Zahl an 
             Eco Campingplätzen, die besonderen Wert auf Nachhaltigkeit legen. 
@@ -313,7 +313,7 @@ export default async function NachhaltigkeitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Leave No Trace: Die 7 Prinzipien
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Leave No Trace (auf Deutsch: „Hinterlasse keine Spuren") ist eine 
             Outdoor-Ethik, die ursprünglich in den USA entwickelt wurde und mittlerweile 
@@ -436,7 +436,7 @@ export default async function NachhaltigkeitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Nachhaltige Camping-Ausrüstung
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Die Ausrüstung, die wir nutzen, hat einen großen Einfluss auf unsere 
             ökologische Bilanz. Hier ist, worauf du beim Kauf achten solltest:
@@ -567,7 +567,7 @@ export default async function NachhaltigkeitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Umweltfreundliche Fortbewegung
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Der An- und Abreise kommt eine große Bedeutung zu – oft ist der 
             Transport der klimaintensivste Teil einer Campingreise. Hier sind 

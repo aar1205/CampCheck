@@ -27,7 +27,7 @@ export default async function CampingFamiliePage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Camping mit Familie – das klingt für manche nach Chaos, nassem Wetter und schlaflosen Nächten. 
           Doch wer einmal die strahlenden Augen seiner Kinder beim Aufwachen in der Natur gesehen hat, 
@@ -63,7 +63,7 @@ export default async function CampingFamiliePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Warum Camping mit Familie die beste Urlaubsform ist
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Camping mit Familie bietet Vorteile, die kein Hotel und keine Ferienwohnung bieten kann. 
             Die Kinder haben Platz zum Toben, die Erwachsenen entspannen im Grünen, und gemeinsam 
@@ -146,7 +146,7 @@ export default async function CampingFamiliePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping-Ausrüstung für Familien: Was du wirklich brauchst
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Die richtige Ausrüstung ist der Schlüssel zu einem entspannten Familiencamping-Urlaub. 
             Mit Kindern gibt es einige Besonderheiten zu beachten, die über das normale Camping-Equipment 
@@ -245,7 +245,7 @@ export default async function CampingFamiliePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Campingplätze für Familien: Worauf du achten solltest
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Nicht jeder Campingplatz ist für Familien geeignet. Ein kinderfreundlicher Platz 
             bietet mehr als nur einen Spielplatz. Er sollte auf die Bedürfnisse von Familien 
@@ -363,7 +363,7 @@ export default async function CampingFamiliePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Aktivitäten beim Familiencamping: Nie Langeweile aufkommen lassen
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             "Mama, mir ist langweilig" – dieser Satz ist beim Familiencamping so gut wie 
             ausgeschlossen, wenn du die richtigen Aktivitäten parat hast. Die Natur bietet 
@@ -480,7 +480,7 @@ export default async function CampingFamiliePage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Praktische Tipps für erfolgreiches Camping mit Familie
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Nach vielen Familiencamping-Urlauben habe ich einige Dinge gelernt – oft auf 
             die harte Tour. Diese praktischen Tipps helfen dir, typische Stolpersteine zu 

@@ -27,7 +27,7 @@ export default async function SicherheitGesundheitPage() {
       </h1>
 
       {/* Einleitung */}
-      <div className="prose prose-lg mb-12 text-gray-700">
+      <div className="text-base leading-relaxed mb-12 text-gray-700">
         <p className="text-xl leading-relaxed mb-6">
           Camping bedeutet Freiheit, Abenteuer und Naturverbundenheit. Aber es bedeutet auch, 
           sich von der gewohnten Infrastruktur zu entfernen und Verantwortung für die eigene 
@@ -62,7 +62,7 @@ export default async function SicherheitGesundheitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Erste Hilfe beim Camping: Das richtige Equipment
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Eine gut sortierte Erste-Hilfe-Tasche ist auf keiner Camping-Tour verzichtbar. 
             Aber was gehört wirklich hinein? Und wie unterscheidet sich ein Camping-Erste-Hilfe-Set 
@@ -187,7 +187,7 @@ export default async function SicherheitGesundheitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Camping mit Medikamenten und chronischen Erkrankungen
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Chronische Erkrankungen oder regelmäßige Medikamenteneinnahme sind kein Grund, 
             auf Camping zu verzichten. Mit der richtigen Vorbereitung kannst du auch mit 
@@ -310,7 +310,7 @@ export default async function SicherheitGesundheitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Gefahren im Wald und wie du sie vermeidest
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Der Wald ist ein wunderbarer Ort, aber er birgt auch Gefahren. Das Wichtigste 
             ist, diese Gefahren zu kennen und zu wissen, wie man ihnen begegnet.
@@ -410,7 +410,7 @@ export default async function SicherheitGesundheitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Zecken, Mücken und andere Plagegeister
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Kleine Tiere können große Probleme verursachen. Zecken, Mücken und andere 
             Insekten können Krankheiten übertragen oder den Urlaub zur Qual machen. 
@@ -546,7 +546,7 @@ export default async function SicherheitGesundheitPage() {
         <h2 className="text-2xl font-bold mb-4 text-gray-900">
           Sicherheit auf dem Campingplatz
         </h2>
-        <div className="prose prose-lg text-gray-700">
+        <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
             Auch auf einem Campingplatz gibt es Sicherheitsaspekte zu beachten. Obwohl 
             Campingplätze meist sicher sind, solltest du einige Grundregeln befolgen.
