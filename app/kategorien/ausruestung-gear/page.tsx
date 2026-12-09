@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Camping Ausrüstung: Der komplette Gear-Guide 2026 | CampCheck',
+  alternates: { canonical: '/kategorien/ausruestung-gear/' },
+  title: 'Camping Ausrüstung: Der komplette Gear-Guide 2026',
   description: 'Der ultimative Guide für Camping Ausrüstung & Gear. Von der Grundausstattung bis zur High-End-Equipment – finde alles, was du fürs Camping brauchst.',
   keywords: ['camping ausrüstung', 'camping gear', 'camping equipment', 'outdoor ausrüstung', 'camping zubehoer'],
   openGraph: {
     title: 'Camping Ausrüstung: Der komplette Gear-Guide 2026',
     description: 'Der ultimative Guide für Camping Ausrüstung & Gear. Von der Grundausstattung bis zur High-End-Equipment.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/ausruestung-gear',
+    url: '/kategorien/ausruestung-gear/',
   },
 };
 

@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Camping mit Familie: Der komplette Guide 2026 | CampCheck',
+  alternates: { canonical: '/kategorien/camping-familie/' },
+  title: 'Camping mit Familie: Der komplette Guide 2026',
   description: 'Camping mit Familie - Der ultimative Guide für unvergessliche Urlaube mit Kindern. Tipps zu Ausrüstung, Reisezielen & Aktivitäten für die ganze Familie.',
   keywords: ['Camping mit Familie', 'Familiencamping', 'Camping mit Kindern', 'Familienurlaub Camping', 'Campingplätze für Familien'],
   openGraph: {
     title: 'Camping mit Familie: Der komplette Guide 2026',
     description: 'Der ultimative Guide für unvergessliche Familiencamping-Urlaube. Mit praktischen Tipps, Reisezielen & Aktivitäten für die ganze Familie.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/camping-familie',
+    url: '/kategorien/camping-familie/',
   },
 };
 

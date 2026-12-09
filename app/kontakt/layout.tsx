@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/kontakt/' },
   title: 'Kontakt',
   description: 'Kontaktiere uns bei Fragen, Anregungen oder Kooperationsmöglichkeiten. Wir freuen uns auf deine Nachricht und antworten in der Regel innerhalb von 24-48 Stunden.',
   openGraph: {

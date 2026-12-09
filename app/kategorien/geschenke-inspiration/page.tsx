@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Geschenke für Camper: Die besten Ideen 2026 | CampCheck',
+  alternates: { canonical: '/kategorien/geschenke-inspiration/' },
+  title: 'Geschenke für Camper: Die besten Ideen 2026',
   description: 'Die besten Geschenkideen für Camper 2026. Von praktischer Ausrüstung bis zu personalisierten DIY-Ideen - finde das perfekte Geschenk für Outdoor-Fans.',
   keywords: ['camping geschenke', 'geschenkideen camper', 'outdoor geschenke', 'geschenke für camper', 'camping geschenkideen'],
   openGraph: {
     title: 'Geschenke für Camper: Die besten Ideen 2026',
     description: 'Inspiration für die perfekten Geschenke für Camper. Praktisch, kreativ und persönlich - für jeden Anlass und jedes Budget.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/geschenke-inspiration',
+    url: '/kategorien/geschenke-inspiration/',
   },
 };
 

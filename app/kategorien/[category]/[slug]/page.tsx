@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getPostBySlug, getAllPosts, getRelatedPosts } from '@/lib/posts';
+import { getPostBySlug, getAllPosts } from '@/lib/posts';
+import { pageUrl, serializeJsonLd, siteUrl } from '@/lib/site';
 import { getCategoryBySlug } from '@/lib/categories';
 import Link from 'next/link';
 import Image from 'next/image';
@@ -21,17 +22,32 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return { title: 'Artikel nicht gefunden' };
   }
 
+  const title = post.metaTitle || post.title;
+  const description = post.metaDescription || post.excerpt;
+  const url = pageUrl('/kategorien/' + category + '/' + slug);
+
   return {
-    title: post.metaTitle || post.title,
-    description: post.metaDescription || post.excerpt,
+    title,
+    description,
+    authors: [{ name: post.author.name }],
+    alternates: { canonical: url },
     openGraph: {
-      title: post.metaTitle || post.title,
-      description: post.metaDescription || post.excerpt,
+      title,
+      description,
+      url,
+      locale: 'de_DE',
+      siteName: 'CampCheck',
       type: 'article',
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
       authors: [post.author.name],
       images: [{ url: post.image }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [post.image],
     },
   };
 }
@@ -53,7 +69,20 @@ export default async function ArticlePage({ params }: Props) {
   }
 
   const categoryData = getCategoryBySlug(post.category);
-  const relatedPosts = await getRelatedPosts(post.slug, 3);
+  const url = pageUrl('/kategorien/' + category + '/' + slug);
+  const articleData = {
+    '@context': 'https://schema.org',
+    '@type': 'BlogPosting',
+    mainEntityOfPage: url,
+    headline: post.title,
+    description: post.metaDescription || post.excerpt,
+    inLanguage: 'de',
+    image: new URL(post.image, siteUrl).href,
+    datePublished: post.publishedAt,
+    dateModified: post.updatedAt,
+    author: { '@type': 'Organization', name: post.author.name },
+    publisher: { '@type': 'Organization', name: 'CampCheck', url: pageUrl('/') },
+  };
 
   const formatDate = (dateString: string): string => {
     const date = new Date(dateString);
@@ -77,6 +106,10 @@ export default async function ArticlePage({ params }: Props) {
         />
 
         <article className="mt-8">
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: serializeJsonLd(articleData) }}
+          />
           {/* Header */}
           <header className="mb-8">
             {categoryData && (
@@ -112,6 +145,11 @@ export default async function ArticlePage({ params }: Props) {
               <time dateTime={post.publishedAt} className="editorial-number">
                 {formatDate(post.publishedAt)}
               </time>
+              {post.updatedAt && (
+                <time dateTime={post.updatedAt} className="editorial-number">
+                  Aktualisiert am {formatDate(post.updatedAt)}
+                </time>
+              )}
               <span className="flex items-center gap-1.5 editorial-number">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -134,7 +172,10 @@ export default async function ArticlePage({ params }: Props) {
 
           {/* Content */}
           <div className="prose prose-lg max-w-none prose-headings:text-gray-900 prose-p:text-gray-700 prose-a:text-blue-600 prose-a:hover:text-blue-800 prose-strong:text-gray-900 prose-li:text-gray-700 prose-table:text-gray-700">
-            <ReactMarkdown remarkPlugins={[remarkGfm]}>
+            <ReactMarkdown
+              remarkPlugins={[remarkGfm]}
+              components={{ h1: ({ children }) => <h2>{children}</h2> }}
+            >
               {post.content}
             </ReactMarkdown>
           </div>

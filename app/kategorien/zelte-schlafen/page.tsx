@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Zelte & Schlafen: Finde das perfekte Nachtlager | CampCheck',
+  alternates: { canonical: '/kategorien/zelte-schlafen/' },
+  title: 'Zelte & Schlafen: Finde das perfekte Nachtlager',
   description: 'Der ultimative Guide für Zelte, Schlafsäcke und Outdoor-Schlafkomfort. Finde das perfekte Nachtlager für erholsame Nächte beim Camping.',
   keywords: ['camping zelt', 'schlafsack', 'camping bett', 'outdoor schlafen', 'isomatte', 'luftbett'],
   openGraph: {
     title: 'Zelte & Schlafen: Finde das perfekte Nachtlager',
     description: 'Der ultimative Guide für Zelte, Schlafsäcke und Outdoor-Schlafkomfort.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/zelte-schlafen',
+    url: '/kategorien/zelte-schlafen/',
   },
 };
 

@@ -14,7 +14,7 @@ export default function Hero({
   subtitle = 'Entdecke die besten Tipps, Guides und Ausrüstung für unvergessliche Camping-Erlebnisse',
   backgroundImage = 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=2000&q=80',
   ctaText = 'Alle Artikel entdecken',
-  ctaLink = '/blog',
+  ctaLink = '/archiv/',
   fullHeight = true,
 }: HeroProps) {
   return (

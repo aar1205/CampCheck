@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Sicherheit & Gesundheit beim Camping: Der komplette Guide | CampCheck',
+  alternates: { canonical: '/kategorien/sicherheit-gesundheit/' },
+  title: 'Sicherheit & Gesundheit beim Camping: Der komplette Guide',
   description: 'Camping Sicherheit Guide - Erste Hilfe, Gesundheitstipps, Zeckenschutz und wie du Gefahren im Wald vermeidest. Für ein sicheres Camping-Erlebnis.',
   keywords: ['camping sicherheit', 'camping erste hilfe', 'camping gesundheit', 'zeckenschutz camping', 'camping gefahren'],
   openGraph: {
     title: 'Sicherheit & Gesundheit beim Camping: Der komplette Guide',
     description: 'Alles über Sicherheit und Gesundheit beim Camping. Erste-Hilfe-Tipps, Krankheitsvorbeugung und wie du dich vor Gefahren in der Natur schützt.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/sicherheit-gesundheit',
+    url: '/kategorien/sicherheit-gesundheit/',
   },
 };
 

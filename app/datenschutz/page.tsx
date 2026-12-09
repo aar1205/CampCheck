@@ -3,6 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/datenschutz/' },
   title: 'Datenschutzerklärung',
   description: 'Datenschutzerklärung von CampCheck. Informationen zur Erhebung, Verarbeitung und Nutzung personenbezogener Daten gemäß DSGVO.',
   openGraph: {

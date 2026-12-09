@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { pageUrl, serializeJsonLd } from '@/lib/site';
 
 interface BreadcrumbItem {
   name: string;
@@ -13,8 +14,6 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
   // Generate JSON-LD structured data for SEO (BreadcrumbList)
   // https://developers.google.com/search/docs/appearance/structured-data/breadcrumb
   const generateJsonLd = () => {
-    const baseUrl = 'https://camp-check.com';
-
     const itemListElement = items.map((item, index) => {
       const listItem: {
         '@type': 'ListItem';
@@ -30,7 +29,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
       // Include item URL for all items except the last one
       // For the last item, Google will use the current page URL automatically
       if (item.href) {
-        listItem.item = `${baseUrl}${item.href}`;
+        listItem.item = pageUrl(item.href);
       }
 
       return listItem;
@@ -48,7 +47,7 @@ export default function Breadcrumbs({ items }: BreadcrumbsProps) {
       {/* JSON-LD Structured Data for Breadcrumbs */}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(generateJsonLd()) }}
+        dangerouslySetInnerHTML={{ __html: serializeJsonLd(generateJsonLd()) }}
       />
 
       {/* Visual Breadcrumb Navigation */}

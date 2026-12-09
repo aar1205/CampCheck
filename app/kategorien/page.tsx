@@ -5,6 +5,7 @@ import CategoryCard from '@/components/CategoryCard';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/kategorien/' },
   title: 'Kategorien',
   description: 'Entdecke unsere Camping-Kategorien: Von Camping-Grundlagen über Ausrüstung und Zelte bis zu Camping-Küche, Familie, Wildcamping und den schönsten Campingplätzen.',
 };
@@ -37,7 +38,7 @@ export default async function KategorienPage() {
           </h1>
           <p className="text-lg text-gray-600 max-w-3xl">
             Entdecke unsere Camping-Kategorien und finde genau die Artikel, die dich interessieren.
-            Von Anfänger-Guides über Ausrüstungs-Tests bis zu den schönsten Campingplätzen –
+            Von Tipps für Einsteiger über Ausrüstung bis zu Campingplätzen –
             hier findest du alle Themen übersichtlich sortiert.
           </p>
         </header>

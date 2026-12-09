@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, Source_Serif_4, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
+import { siteUrl } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -25,15 +26,17 @@ const jetbrains = JetBrains_Mono({
   weight: ["400", "500"],
 });
 
+const siteTitle = "CampCheck – Camping-Tipps, Packlisten und Ausrüstung";
+const siteDescription = "Plane deinen nächsten Campingurlaub mit Checklisten zum Abhaken und Ausdrucken sowie Ratgebern zu Zelten, Ausrüstung und Camping mit Kindern.";
+const shareImage = "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&h=630&q=80";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://camp-check.com"),
+  metadataBase: new URL(siteUrl),
   title: {
-    default: "CampCheck - Dein Guide für Camping & Outdoor",
+    default: siteTitle,
     template: "%s | CampCheck",
   },
-  description:
-    "Entdecke die besten Camping-Tipps, Ausrüstungsguides und Campingplatz-Empfehlungen für unvergessliche Outdoor-Abenteuer.",
-  keywords: ["camping", "outdoor", "zelten", "campingplatz", "ausrüstung"],
+  description: siteDescription,
   authors: [{ name: "CampCheck Team" }],
   creator: "CampCheck",
   publisher: "CampCheck",
@@ -59,14 +62,12 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "de_DE",
-    url: "https://camp-check.com",
     siteName: "CampCheck",
-    title: "CampCheck - Dein Guide für Camping & Outdoor",
-    description:
-      "Entdecke die besten Camping-Tipps, Ausrüstungsguides und Campingplatz-Empfehlungen für unvergessliche Outdoor-Abenteuer.",
+    title: siteTitle,
+    description: siteDescription,
     images: [
       {
-        url: "/og-image.jpg",
+        url: shareImage,
         width: 1200,
         height: 630,
         alt: "CampCheck - Dein Camping Guide",
@@ -75,10 +76,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "CampCheck - Dein Guide für Camping & Outdoor",
-    description:
-      "Entdecke die besten Camping-Tipps, Ausrüstungsguides und Campingplatz-Empfehlungen für unvergessliche Outdoor-Abenteuer.",
-    images: ["/og-image.jpg"],
+    title: siteTitle,
+    description: siteDescription,
+    images: [shareImage],
   },
   robots: {
     index: true,

@@ -3,13 +3,17 @@ import ArticleCard from '@/components/ArticleCard';
 import CategoryCarousel from '@/components/CategoryCarousel';
 import Newsletter from '@/components/Newsletter';
 import AnimatedArchiveCard from '@/components/AnimatedArchiveCard';
-import { getAllPosts, getFeaturedPosts } from '@/lib/posts';
+import type { Metadata } from 'next';
+import { getAllPosts } from '@/lib/posts';
 import { getAllCategories } from '@/lib/categories';
 import Link from 'next/link';
 
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
+
 export default async function Home() {
   const allPosts = await getAllPosts();
-  const featuredPosts = await getFeaturedPosts();
   const categories = getAllCategories();
 
   // Get latest 6 posts for the "Neueste Artikel" section
@@ -18,7 +22,13 @@ export default async function Home() {
   return (
     <>
       {/* Hero Section - Full Height */}
-      <Hero fullHeight />
+      <Hero
+        title="Camping-Tipps und Packlisten"
+        subtitle="Plane deinen Campingurlaub mit Checklisten zum Abhaken und Ratgebern zu Zelten, Ausrüstung und Camping mit Kindern."
+        ctaText="Camping-Packlisten öffnen"
+        ctaLink="/checklisten/"
+        fullHeight
+      />
 
       {/* Featured/Latest Articles Section - Modern Redesign */}
       <section className="py-20 bg-gradient-to-b from-white via-gray-50/50 to-white">
@@ -47,7 +57,7 @@ export default async function Home() {
               
               {/* Subtitle */}
               <p className="text-xl text-gray-600 leading-relaxed">
-                Tauche ein in unsere neuesten Camping-Guides, Ausrüstungs-Tests und Outdoor-Abenteuer. 
+                Entdecke unsere neuesten Camping-Ratgeber, Ausrüstungstipps und Ideen für unterwegs.
                 Von Anfänger-Tipps bis zum Profi-Know-how.
               </p>
             </div>
@@ -175,19 +185,19 @@ export default async function Home() {
                     <svg className="w-6 h-6 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
-                    <span>Wohnmobil-Checkliste</span>
+                    <span>Checkliste fürs Wildcamping</span>
                   </li>
                   <li className="flex items-center gap-3 text-white">
                     <svg className="w-6 h-6 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
-                    <span>Camping mit Kindern Checkliste</span>
+                    <span>Checkliste fürs Camping mit Kindern</span>
                   </li>
                   <li className="flex items-center gap-3 text-white">
                     <svg className="w-6 h-6 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
-                    <span>Outdoor-Küche Checkliste</span>
+                    <span>Checkliste fürs Wintercamping</span>
                   </li>
                 </ul>
 

@@ -1,38 +1,11 @@
 'use client';
 
-import { useRef, useEffect, useState, useMemo } from 'react';
+import { useRef, useMemo } from 'react';
 import Link from 'next/link';
 import { motion, useMotionValue, useSpring, useTransform, useInView } from 'framer-motion';
 
 interface AnimatedArchiveCardProps {
   postCount: number;
-}
-
-// Smooth counter animation
-function AnimatedCounter({ value, duration = 2 }: { value: number; duration?: number }) {
-  const [count, setCount] = useState(0);
-  const ref = useRef<HTMLSpanElement>(null);
-  const isInView = useInView(ref, { once: true });
-
-  useEffect(() => {
-    if (!isInView) return;
-    
-    let startTime: number;
-    const animate = (currentTime: number) => {
-      if (!startTime) startTime = currentTime;
-      const progress = Math.min((currentTime - startTime) / (duration * 1000), 1);
-      const easeOutQuart = 1 - Math.pow(1 - progress, 4);
-      setCount(Math.floor(easeOutQuart * value));
-      
-      if (progress < 1) {
-        requestAnimationFrame(animate);
-      }
-    };
-    
-    requestAnimationFrame(animate);
-  }, [isInView, value, duration]);
-
-  return <span ref={ref}>{count}</span>;
 }
 
 export default function AnimatedArchiveCard({ postCount }: AnimatedArchiveCardProps) {
@@ -209,7 +182,7 @@ export default function AnimatedArchiveCard({ postCount }: AnimatedArchiveCardPr
                 Entdecke alle{' '}
                 <span className="relative inline-block">
                   <span className="text-amber-600">
-                    <AnimatedCounter value={postCount} />
+                    {postCount}
                   </span>
                   <motion.svg
                     className="absolute -bottom-2 left-0 w-full h-3 text-orange-400"
@@ -447,7 +420,7 @@ export default function AnimatedArchiveCard({ postCount }: AnimatedArchiveCardPr
                   </div>
                   <div>
                     <div className="text-lg font-bold text-emerald-950">
-                      <AnimatedCounter value={postCount} />
+                      {postCount}
                     </div>
                     <div className="text-xs text-emerald-700/60">Artikel</div>
                   </div>

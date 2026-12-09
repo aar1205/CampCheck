@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Vanlife & Camper: Der komplette Guide für mobile Abenteuer 2026 | CampCheck',
+  alternates: { canonical: '/kategorien/vanlife-camper/' },
+  title: 'Vanlife & Camper: Der komplette Guide für mobile Abenteuer 2026',
   description: 'Der ultimative Guide für Vanlife und Camper-Ausbau. Tipps zu Kastenwagen, Campervan-Umbau, Kosten, Ausrüstung und den besten Reisezielen für mobile Abenteuer.',
   keywords: ['vanlife', 'camper ausbau', 'kastenwagen', 'campervan', 'vanlife guide', 'camper umbau'],
   openGraph: {
     title: 'Vanlife & Camper: Der komplette Guide für mobile Abenteuer 2026',
     description: 'Alles über Vanlife, Camper-Ausbau und mobile Abenteuer. Von der Planung bis zum ersten Trip – der umfassende Guide für deinen Traum vom Vanlife.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/vanlife-camper',
+    url: '/kategorien/vanlife-camper/',
   },
 };
 

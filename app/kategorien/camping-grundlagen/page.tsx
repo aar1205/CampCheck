@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Camping Grundlagen: Der perfekte Einstieg für Anfänger 2026 | CampCheck',
+  alternates: { canonical: '/kategorien/camping-grundlagen/' },
+  title: 'Camping Grundlagen: Der perfekte Einstieg für Anfänger 2026',
   description: 'Der ultimative Camping-Guide für Anfänger. Von der ersten Planung über Zelte, Checklisten bis hin zu Wetter-Tipps – starte dein Camping-Abenteuer richtig!',
   keywords: ['camping für anfänger', 'camping tipps', 'camping guide', 'zelten lernen', 'camping anfänger'],
   openGraph: {
     title: 'Camping Grundlagen: Der perfekte Einstieg für Anfänger 2026',
     description: 'Alles was Camping-Anfänger wissen müssen. Der komplette Guide mit Tipps zu Ausrüstung, Zelten, Planung und mehr für deinen ersten Camping-Trip.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/camping-grundlagen',
+    url: '/kategorien/camping-grundlagen/',
   },
 };
 

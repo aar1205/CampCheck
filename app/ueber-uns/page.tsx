@@ -4,11 +4,12 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/ueber-uns/' },
   title: 'Über uns',
-  description: 'Lerne das CampCheck-Team kennen. Erfahre mehr über unsere Mission, unsere Leidenschaft für Outdoor-Abenteuer und warum wir diesen Blog gestartet haben.',
+  description: 'Was du bei CampCheck findest: Packlisten, Camping-Ratgeber und Ideen zur Reiseplanung.',
   openGraph: {
     title: 'Über uns - CampCheck Team',
-    description: 'Lerne das CampCheck-Team kennen. Erfahre mehr über unsere Mission, unsere Leidenschaft für Outdoor-Abenteuer und warum wir diesen Blog gestartet haben.',
+    description: 'Was du bei CampCheck findest: Packlisten, Camping-Ratgeber und Ideen zur Reiseplanung.',
   },
 };
 
@@ -30,8 +31,8 @@ export default function AboutPage() {
             Über uns
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Willkommen bei CampCheck – deiner Quelle für authentische Camping-Erlebnisse,
-            ehrliche Ausrüstungs-Tests und inspirierende Outdoor-Geschichten.
+            Bei CampCheck findest du Packlisten, Ratgeber und Anregungen für deinen
+            nächsten Campingurlaub.
           </p>
         </header>
 
@@ -73,45 +74,8 @@ export default function AboutPage() {
                 Weg ins nächste Abenteuer begleiten.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                Wir setzen auf <strong>ehrliche Empfehlungen, praxisnahe Tipps und authentische Erfahrungsberichte</strong>.
-                Kein Marketing-Blabla, sondern echte Insights von Menschen, die ihre Zeit wirklich draußen verbringen.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Story/History Section */}
-        <section className="mb-16">
-          <div className="bg-gradient-to-br from-[var(--color-beige)] to-amber-50 rounded-xl p-8 md:p-12">
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-12 bg-[var(--color-forest)] rounded-full flex items-center justify-center">
-                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                </svg>
-              </div>
-              <h2 className="text-3xl font-bold text-gray-900">
-                Unsere Geschichte
-              </h2>
-            </div>
-            <div className="space-y-4 text-gray-700">
-              <p className="leading-relaxed">
-                CampCheck entstand 2019 aus einer einfachen Idee: Wir saßen nach einer
-                dreitägigen Wandertour in den Dolomiten am Lagerfeuer und tauschten unsere
-                Erfahrungen aus. Dabei stellten wir fest, wie wertvoll echte, praxiserprobte
-                Tipps sind – und wie schwer sie online zu finden waren.
-              </p>
-              <p className="leading-relaxed">
-                Die meisten Camping-Websites waren entweder reine Produktwerbung oder theoretische
-                Ratgeber von Autoren, die selbst nie ein Zelt aufgebaut hatten. Das wollten wir
-                ändern.
-              </p>
-              <p className="leading-relaxed">
-                Was als kleines Hobby-Projekt begann, ist heute eine lebendige Community von
-                Outdoor-Enthusiasten geworden. Über 50.000 monatliche Leser vertrauen auf
-                unsere Guides, Reviews und Campingplatz-Empfehlungen.
-              </p>
-              <p className="leading-relaxed font-semibold text-[var(--color-forest)]">
-                Und wir sind erst am Anfang unserer Reise.
+                Unsere Themen reichen von der ersten Packliste über die Wahl des Zelts
+                bis zur Planung eines Campingurlaubs mit Kindern.
               </p>
             </div>
           </div>
@@ -131,11 +95,11 @@ export default function AboutPage() {
                 </svg>
               </div>
               <h3 className="text-xl font-bold text-gray-900 mb-3">
-                Ehrliche Reviews
+                Ausrüstung vergleichen
               </h3>
               <p className="text-gray-600">
-                Wir testen Ausrüstung selbst unter realen Bedingungen und sagen dir ehrlich,
-                was funktioniert und was nicht.
+                Unsere Ratgeber erklären, wie du Ausrüstung nach Einsatzzweck,
+                Packmaß und anderen Kaufkriterien vergleichst.
               </p>
             </div>
 
@@ -150,8 +114,8 @@ export default function AboutPage() {
                 Praxisnahe Guides
               </h3>
               <p className="text-gray-600">
-                Von der ersten Campingtour bis zum Wintercamping – unsere Guides basieren
-                auf echten Erfahrungen.
+                Von der ersten Campingtour bis zum Wintercamping helfen dir die
+                Checklisten, deine Ausrüstung zusammenzustellen.
               </p>
             </div>
 
@@ -193,7 +157,7 @@ export default function AboutPage() {
                   Kontakt aufnehmen
                 </Link>
                 <Link
-                  href="/newsletter"
+                  href="/#newsletter"
                   className="inline-block px-8 py-4 bg-transparent border-2 border-white text-white font-semibold text-lg rounded-lg transition-all duration-300 hover:bg-white hover:text-[var(--color-forest)]"
                 >
                   Newsletter abonnieren

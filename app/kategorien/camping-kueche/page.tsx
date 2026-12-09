@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Camping Küche: Kochen im Freien wie ein Profi | CampCheck',
+  alternates: { canonical: '/kategorien/camping-kueche/' },
+  title: 'Camping Küche: Kochen im Freien wie ein Profi',
   description: 'Der ultimative Guide für Camping Küche & Outdoor-Kochen. Von der richtigen Ausrüstung über Kochtechniken bis zu leckeren Camping-Rezepten für jeden Anlass.',
   keywords: ['camping küche', 'camping kochen', 'camping rezepte', 'outdoor kochen', 'camping essen'],
   openGraph: {
     title: 'Camping Küche: Kochen im Freien wie ein Profi',
     description: 'Der ultimative Guide für Camping Küche & Outdoor-Kochen. Mit Ausrüstung, Techniken und Rezepten.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/camping-kueche',
+    url: '/kategorien/camping-kueche/',
   },
 };
 

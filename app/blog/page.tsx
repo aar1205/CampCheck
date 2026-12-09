@@ -4,6 +4,7 @@ import { getAllCategories } from '@/lib/categories';
 import ArchivClient from '../archiv/ArchivClient';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/archiv/' },
   title: 'Blog - Alle Camping-Artikel',
   description: 'Vollständiges Blog-Archiv aller Camping-Artikel. Chronologisch oder alphabetisch sortiert.',
 };

@@ -3,6 +3,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/impressum/' },
   title: 'Impressum',
   description: 'Impressum von CampCheck. Angaben gemäß § 5 TMG (Telemediengesetz) - Informationspflichten nach deutschem Recht.',
   openGraph: {

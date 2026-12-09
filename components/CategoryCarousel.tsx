@@ -15,7 +15,10 @@ export default function CategoryCarousel({ categories, posts }: CategoryCarousel
   const [activeIndex, setActiveIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  const getPostCount = (slug: string) => posts.filter(p => p.category === slug).length;
+  const getCardLabel = (slug: string) => {
+    const count = posts.filter(post => post.category === slug).length;
+    return count > 0 ? count + ' Artikel' : 'Ratgeber';
+  };
 
   const goToPrev = () => {
     setActiveIndex((prev) => (prev === 0 ? categories.length - 1 : prev - 1));
@@ -144,7 +147,7 @@ export default function CategoryCarousel({ categories, posts }: CategoryCarousel
                   
                   {/* Article Count */}
                   <span className="text-sm text-white/80 font-medium">
-                    {getPostCount(category.slug)} Artikel
+                    {getCardLabel(category.slug)}
                   </span>
                   
                   {/* Click hint for non-active */}

@@ -1,28 +1,28 @@
-import fs from 'fs';
-import path from 'path';
-import matter from 'gray-matter';
+import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getPostBySlug } from '@/lib/posts';
+import { getAllPosts, getPostBySlug } from '@/lib/posts';
 import ArticleRedirect from './ArticleRedirect';
 
-const postsDirectory = path.join(process.cwd(), 'content/posts');
+type Props = { params: Promise<{ slug: string }> };
 
-export function generateStaticParams() {
-  if (!fs.existsSync(postsDirectory)) {
-    return [];
-  }
-  
-  const fileNames = fs.readdirSync(postsDirectory);
-  const slugs = fileNames
-    .filter(fileName => fileName.endsWith('.md'))
-    .map(fileName => ({
-      slug: fileName.replace(/\.md$/, ''),
-    }));
-  
-  return slugs;
+export async function generateStaticParams() {
+  const posts = await getAllPosts();
+  return posts.map(({ slug }) => ({ slug }));
 }
 
-export default async function BlogRedirect({ params }: { params: Promise<{ slug: string }> }) {
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const post = await getPostBySlug(slug);
+
+  if (!post) notFound();
+
+  return {
+    title: post.title,
+    alternates: { canonical: '/kategorien/' + post.category + '/' + post.slug + '/' },
+  };
+}
+
+export default async function BlogRedirect({ params }: Props) {
   const { slug } = await params;
   const post = await getPostBySlug(slug);
   
@@ -30,6 +30,6 @@ export default async function BlogRedirect({ params }: { params: Promise<{ slug:
     return notFound();
   }
   
-  const targetUrl = `/kategorien/${post.category}/${slug}`;
+  const targetUrl = `/kategorien/${post.category}/${slug}/`;
   return <ArticleRedirect to={targetUrl} />;
 }

@@ -1,11 +1,7 @@
 'use client';
 
-import { Metadata } from 'next';
 import { useState } from 'react';
 import Breadcrumbs from '@/components/Breadcrumbs';
-
-// Note: We can't export metadata in a 'use client' component, so we'll use next/head alternative
-// For now, we'll add meta tags dynamically via useEffect if needed, or move metadata to layout
 
 interface ChecklistItem {
   id: string;
@@ -511,7 +507,7 @@ export default function ChecklistenPage() {
 
         {/* Print-specific footer */}
         <div className="hidden print:block mt-8 text-center text-sm text-gray-500">
-          <p>Camping-Checkliste von CampCheck.de</p>
+          <p>Camping-Checkliste von camp-check.com</p>
           <p>Gedruckt am: {new Date().toLocaleDateString('de-DE')}</p>
         </div>
       </div>

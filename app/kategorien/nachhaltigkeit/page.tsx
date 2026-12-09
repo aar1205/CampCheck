@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Nachhaltiges Camping: Umweltfreundlich unterwegs 2026 | CampCheck',
+  alternates: { canonical: '/kategorien/nachhaltigkeit/' },
+  title: 'Nachhaltiges Camping: Umweltfreundlich unterwegs 2026',
   description: 'Nachhaltig campen leicht gemacht. Tipps zu Zero Waste, Eco Campingplätzen, Leave No Trace und umweltfreundlicher Ausrüstung für grünes Camping.',
   keywords: ['nachhaltig campen', 'eco camping', 'green camping', 'zero waste camping', 'umweltfreundlich campen'],
   openGraph: {
     title: 'Nachhaltiges Camping: Umweltfreundlich unterwegs 2026',
     description: 'Guide für nachhaltiges Camping: Zero Waste, Leave No Trace, umweltfreundliche Ausrüstung und Eco Campingplätze. Campen mit gutem Gewissen.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/nachhaltigkeit',
+    url: '/kategorien/nachhaltigkeit/',
   },
 };
 

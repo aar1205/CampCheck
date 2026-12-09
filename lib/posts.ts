@@ -54,10 +54,10 @@ export async function getAllPosts(): Promise<Post[]> {
         return {
           slug,
           title: data.title || 'Untitled',
-          metaTitle: data.metaTitle,
+          metaTitle: data.metaTitle?.replace(/\s*\|\s*CampCheck(?: Guide)?\s*$/i, '').trim(),
           excerpt: data.excerpt || '',
           metaDescription: data.metaDescription,
-          content,
+          content: content.replace(/^\s*#[ \t]+[^\r\n]+(?:\r?\n|$)/, ''),
           category: data.category || 'uncategorized',
           author: data.author || { name: 'Camping Blog Team' },
           publishedAt: data.date || new Date().toISOString(),

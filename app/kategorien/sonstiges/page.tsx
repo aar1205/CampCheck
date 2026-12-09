@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Outdoor Aktivitäten: Abenteuer in der Natur | CampCheck',
+  alternates: { canonical: '/kategorien/sonstiges/' },
+  title: 'Outdoor Aktivitäten: Abenteuer in der Natur',
   description: 'Die besten Outdoor Aktivitäten für Camper. Wandern, Angeln, Radfahren und mehr. Entdecke Abenteuer in der Natur für deinen nächsten Campingurlaub.',
   keywords: ['outdoor aktivitäten', 'camping tipps', 'wandern', 'outdoor abenteuer', 'natur aktivitäten'],
   openGraph: {
     title: 'Outdoor Aktivitäten: Abenteuer in der Natur',
     description: 'Inspiration für Outdoor Aktivitäten beim Camping. Wandern, Angeln, Wassersport und mehr für unvergessliche Naturerlebnisse.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/sonstiges',
+    url: '/kategorien/sonstiges/',
   },
 };
 

@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Wildcamping: Abenteuer abseits der Campingplätze 2026 | CampCheck',
+  alternates: { canonical: '/kategorien/wildcamping/' },
+  title: 'Wildcamping: Abenteuer abseits der Campingplätze 2026',
   description: 'Wildcamping Guide 2026 - Alles zu Gesetzen, Ausrüstung und den besten Spots in Deutschland und Europa. Lerne verantwortungsvoll frei zu campen.',
   keywords: ['Wildcamping', 'frei campen', 'camping in der wildnis', 'bushcraft', 'wild camping deutschland', 'wildcamping europa'],
   openGraph: {
     title: 'Wildcamping: Abenteuer abseits der Campingplätze 2026',
     description: 'Der komplette Guide für Wildcamping in Deutschland und Europa. Mit Rechtslagen, Ausrüstungstipps und verantwortungsvollem Verhalten in der Natur.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/wildcamping',
+    url: '/kategorien/wildcamping/',
   },
 };
 

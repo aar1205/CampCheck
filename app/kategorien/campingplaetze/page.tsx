@@ -4,14 +4,15 @@ import Link from 'next/link';
 import PillarSidebar from '@/components/PillarSidebar';
 
 export const metadata: Metadata = {
-  title: 'Campingplätze: Die schönsten Plätze in Europa 2026 | CampCheck',
+  alternates: { canonical: '/kategorien/campingplaetze/' },
+  title: 'Campingplätze: Die schönsten Plätze in Europa 2026',
   description: 'Entdecke die schönsten Campingplätze in Deutschland und Europa. Luxus-Camping, Hundefreundliche Plätze, Öko-Camping und Buchungstipps für 2026.',
   keywords: ['campingplätze', 'campingplätze deutschland', 'campingplätze europa', 'luxus camping', 'hundefreundliche campingplätze'],
   openGraph: {
     title: 'Campingplätze: Die schönsten Plätze in Europa 2026',
     description: 'Die besten Campingplätze in Deutschland und Europa. Von Luxus-Glamping bis Öko-Camping - finde deinen perfekten Platz für 2026.',
     type: 'article',
-    url: 'https://camp-check.com/kategorien/campingplaetze',
+    url: '/kategorien/campingplaetze/',
   },
 };
 
