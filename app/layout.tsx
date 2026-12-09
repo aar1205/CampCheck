@@ -102,8 +102,14 @@ export default function RootLayout({
   return (
     <html lang="de">
       <body className={`${bricolage.variable} ${sourceSerif.variable} ${jetbrains.variable}`}>
+        <a
+          href="#inhalt"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:text-green-900"
+        >
+          Zum Inhalt springen
+        </a>
         <Header showContact={hasContact} />
-        <main>{children}</main>
+        <main id="inhalt" tabIndex={-1}>{children}</main>
         <Footer />
       </body>
     </html>

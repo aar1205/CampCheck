@@ -1,11 +1,11 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Post } from '@/lib/posts';
+import type { PostSummary } from '@/lib/posts';
 import { getCategoryBySlug } from '@/lib/categories';
 import CategoryIcon from './CategoryIcon';
 
 interface ArticleCardProps {
-  post: Post;
+  post: PostSummary;
   variant?: 'default' | 'featured' | 'compact';
 }
 
@@ -18,7 +18,8 @@ export default function ArticleCard({ post, variant = 'default' }: ArticleCardPr
     return date.toLocaleDateString('de-DE', {
       day: '2-digit',
       month: 'long',
-      year: 'numeric'
+      year: 'numeric',
+      timeZone: 'Europe/Berlin',
     });
   };
 

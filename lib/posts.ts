@@ -25,6 +25,10 @@ export interface Post {
   tags?: string[];
 }
 
+export type PostSummary = Pick<Post,
+  'slug' | 'title' | 'excerpt' | 'category' | 'author' | 'publishedAt' | 'image' | 'readingTime' | 'tags'
+>;
+
 const postsDirectory = path.join(process.cwd(), 'content/posts');
 
 function calculateReadingTime(content: string): number {
@@ -69,7 +73,7 @@ export async function getAllPosts(): Promise<Post[]> {
           author,
           publishedAt: data.date || new Date().toISOString(),
           updatedAt: data.updatedAt,
-          image: data.image || '/images/placeholder.jpg',
+          image: data.image || '/icon.svg',
           readingTime: data.readingTime || calculateReadingTime(content),
           featured: data.featured || false,
           tags: data.tags || [],
@@ -82,6 +86,13 @@ export async function getAllPosts(): Promise<Post[]> {
     console.error('Error reading posts:', error);
     return [];
   }
+}
+
+export async function getPostSummaries(): Promise<PostSummary[]> {
+  const posts = await getAllPosts();
+  return posts.map(({ slug, title, excerpt, category, author, publishedAt, image, readingTime, tags }) => ({
+    slug, title, excerpt, category, author, publishedAt, image, readingTime, tags,
+  }));
 }
 
 export async function getPostBySlug(slug: string): Promise<Post | undefined> {

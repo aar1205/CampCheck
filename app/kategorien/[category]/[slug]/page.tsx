@@ -107,6 +107,7 @@ export default async function ArticlePage({ params }: Props) {
       day: '2-digit',
       month: 'long',
       year: 'numeric',
+      timeZone: 'Europe/Berlin',
     });
   };
 
@@ -114,7 +115,7 @@ export default async function ArticlePage({ params }: Props) {
     <div className="min-h-screen pt-24 pb-16">
       <div className="container mx-auto px-4 py-8">
         <div className="flex flex-col lg:flex-row gap-8">
-          <main className="flex-1 min-w-0 max-w-4xl">
+          <div className="flex-1 min-w-0 max-w-4xl">
         {/* Breadcrumbs */}
         <Breadcrumbs
           items={[
@@ -234,8 +235,8 @@ export default async function ArticlePage({ params }: Props) {
         </article>
 
         {/* Related Posts */}
-        <RelatedPosts currentSlug={post.slug} category={post.category} limit={3} />
-          </main>
+        <RelatedPosts currentSlug={post.slug} limit={3} />
+          </div>
           <PillarSidebar currentCategory={post.category} currentSlug={post.slug} />
         </div>
       </div>

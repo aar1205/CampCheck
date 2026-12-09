@@ -20,7 +20,7 @@ export default async function CampingplaetzePage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Campingplätze: Die schönsten Plätze in Deutschland und Europa 2026
@@ -81,13 +81,13 @@ export default async function CampingplaetzePage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Frankreich: Das Camping-Mekka</h3>
           <p className="mb-4">
             Frankreich ist das beliebteste Camping-Land der Deutschen und das aus gutem Grund. Die Franzosen haben 
-            das Camping zur hohen Kunst erhoben. Besonders an der Atlantikküste, in der Bretagne, an der Côte d'Azur 
+            das Camping zur hohen Kunst erhoben. Besonders an der Atlantikküste, in der Bretagne, an der Côte d&apos;Azur
             und in der Provence findet ihr erstklassige Campingplätze.
           </p>
           <p className="mb-4">
             Französische Campingplätze zeichnen sich durch großzügige Parzellen, exzellente Sanitäranlagen und oft 
             spektakuläre Pool-Landschaften aus. Viele Plätze sind direkt am Meer gelegen und bieten Privatstrand-Zugang. 
-            Die berühmten "Camping-Chains" wie Yelloh! Village, Camping Sandaya und Flower Camping garantieren 
+            Die berühmten &quot;Camping-Chains&quot; wie Yelloh! Village, Camping Sandaya und Flower Camping garantieren
             Qualitätsstandards auf höchstem Niveau.
           </p>
 
@@ -108,7 +108,7 @@ export default async function CampingplaetzePage() {
           <p className="mb-4">
             Wer zuverlässiges Wetter sucht, ist in Spanien und Portugal gut aufgehoben. Die Costa Brava, die 
             Costa del Sol und die Algarve bieten Camping bei quasi garantiertem Sonnenschein. Die Campingplätze 
-            hier sind oft ganzjährig geöffnet und ein beliebtes Ziel für "Überwinterer".
+            hier sind oft ganzjährig geöffnet und ein beliebtes Ziel für &quot;Überwinterer&quot;.
           </p>
           <p className="mb-4">
             Besonders beliebt sind spanische Campingplätze bei Wassersportlern. Windsurfen, Kitesurfen und 
@@ -119,7 +119,7 @@ export default async function CampingplaetzePage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Skandinavien: Natur pur erleben</h3>
           <p className="mb-4">
             Norwegen, Schweden und Dänemark bieten ein ganz besonderes Camping-Erlebnis. Die Natur steht hier 
-            im Mittelpunkt, und das Konzept des "Allemannsretten" (Jedermannsrecht) erlaubt oft sogar das 
+            im Mittelpunkt, und das Konzept des &quot;Allemannsretten&quot; (Jedermannsrecht) erlaubt oft sogar das
             freie Zelten in der Natur. Skandinavische Campingplätze sind meist zurückhaltend, familienfreundlich 
             und perfekt für Naturliebhaber.
           </p>
@@ -185,7 +185,7 @@ export default async function CampingplaetzePage() {
         </h2>
         <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
-            Luxus-Camping, auch bekannt als "Glamping" (Glamourous Camping), verbindet das Erlebnis der Natur 
+            Luxus-Camping, auch bekannt als &quot;Glamping&quot; (Glamourous Camping), verbindet das Erlebnis der Natur
             mit dem Komfort eines Hotels. Statt auf hartem Boden in einem engen Zelt zu schlafen, genießt du 
             echte Betten, hochwertige Ausstattung und oft sogar eigenes Bad – direkt mitten in der Natur.
           </p>
@@ -251,7 +251,7 @@ export default async function CampingplaetzePage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Luxus-Zelte: Wenn das Zelt zum Hotel wird</h3>
           <p className="mb-4">
             Wer sein eigenes Zelt mitbringen möchte, aber trotzdem Luxus schätzt, findet immer mehr Plätze, 
-            die spezielle "Luxus-Zeltplätze" anbieten. Diese Parzellen sind besonders großzügig, oft mit 
+            die spezielle &quot;Luxus-Zeltplätze&quot; anbieten. Diese Parzellen sind besonders großzügig, oft mit
             eigenem Garten, Außenmöbeln und manchmal sogar privater Sanitärzelle.
           </p>
           <p className="mb-4">
@@ -343,7 +343,7 @@ export default async function CampingplaetzePage() {
             auf denen Hunde oft das ganze Jahr herum laufen dürfen.
           </p>
           <p className="mb-4">
-            Viele Campingplätze in Holland bieten spezielle "Hunde-Parzellen" an, die etwas abseits gelegen sind 
+            Viele Campingplätze in Holland bieten spezielle &quot;Hunde-Parzellen&quot; an, die etwas abseits gelegen sind
             und mehr Platz bieten. Einige haben sogar eigene Hundewiesen, Agility-Geräte oder angelegte 
             Spazierwege direkt vom Platz aus.
           </p>
@@ -595,7 +595,7 @@ export default async function CampingplaetzePage() {
             dich Ruhe, Natur pur und ein authentisches Erlebnis.
           </p>
           <p className="mb-4">
-            Besonders beliebt sind "Camping auf dem Bauernhof", Wald-Campingplätze oder Plätze an 
+            Besonders beliebt sind &quot;Camping auf dem Bauernhof&quot;, Wald-Campingplätze oder Plätze an
             Naturschutzgebieten. Hier campierst du oft direkt im Wald, an einem Seeufer oder auf einer 
             Wiese – ohne großzügige Parzellen-Einteilung, ohne Animation, ohne Restaurant.
           </p>
@@ -641,7 +641,7 @@ export default async function CampingplaetzePage() {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Tipps für nachhaltiges Camping</h3>
           <p className="mb-4">
-            Auch wenn der Campingplatz nicht explizit "grün" ist, kannst du selbst etwas für die 
+            Auch wenn der Campingplatz nicht explizit &quot;grün&quot; ist, kannst du selbst etwas für die
             Umwelt tun:
           </p>
           <ul className="list-disc ml-5 mb-4 space-y-1">
@@ -657,17 +657,17 @@ export default async function CampingplaetzePage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Freies Zelten: Was ist erlaubt?</h3>
           <p className="mb-4">
             Das freie Zelten in der Natur ist in Deutschland grundsätzlich verboten. Ausnahmen gibt 
-            es in manchen Bundesländern für eine "Notbiwak"-Nacht im Rahmen von Trekking-Touren. 
+            es in manchen Bundesländern für eine &quot;Notbiwak&quot;-Nacht im Rahmen von Trekking-Touren.
             Allerdings ist dies streng reguliert.
           </p>
           <p className="mb-4">
-            In Skandinavien (Norwegen, Schweden, Finnland) herrscht das sogenannte "Allemannsretten" 
+            In Skandinavien (Norwegen, Schweden, Finnland) herrscht das sogenannte &quot;Allemannsretten&quot;
             – das Jedermannsrecht. Hier darfst du auf nicht bewirtschaftetem Land eine Nacht campieren, 
             solange du dich an bestimmte Regeln hältst (Abstand zu Häusern, keine Schäden in der Natur).
           </p>
           <p className="mb-4">
-            Für alle, die das Gefühl des freien Campens suchen, gibt es mittlerweile "Trekkingplätze" 
-            oder "Wildnis-Campingplätze" in Deutschland, die gezielt minimalistisches Campen erlauben.
+            Für alle, die das Gefühl des freien Campens suchen, gibt es mittlerweile &quot;Trekkingplätze&quot;
+            oder &quot;Wildnis-Campingplätze&quot; in Deutschland, die gezielt minimalistisches Campen erlauben.
           </p>
         </div>
 
@@ -734,7 +734,7 @@ export default async function CampingplaetzePage() {
               Familienfreundliche Campingplätze bieten Spielplätze, Pool oder Seezugang, kindgerechte 
               Sanitäranlagen und oft Animation. Besonders beliebt sind die großen französischen 
               Campingketten (Yelloh! Village, Sandaya), aber auch viele deutsche Plätze an Nord- und 
-              Ostsee sind optimal für Familien. Such nach Gütesiegeln wie "Kinderfreundlicher Campingplatz".
+              Ostsee sind optimal für Familien. Such nach Gütesiegeln wie &quot;Kinderfreundlicher Campingplatz&quot;.
             </p>
           </details>
 
@@ -756,7 +756,7 @@ export default async function CampingplaetzePage() {
             </summary>
             <p className="mt-3 text-gray-700 leading-relaxed">
               Ein klassischer Campingplatz bietet Stellplätze für Zelte, Wohnwagen oder Wohnmobile, 
-              die du selbst mitbringst. Glamping ist "Glamourous Camping" – hier übernachtest du 
+              die du selbst mitbringst. Glamping ist &quot;Glamourous Camping&quot; – hier übernachtest du
               in fertigen, luxuriösen Unterkünften wie Safarizelten, Baumhäusern oder Design-Cabins. 
               Glamping verbindet Naturerlebnis mit Hotelkomfort.
             </p>
@@ -864,7 +864,7 @@ export default async function CampingplaetzePage() {
         }}
       />
           <CategoryPosts categorySlug="campingplaetze" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="campingplaetze" />
       </div>
     </div>

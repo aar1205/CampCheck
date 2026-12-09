@@ -20,7 +20,7 @@ export default async function GeschenkeInspirationPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Geschenke für Camper: Die besten Ideen für Outdoor-Fans 2026
@@ -36,7 +36,7 @@ export default async function GeschenkeInspirationPage() {
           Freude macht.
         </p>
         <p className="mb-6">
-          Mein liebstes Camping-Geschenk war ein selbstgebasteltes „Abenteuer-Tagebuch", das meine 
+          Mein liebstes Camping-Geschenk war ein selbstgebasteltes „Abenteuer-Tagebuch&quot;, das meine
           Frau mir zu unserem ersten Hochzeitstag geschenkt hat. Auf jeder Seite waren kleine 
           Aufkleber, Fotos und handschriftliche Notizen von unseren gemeinsamen Touren. Dieses 
           Buch begleitet mich auf jeder Reise, und jedes Mal, wenn ich hineinschreibe, denke ich 
@@ -52,7 +52,7 @@ export default async function GeschenkeInspirationPage() {
         <p>
           Und wer weiß – vielleicht entdeckst du hier auch etwas für dich selbst? Schließlich 
           kann man als Camper nie genug Equipment haben. Oder wie mein Vater immer sagt: „Man 
-          kann nie genug Taschenlampen besitzen."
+          kann nie genug Taschenlampen besitzen.&quot;
         </p>
       </div>
 
@@ -352,17 +352,17 @@ export default async function GeschenkeInspirationPage() {
             Ein thematisch zusammengestelltes Geschenk-Set macht immer Eindruck:
           </p>
           <p className="mb-4">
-            <strong>Das „Morgenmuffel"-Set:</strong> Enthält eine kleine Camping-Kaffeemühle, 
+            <strong>Das „Morgenmuffel&quot;-Set:</strong> Enthält eine kleine Camping-Kaffeemühle,
             eine Packung guter Kaffeebohnen, eine Emaille-Tasse und vielleicht ein kleines 
             Fläschchen Kaffeelikör.
           </p>
           <p className="mb-4">
-            <strong>Das „Feuer-Macher"-Set:</strong> Feuerstahl, Zunder in einer wasserdichten 
+            <strong>Das „Feuer-Macher&quot;-Set:</strong> Feuerstahl, Zunder in einer wasserdichten
             Dose, ein kleines Outdoor-Messer, Feueranzünder aus natürlichen Materialien und 
             eine Anleitung zum Feuermachen.
           </p>
           <p className="mb-4">
-            <strong>Das „Komfort"-Set:</strong> Kompressibles Kissen, ultraweiches 
+            <strong>Das „Komfort&quot;-Set:</strong> Kompressibles Kissen, ultraweiches
             Mikrofasertuch, eine kleine Flasche Bio-Seife, ein Reisekissen und vielleicht 
             ein Augenmaske für helle Sommernächte.
           </p>
@@ -507,57 +507,57 @@ export default async function GeschenkeInspirationPage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Inspirierende Camping-Zitate</h3>
           <div className="bg-gray-50 p-6 rounded-lg mb-6 space-y-4">
             <blockquote className="border-l-4 border-green-500 pl-4 italic">
-              „Das Leben ist besser am Lagerfeuer."
+              „Das Leben ist besser am Lagerfeuer.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-green-500 pl-4 italic">
-              „Die besten Erinnerungen werden in Campingstühlen gemacht."
+              „Die besten Erinnerungen werden in Campingstühlen gemacht.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-green-500 pl-4 italic">
-              „Home is where you park it." (Zuhause ist, wo du parkst)
+              „Home is where you park it.&quot; (Zuhause ist, wo du parkst)
             </blockquote>
             <blockquote className="border-l-4 border-green-500 pl-4 italic">
-              „Die Natur kostet nichts, gibt aber alles."
+              „Die Natur kostet nichts, gibt aber alles.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-green-500 pl-4 italic">
-              „Wer im Zelt schläft, wacht mit einem Lächeln auf."
+              „Wer im Zelt schläft, wacht mit einem Lächeln auf.&quot;
             </blockquote>
           </div>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Lustige Camping-Sprüche</h3>
           <div className="bg-gray-50 p-6 rounded-lg mb-6 space-y-4">
             <blockquote className="border-l-4 border-amber-500 pl-4 italic">
-              „Camping: Wo du eine kleine Vermögen ausgibst, um wie obdachlos zu leben."
+              „Camping: Wo du eine kleine Vermögen ausgibst, um wie obdachlos zu leben.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-amber-500 pl-4 italic">
-              „Ich campen nicht, weil ich arm bin. Ich campe, weil ich verrückt bin."
+              „Ich campen nicht, weil ich arm bin. Ich campe, weil ich verrückt bin.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-amber-500 pl-4 italic">
-              "Camping ist die teuerste Art, so zu tun, als wärst du arm."
+              &quot;Camping ist die teuerste Art, so zu tun, als wärst du arm.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-amber-500 pl-4 italic">
-              "Ich habe 99 Probleme, aber mein Zelt ist keins davon."
+              &quot;Ich habe 99 Probleme, aber mein Zelt ist keins davon.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-amber-500 pl-4 italic">
-              "Camping: Wo du für den Luxus bezahlst, zu duschen."
+              &quot;Camping: Wo du für den Luxus bezahlst, zu duschen.&quot;
             </blockquote>
           </div>
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Berühmte Outdoor-Zitate</h3>
           <div className="bg-gray-50 p-6 rounded-lg mb-6 space-y-4">
             <blockquote className="border-l-4 border-blue-500 pl-4 italic">
-              „In jedem Menschen steckt ein Wanderer, der darauf wartet, entdeckt zu werden." – John Muir
+              „In jedem Menschen steckt ein Wanderer, der darauf wartet, entdeckt zu werden.&quot; – John Muir
             </blockquote>
             <blockquote className="border-l-4 border-blue-500 pl-4 italic">
-              „Die Berge rufen, und ich muss gehen." – John Muir
+              „Die Berge rufen, und ich muss gehen.&quot; – John Muir
             </blockquote>
             <blockquote className="border-l-4 border-blue-500 pl-4 italic">
-              „Wer die Natur erlebt, braucht keinen Therapeuten."
+              „Wer die Natur erlebt, braucht keinen Therapeuten.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-blue-500 pl-4 italic">
-              „Es gibt kein schlechtes Wetter, nur falsche Kleidung."
+              „Es gibt kein schlechtes Wetter, nur falsche Kleidung.&quot;
             </blockquote>
             <blockquote className="border-l-4 border-blue-500 pl-4 italic">
-              „Die Natur heilt, was die Stadt krank macht."
+              „Die Natur heilt, was die Stadt krank macht.&quot;
             </blockquote>
           </div>
 
@@ -566,12 +566,12 @@ export default async function GeschenkeInspirationPage() {
             Kurze Sprüche eignen sich perfekt für Geschenkanhänger oder Glückwunschkarten:
           </p>
           <ul className="list-disc ml-5 mb-4 space-y-1">
-            <li>„Für dein nächstes Abenteuer!"</li>
-            <li>„Auf viele unvergessliche Momente unter freiem Himmel!"</li>
-            <li>„Möge dein Zelt nie lecken und das Feuer nie ausgehen."</li>
-            <li>„Für den besten Camping-Partner der Welt!"</li>
-            <li>„Hier ist etwas für deine Sammlung von schönen Erinnerungen."</li>
-            <li>„Weil jeder Camper mehr Platz für gute Zeiten braucht."</li>
+            <li>„Für dein nächstes Abenteuer!&quot;</li>
+            <li>„Auf viele unvergessliche Momente unter freiem Himmel!&quot;</li>
+            <li>„Möge dein Zelt nie lecken und das Feuer nie ausgehen.&quot;</li>
+            <li>„Für den besten Camping-Partner der Welt!&quot;</li>
+            <li>„Hier ist etwas für deine Sammlung von schönen Erinnerungen.&quot;</li>
+            <li>„Weil jeder Camper mehr Platz für gute Zeiten braucht.&quot;</li>
           </ul>
         </div>
 
@@ -753,7 +753,7 @@ export default async function GeschenkeInspirationPage() {
         }}
       />
           <CategoryPosts categorySlug="geschenke-inspiration" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="geschenke-inspiration" />
       </div>
     </div>

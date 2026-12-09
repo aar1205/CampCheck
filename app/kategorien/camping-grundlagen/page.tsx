@@ -19,7 +19,7 @@ export default async function CampingGrundlagenPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Camping für Anfänger: Die erste Tour planen
@@ -114,7 +114,7 @@ export default async function CampingGrundlagenPage() {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Die verschiedenen Camping-Arten</h3>
           <p className="mb-4">
-            Es gibt nicht nur "das eine" Camping. Je nach Vorlieben und Anspruch kannst du 
+            Es gibt nicht nur &quot;das eine&quot; Camping. Je nach Vorlieben und Anspruch kannst du
             verschiedene Formen wählen:
           </p>
           <ul className="list-disc ml-5 mb-4 space-y-1">
@@ -555,7 +555,7 @@ export default async function CampingGrundlagenPage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Auto-Camping: Komfortabel unterwegs</h3>
           <p className="mb-4">
             Beim Auto-Camping hast du dein Fahrzeug direkt dabei. Das bedeutet maximale Flexibilität 
-            und du kannst deine komplette Camping-Ausrüstung mitnehmen – auch die "unnötigen" 
+            und du kannst deine komplette Camping-Ausrüstung mitnehmen – auch die &quot;unnötigen&quot;
             Komfort-Dinge.
           </p>
           <p className="mb-4">
@@ -717,7 +717,7 @@ export default async function CampingGrundlagenPage() {
               Nein. In Deutschland ist das freie Zelten (Wildcampen) grundsätzlich verboten und 
               kann mit Bußgeldern geahndet werden. Du darfst nur auf ausgewiesenen Campingplätzen 
               oder mit Erlaubnis des Grundstückseigentümers übernachten. Eine Ausnahme ist das 
-              "Notbiwak" beim Trekking – hier darfst du eine Nacht im Freien verbringen, wenn 
+              &quot;Notbiwak&quot; beim Trekking – hier darfst du eine Nacht im Freien verbringen, wenn
               du unterwegs bist und keinen Campingplatz erreichst.
             </p>
           </details>
@@ -808,7 +808,7 @@ export default async function CampingGrundlagenPage() {
         }}
       />
           <CategoryPosts categorySlug="camping-grundlagen" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="camping-grundlagen" />
       </div>
     </div>

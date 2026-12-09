@@ -20,7 +20,7 @@ export default async function WildcampingPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Wildcamping: Abenteuer abseits der Campingplätze 2026
@@ -356,7 +356,7 @@ export default async function WildcampingPage() {
           <p className="mb-4">
             Schweden, Norwegen, Finnland und Dänemark haben etwas, das in Deutschland 
             undenkbar wäre: das Allemansrätten (schwedisch), Allemannsretten (norwegisch) 
-            oder Jokamiehenoikeus (finnisch). Dieses „Jedermannsrecht" erlaubt es, auf 
+            oder Jokamiehenoikeus (finnisch). Dieses „Jedermannsrecht&quot; erlaubt es, auf
             unbebautem Land zu wandern, Beeren zu pflücken und – ja – zu campen.
           </p>
           <p className="mb-4">
@@ -376,13 +376,13 @@ export default async function WildcampingPage() {
           <p className="mb-4">
             Schottland gehört zu den wenigen Teilen des Vereinigten Königreichs, wo Wildcamping 
             grundsätzlich erlaubt ist – zumindest im Highland und auf den Inseln. Das Land 
-            Access Code erlaubt das „informelle Campen" (wild camping) unter bestimmten 
+            Access Code erlaubt das „informelle Campen&quot; (wild camping) unter bestimmten
             Bedingungen.
           </p>
           <p className="mb-4">
             Wichtig ist, dass du nur kleine Zelte verwendest (keine Gruppenzelte oder 
             Campinganhänger), höchstens zwei bis drei Nächte am selben Platz bleibst und 
-            dich an das „Leave No Trace"-Prinzip hälst. In manchen Gebieten, besonders 
+            dich an das „Leave No Trace&quot;-Prinzip hälst. In manchen Gebieten, besonders
             um Loch Lomond, gibt jedoch aufgrund von Übernutzung Einschränkungen oder 
             Genehmigungspflichten.
           </p>
@@ -448,7 +448,7 @@ export default async function WildcampingPage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Baltikum: Unberührte Natur und Toleranz</h3>
           <p className="mb-4">
             Estland, Lettland und Litauen sind bei Wildcampern beliebt, weil die Regelungen 
-            hier lockerer sind als in Westeuropa. Das „Jedermannsrecht" gilt hier ähnlich wie 
+            hier lockerer sind als in Westeuropa. Das „Jedermannsrecht&quot; gilt hier ähnlich wie
             in Skandinavien. Du darfst auf öffentlichem Land campen, solange du keine Schäden 
             verursachst und Abstände zu Wohnhäusern einhältst.
           </p>
@@ -665,7 +665,7 @@ export default async function WildcampingPage() {
 
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Das Leave-No-Trace-Prinzip</h3>
           <p className="mb-4">
-            Leave No Trace (auf Deutsch: „Hinterlasse keine Spuren") ist eine Ethik für 
+            Leave No Trace (auf Deutsch: „Hinterlasse keine Spuren&quot;) ist eine Ethik für
             Outdoor-Aktivitäten, die sieben Prinzipien umfasst:
           </p>
           <ol className="list-decimal ml-5 mb-4 space-y-2">
@@ -850,7 +850,7 @@ export default async function WildcampingPage() {
               Was ist das Leave-No-Trace-Prinzip?
             </summary>
             <p className="mt-3 text-gray-700 leading-relaxed">
-              Leave No Trace (auf Deutsch: „Hinterlasse keine Spuren") ist eine Ethik für Outdoor-Aktivitäten 
+              Leave No Trace (auf Deutsch: „Hinterlasse keine Spuren&quot;) ist eine Ethik für Outdoor-Aktivitäten
               mit sieben Prinzipien: 1) Plane voraus und bereite dich vor, 2) Reise auf widerstandsfähigen 
               Böden, 3) Entsorge Abfall ordnungsgemäß, 4) Lasse alles liegen, wie du es vorfandest, 5) 
               Minimiere Feuer-Auswirkungen, 6) Respektiere Wildtiere, 7) Sei rücksichtsvoll gegenüber 
@@ -919,7 +919,7 @@ export default async function WildcampingPage() {
         }}
       />
           <CategoryPosts categorySlug="wildcamping" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="wildcamping" />
       </div>
     </div>

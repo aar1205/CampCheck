@@ -3,13 +3,11 @@ import { getRelatedPosts } from '@/lib/posts';
 
 interface RelatedPostsProps {
   currentSlug: string;  // to exclude current post
-  category: string;     // to find related posts
   limit?: number;       // default 3
 }
 
 export default async function RelatedPosts({
   currentSlug,
-  category,
   limit = 3
 }: RelatedPostsProps) {
   // Get related posts based on current slug

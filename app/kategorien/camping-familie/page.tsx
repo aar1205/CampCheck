@@ -20,7 +20,7 @@ export default async function CampingFamiliePage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Camping mit Familie: Der komplette Guide für unvergessliche Abenteuer 2026
@@ -74,7 +74,7 @@ export default async function CampingFamiliePage() {
           <h3 className="text-xl font-semibold mb-3 text-gray-800">Naturnähe und Entschleunigung</h3>
           <p className="mb-4">
             Im Campingurlaub mit der Familie lebt ihr im Einklang mit der Natur. Die Kinder wecken 
-            euch nicht mehr mit "Mama, Papa, langweilig!", sondern mit "Schaut mal, ein Eichhörnchen!" 
+            euch nicht mehr mit &quot;Mama, Papa, langweilig!&quot;, sondern mit &quot;Schaut mal, ein Eichhörnchen!&quot;
             Der Tagesrhythmus richtet sich nach Sonne, Wetter und euren Bedürfnissen – nicht nach 
             Hotelbuffet-Zeiten oder Animationsprogrammen. Diese Entschleunigung tut der ganzen 
             Familie gut und lässt euch wirklich abschalten.
@@ -365,7 +365,7 @@ export default async function CampingFamiliePage() {
         </h2>
         <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
-            "Mama, mir ist langweilig" – dieser Satz ist beim Familiencamping so gut wie 
+            &quot;Mama, mir ist langweilig&quot; – dieser Satz ist beim Familiencamping so gut wie
             ausgeschlossen, wenn du die richtigen Aktivitäten parat hast. Die Natur bietet 
             unzählige Möglichkeiten für Abenteuer und Entdeckungen. Mit etwas Kreativität 
             werden aus einfachen Dingen die tollsten Erlebnisse.
@@ -497,7 +497,7 @@ export default async function CampingFamiliePage() {
           <p className="mb-4">
             Ein Tipp, der mir das Leben erleichtert hat: Packe für jedes Kind eine 
             separate Kiste mit Kleidung. So findet jedes Kind seine Sachen selbst und 
-            das Chaos im Zelt bleibt überschaubar. Eine "Erste-Nacht-Kiste" mit 
+            das Chaos im Zelt bleibt überschaubar. Eine &quot;Erste-Nacht-Kiste&quot; mit
             Schlafsäcken, Isomatten und dem Nötigsten für die erste Nacht spart 
             Nerven bei der Ankunft.
           </p>
@@ -535,7 +535,7 @@ export default async function CampingFamiliePage() {
             Campingplätze sind Gemeinschaftsräume. Lehre deine Kinder, Rücksicht 
             zu nehmen – keine lauten Spiele vor fremden Zelten, keine Fahrräder 
             durch fremde Parzellen. Gleichzeitig sollten sich die Kinder aber 
-            auch frei bewegen können. Ein vereinbarter "Rufbereich" oder 
+            auch frei bewegen können. Ein vereinbarter &quot;Rufbereich&quot; oder
             Funkgeräte bei größeren Campingplätzen geben Sicherheit.
           </p>
           <p className="mb-4">
@@ -734,7 +734,7 @@ export default async function CampingFamiliePage() {
         }}
       />
           <CategoryPosts categorySlug="camping-familie" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="camping-familie" />
       </div>
     </div>

@@ -20,7 +20,7 @@ export default async function SonstigesPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Outdoor Aktivitäten: Abenteuer in der Natur
@@ -38,7 +38,7 @@ export default async function SonstigesPage() {
           Ich erinnere mich an einen Campingurlaub an der Mosel vor einigen Jahren. 
           Eigentlich war geplant, entspannt am Platz zu verweilen, Bücher zu lesen und 
           zu grillen. Aber dann entdeckten wir einen Wanderweg, der direkt am Platz 
-          vorbeiführte. Was als "nur ein kurzer Spaziergang" begann, wurde zu einer 
+          vorbeiführte. Was als &quot;nur ein kurzer Spaziergang&quot; begann, wurde zu einer
           ganzen Woche voller Entdeckungen: Wir wanderten durch Weinberge, fanden 
           einen versteckten Wasserfall, entdeckten eine verlassene Burg und lernten 
           einen Einheimischen kennen, der uns seine Lieblingsplätze zeigte. Am Ende 
@@ -703,7 +703,7 @@ export default async function SonstigesPage() {
               Schatzsuche), Tierbeobachtung, Schwimmen, Outdoor-Spiele wie Fang den Ball 
               oder Wikingerschach, Fahrradtouren und Lagerfeuer mit Stockbrot. Wichtig ist, 
               die Dauer an das Alter anzupassen, viele Pausen einzuplanen und Snacks dabei 
-              zu haben. Natur-Schnitzeljagden oder einfaches „Naturbingo" (wer findet als 
+              zu haben. Natur-Schnitzeljagden oder einfaches „Naturbingo&quot; (wer findet als
               Erstes einen roten Stein, eine Eichel, etwas Gelbes?) machen Spaß.
             </p>
           </details>
@@ -801,7 +801,7 @@ export default async function SonstigesPage() {
         }}
       />
           <CategoryPosts categorySlug="sonstiges" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="sonstiges" />
       </div>
     </div>

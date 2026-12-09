@@ -1,30 +1,8 @@
 import { getPostsByCategory } from '@/lib/posts';
 import { getCategoryBySlug } from '@/lib/categories';
 import Link from 'next/link';
-import {
-  Clock, ChevronRight, Home, LayoutGrid, Archive,
-  Tent, Gift, Car, Backpack, Flame, MapPin, TreePine, Users, Shield, Leaf, Compass, FileText
-} from 'lucide-react';
-
-const iconMap: Record<string, React.ElementType> = {
-  Tent,
-  Gift,
-  Car,
-  Backpack,
-  Flame,
-  MapPin,
-  TreePine,
-  Users,
-  Shield,
-  Leaf,
-  Compass,
-  FileText,
-};
-
-function CategoryIcon({ name, className }: { name: string; className?: string }) {
-  const Icon = iconMap[name] || FileText;
-  return <Icon className={`w-6 h-6 flex-shrink-0 ${className || 'text-green-700'}`} aria-hidden="true" />;
-}
+import { Archive, ChevronRight, Clock, Home, LayoutGrid } from 'lucide-react';
+import CategoryIcon from './CategoryIcon';
 
 interface PillarSidebarProps {
   currentCategory: string;
@@ -49,7 +27,7 @@ export default async function PillarSidebar({ currentCategory, currentSlug }: Pi
               href={`/kategorien/${category.slug}`}
               className="group flex items-center gap-3"
             >
-              <CategoryIcon name={category.icon} className="text-white" />
+              <CategoryIcon name={category.icon} size={24} className="shrink-0 text-white" />
               <div>
                 <h3 className="font-semibold text-white text-sm leading-tight group-hover:text-amber-200 transition-colors">
                   {category.name}
@@ -66,7 +44,6 @@ export default async function PillarSidebar({ currentCategory, currentSlug }: Pi
             <ul className="space-y-0.5">
               {posts.map((post) => {
                 const isActive = currentSlug === post.slug;
-                const isPillar = !currentSlug;
 
                 return (
                   <li key={post.slug}>

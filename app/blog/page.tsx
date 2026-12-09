@@ -1,5 +1,5 @@
 import { Metadata } from 'next';
-import { getAllPosts } from '@/lib/posts';
+import { getPostSummaries } from '@/lib/posts';
 import { getAllCategories } from '@/lib/categories';
 import ArchivClient from '../archiv/ArchivClient';
 
@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default async function BlogPage() {
-  const posts = await getAllPosts();
+  const posts = await getPostSummaries();
   const categories = getAllCategories();
 
   const sortedPosts = [...posts].sort((a, b) => {

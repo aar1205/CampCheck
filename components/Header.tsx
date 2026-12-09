@@ -199,13 +199,14 @@ export default function Header({ showContact }: { showContact: boolean }) {
             )}
 
             {/* Search Icon */}
-            <button
+            <Link
+              href="/archiv/#artikelsuche"
               className={`transition-colors ${
                 showSolidHeader
                   ? 'text-charcoal hover:text-amber-dark'
                   : 'text-paper hover:text-amber-light'
               }`}
-              aria-label="Search"
+              aria-label="Artikel suchen"
             >
               <svg
                 className="w-5 h-5"
@@ -220,7 +221,7 @@ export default function Header({ showContact }: { showContact: boolean }) {
                   d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
                 />
               </svg>
-            </button>
+            </Link>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -400,13 +401,15 @@ export default function Header({ showContact }: { showContact: boolean }) {
               )}
 
               {/* Mobile Search */}
-              <button
+              <Link
+                href="/archiv/#artikelsuche"
                 className={`px-4 py-3 rounded-sm transition-colors flex items-center font-semibold ${
                   showSolidHeader
                     ? 'text-charcoal hover:bg-amber/10 hover:text-amber-dark'
                     : 'text-paper hover:bg-paper/10 hover:text-amber-light'
                 }`}
-                aria-label="Search"
+                aria-label="Artikel suchen"
+                onClick={handleLinkClick}
               >
                 <svg
                   className="w-5 h-5 mr-2"
@@ -422,7 +425,7 @@ export default function Header({ showContact }: { showContact: boolean }) {
                   />
                 </svg>
                 Suchen
-              </button>
+              </Link>
             </nav>
           </div>
         )}

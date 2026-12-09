@@ -20,7 +20,7 @@ export default async function SicherheitGesundheitPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Sicherheit und Gesundheit beim Camping: Der komplette Guide
@@ -703,7 +703,7 @@ export default async function SicherheitGesundheitPage() {
               Die Zecke sollte so schnell wie möglich entfernt werden. Nutze dazu eine spezielle 
               Zeckenkarte oder eine feine Pinzette. Fasse die Zecke möglichst nah an der Haut an 
               (am besten am Kopf) und ziehe sie gerade heraus, ohne zu drehen oder zu quetschen. 
-              Nichte verwenden: Öle, Klebstoffe oder andere "Hausmittel", die die Zecke ersticken 
+              Nichte verwenden: Öle, Klebstoffe oder andere &quot;Hausmittel&quot;, die die Zecke ersticken
               sollen – das erhöht das Risiko einer Infektion. Nach der Entfernung die Stelle 
               desinfizieren und beobachten. Bei einem sich ausbreitenden roten Ring oder anderen 
               Symptomen zeitnah zum Arzt.
@@ -814,7 +814,7 @@ export default async function SicherheitGesundheitPage() {
         }}
       />
           <CategoryPosts categorySlug="sicherheit-gesundheit" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="sicherheit-gesundheit" />
       </div>
     </div>

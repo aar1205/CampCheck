@@ -20,7 +20,7 @@ export default async function ZelteSchlafenPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Zelte & Schlafen: Finde das perfekte Nachtlager für erholsame Outdoor-Nächte
@@ -784,7 +784,7 @@ export default async function ZelteSchlafenPage() {
         }}
       />
           <CategoryPosts categorySlug="zelte-schlafen" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="zelte-schlafen" />
       </div>
     </div>

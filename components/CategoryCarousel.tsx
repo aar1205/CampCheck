@@ -1,22 +1,21 @@
 'use client';
 
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef } from 'react';
 import Link from 'next/link';
-import { Category } from '@/lib/categories';
-import { Post } from '@/lib/posts';
+import type { Category } from '@/lib/categories';
 import CategoryIcon from './CategoryIcon';
 
 interface CategoryCarouselProps {
   categories: Category[];
-  posts: Post[];
+  postCounts: Record<string, number>;
 }
 
-export default function CategoryCarousel({ categories, posts }: CategoryCarouselProps) {
+export default function CategoryCarousel({ categories, postCounts }: CategoryCarouselProps) {
   const [activeIndex, setActiveIndex] = useState(0);
   const containerRef = useRef<HTMLDivElement>(null);
 
   const getCardLabel = (slug: string) => {
-    const count = posts.filter(post => post.category === slug).length;
+    const count = postCounts[slug] ?? 0;
     return count > 0 ? count + ' Artikel' : 'Ratgeber';
   };
 
@@ -60,14 +59,13 @@ export default function CategoryCarousel({ categories, posts }: CategoryCarousel
     
     const isActive = distance === 0;
     const isAdjacent = Math.abs(distance) === 1;
-    const isFar = Math.abs(distance) >= 2;
 
-    let translateX = distance * 280; // 280px spacing
-    let translateZ = isActive ? 0 : isAdjacent ? -150 : -300;
-    let rotateY = distance * -25; // Rotate towards center
-    let scale = isActive ? 1 : isAdjacent ? 0.85 : 0.7;
-    let opacity = isActive ? 1 : isAdjacent ? 0.7 : 0.4;
-    let zIndex = 10 - absDistance;
+    const translateX = distance * 280; // 280px spacing
+    const translateZ = isActive ? 0 : isAdjacent ? -150 : -300;
+    const rotateY = distance * -25; // Rotate towards center
+    const scale = isActive ? 1 : isAdjacent ? 0.85 : 0.7;
+    const opacity = isActive ? 1 : isAdjacent ? 0.7 : 0.4;
+    const zIndex = 10 - absDistance;
 
     return {
       transform: `translateX(${translateX}px) translateZ(${translateZ}px) rotateY(${rotateY}deg) scale(${scale})`,

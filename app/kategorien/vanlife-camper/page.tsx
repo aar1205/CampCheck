@@ -20,7 +20,7 @@ export default async function VanlifeCamperPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Vanlife & Camper: Der komplette Guide für mobile Abenteuer 2026
@@ -123,7 +123,7 @@ export default async function VanlifeCamperPage() {
             <li>Soll der Camper alltagstauglich bleiben oder reines Reisemobil sein?</li>
           </ul>
           <p className="mb-4">
-            Beliebte Layouts sind das „Längsbett" (entlang der Fahrzeugseite), das „Querbett" (über 
+            Beliebte Layouts sind das „Längsbett&quot; (entlang der Fahrzeugseite), das „Querbett&quot; (über
             die gesamte Fahrzeugbreite hinten) oder eine Sitzgruppe, die zum Bett umgebaut wird. 
             Jedes Layout hat Vor- und Nachteile in puncto Platznutzung, Komfort und Flexibilität.
           </p>
@@ -305,7 +305,7 @@ export default async function VanlifeCamperPage() {
         </h2>
         <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
-            Die richtige Technik macht den Unterschied zwischen "nur übernachten" und komfortablem 
+            Die richtige Technik macht den Unterschied zwischen &quot;nur übernachten&quot; und komfortablem
             Vanlife. Strom, Wasser, Heizung und weitere Systeme erfordern sorgfältige Planung.
           </p>
 
@@ -901,7 +901,7 @@ export default async function VanlifeCamperPage() {
         }}
       />
           <CategoryPosts categorySlug="vanlife-camper" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="vanlife-camper" />
       </div>
     </div>

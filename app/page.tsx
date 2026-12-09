@@ -3,7 +3,7 @@ import ArticleCard from '@/components/ArticleCard';
 import CategoryCarousel from '@/components/CategoryCarousel';
 import AnimatedArchiveCard from '@/components/AnimatedArchiveCard';
 import type { Metadata } from 'next';
-import { getAllPosts } from '@/lib/posts';
+import { getPostSummaries } from '@/lib/posts';
 import { getAllCategories } from '@/lib/categories';
 import Link from 'next/link';
 
@@ -12,8 +12,12 @@ export const metadata: Metadata = {
 };
 
 export default async function Home() {
-  const allPosts = await getAllPosts();
+  const allPosts = await getPostSummaries();
   const categories = getAllCategories();
+  const postCounts = allPosts.reduce<Record<string, number>>((counts, post) => {
+    counts[post.category] = (counts[post.category] ?? 0) + 1;
+    return counts;
+  }, {});
 
   // Get latest 6 posts for the "Neueste Artikel" section
   const latestPosts = allPosts.slice(0, 6);
@@ -123,7 +127,7 @@ export default async function Home() {
           </div>
 
           {/* 3D Carousel */}
-          <CategoryCarousel categories={categories} posts={allPosts} />
+          <CategoryCarousel categories={categories} postCounts={postCounts} />
 
           {/* Link to all categories */}
           <div className="text-center mt-8">

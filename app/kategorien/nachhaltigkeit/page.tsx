@@ -20,7 +20,7 @@ export default async function NachhaltigkeitPage() {
   return (
     <div className="max-w-7xl mx-auto px-4 pt-28 pb-12">
       <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
-        <main className="flex-1 min-w-0">
+        <div className="flex-1 min-w-0">
       {/* H1 mit Hauptkeyword */}
       <h1 className="text-4xl font-bold mb-6 text-gray-900">
         Nachhaltiges Camping: Umweltfreundlich unterwegs 2026
@@ -315,7 +315,7 @@ export default async function NachhaltigkeitPage() {
         </h2>
         <div className="text-base leading-relaxed text-gray-700">
           <p className="mb-4">
-            Leave No Trace (auf Deutsch: „Hinterlasse keine Spuren") ist eine 
+            Leave No Trace (auf Deutsch: „Hinterlasse keine Spuren&quot;) ist eine
             Outdoor-Ethik, die ursprünglich in den USA entwickelt wurde und mittlerweile 
             weltweit verbreitet ist. Die sieben Prinzipien bilden eine verständliche 
             und praktische Anleitung für verantwortungsvolles Verhalten in der Natur.
@@ -352,7 +352,7 @@ export default async function NachhaltigkeitPage() {
             Alles, was du mitbringst, nimmst du wieder mit:
           </p>
           <ul className="list-disc ml-5 mb-4 space-y-1">
-            <li>"Pack it in, pack it out" – alles wieder mitnehmen</li>
+            <li>&quot;Pack it in, pack it out&quot; – alles wieder mitnehmen</li>
             <li>Überprüfe deinen Platz vor dem Abreisen gründlich</li>
             <li>Vergraben von Müll ist nicht ausreichend – Tiere graben ihn wieder aus</li>
             <li>Toilettenpapier in Plastiktüte mitnehmen oder verbrennen</li>
@@ -483,7 +483,7 @@ export default async function NachhaltigkeitPage() {
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 px-4 py-2">Zelte</td>
                   <td className="border border-gray-300 px-4 py-2">PFC-freie Imprägnierung, recycelte Stoffe</td>
-                  <td className="border border-gray-300 px-4 py-2">Keine "ewigen Chemikalien", weniger Umweltgifte</td>
+                  <td className="border border-gray-300 px-4 py-2">Keine &quot;ewigen Chemikalien&quot;, weniger Umweltgifte</td>
                 </tr>
                 <tr>
                   <td className="border border-gray-300 px-4 py-2">Isomatten</td>
@@ -592,7 +592,7 @@ export default async function NachhaltigkeitPage() {
           </p>
           <p className="mb-4">
             Viele Camper entdecken gerade neu, wie schön die eigene Region ist. 
-            „Micro-Adventures" – kurze, lokale Ausflüge – sind umweltfreundlich 
+            „Micro-Adventures&quot; – kurze, lokale Ausflüge – sind umweltfreundlich
             und oft genauso erholsam wie weite Reisen.
           </p>
 
@@ -742,7 +742,7 @@ export default async function NachhaltigkeitPage() {
               Was sind PFC-freie Imprägnierungen und warum sind sie wichtig?
             </summary>
             <p className="mt-3 text-gray-700 leading-relaxed">
-              PFC (perfluorierte Chemikalien) sind sogenannte „ewige Chemikalien" – sie 
+              PFC (perfluorierte Chemikalien) sind sogenannte „ewige Chemikalien&quot; – sie
               zersetzen sich nicht in der Natur und reichern sich im Körper an. Sie wurden 
               lange Zeit zur Imprägnierung von Outdoor-Bekleidung und Zelten verwendet. 
               Mittlerweile gibt es PFC-freie Alternativen, die ebenfalls wasserabweisend 
@@ -799,7 +799,7 @@ export default async function NachhaltigkeitPage() {
         }}
       />
           <CategoryPosts categorySlug="nachhaltigkeit" />
-        </main>
+        </div>
         <PillarSidebar currentCategory="nachhaltigkeit" />
       </div>
     </div>

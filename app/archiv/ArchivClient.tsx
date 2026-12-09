@@ -1,13 +1,13 @@
 'use client';
 
 import { useState, useMemo } from 'react';
-import { Post } from '@/lib/posts';
-import { Category } from '@/lib/categories';
+import type { PostSummary } from '@/lib/posts';
+import type { Category } from '@/lib/categories';
 import ArticleCard from '@/components/ArticleCard';
 import Breadcrumbs from '@/components/Breadcrumbs';
 
 interface ArchivClientProps {
-  posts: Post[];
+  posts: PostSummary[];
   categories: Category[];
 }
 
@@ -30,7 +30,7 @@ export default function ArchivClient({ posts, categories }: ArchivClientProps) {
     }
 
     if (searchQuery.trim()) {
-      const query = searchQuery.toLowerCase();
+      const query = searchQuery.trim().toLowerCase();
       result = result.filter(
         (post) =>
           post.title.toLowerCase().includes(query) ||
@@ -87,8 +87,7 @@ export default function ArchivClient({ posts, categories }: ArchivClientProps) {
             Artikel-Archiv
           </h1>
           <p className="text-lg text-gray-600 max-w-2xl">
-            Durchsuche alle {posts.length} Camping-Guides, Tipps und Inspirationen. 
-            Finde genau das, was du sucht.
+            Durchsuche alle {posts.length} Camping-Ratgeber und Tipps.
           </p>
         </header>
 
@@ -106,28 +105,21 @@ export default function ArchivClient({ posts, categories }: ArchivClientProps) {
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
               </svg>
               <input
-                type="text"
-                placeholder="Artikel suchen..."
+                id="artikelsuche"
+                type="search"
+                aria-label="Artikel suchen"
+                placeholder="Artikel suchen …"
                 value={searchQuery}
                 onChange={(e) => handleSearchChange(e.target.value)}
-                className="w-full pl-11 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--color-pine)]/20 focus:border-[var(--color-pine)] transition-all"
+                className="w-full scroll-mt-32 pl-11 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--color-pine)]/20 focus:border-[var(--color-pine)] transition-all"
               />
-              {searchQuery && (
-                <button
-                  onClick={() => handleSearchChange('')}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
-                >
-                  <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                  </svg>
-                </button>
-              )}
             </div>
 
             {/* Sort */}
             <div className="flex items-center gap-2">
               <span className="text-sm text-gray-500 hidden sm:inline">Sortierung:</span>
               <select
+                aria-label="Sortierung"
                 value={sortBy}
                 onChange={(e) => handleSortChange(e.target.value as SortOption)}
                 className="px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[var(--color-pine)]/20 focus:border-[var(--color-pine)] cursor-pointer"
@@ -170,7 +162,7 @@ export default function ArchivClient({ posts, categories }: ArchivClientProps) {
           </div>
 
           {/* Results Count */}
-          <div className="mt-4 text-sm text-gray-500">
+          <div className="mt-4 text-sm text-gray-500" aria-live="polite">
             {filteredPosts.length} {filteredPosts.length === 1 ? 'Artikel' : 'Artikel'} gefunden
             {selectedCategory !== 'all' && (
               <span className="ml-2">
@@ -179,7 +171,7 @@ export default function ArchivClient({ posts, categories }: ArchivClientProps) {
             )}
             {searchQuery && (
               <span className="ml-2">
-                · Suche: <strong>„{searchQuery}"</strong>
+                · Suche: <strong>„{searchQuery}“</strong>
               </span>
             )}
           </div>
