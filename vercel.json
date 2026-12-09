@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/blog/",
+      "destination": "/archiv/",
+      "permanent": true
+    },
+    {
       "source": "/blog/outdoor-bett/",
       "destination": "/kategorien/zelte-schlafen/outdoor-bett/",
       "permanent": true
@@ -9,6 +14,156 @@
     {
       "source": "/blog/outdoor-spiele/",
       "destination": "/kategorien/camping-familie/outdoor-spiele/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/airlineschiene-camper/",
+      "destination": "/kategorien/ausruestung-gear/airlineschiene-camper/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/albanien-camper-mieten/",
+      "destination": "/kategorien/campingplaetze/albanien-camper-mieten/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/berlingo-als-camper/",
+      "destination": "/kategorien/vanlife-camper/berlingo-als-camper/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camper-ausbau-ideen/",
+      "destination": "/kategorien/vanlife-camper/camper-ausbau-ideen/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camper-ausstellfenster/",
+      "destination": "/kategorien/vanlife-camper/camper-ausstellfenster/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-combo-set/",
+      "destination": "/kategorien/ausruestung-gear/camping-combo-set/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-im-pkw/",
+      "destination": "/kategorien/vanlife-camper/camping-im-pkw/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-in-norwegen-fuer-anfaenger/",
+      "destination": "/kategorien/campingplaetze/camping-in-norwegen-fuer-anfaenger/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-korsika-mit-kindern/",
+      "destination": "/kategorien/camping-familie/camping-korsika-mit-kindern/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-kueche-ausstattung/",
+      "destination": "/kategorien/camping-kueche/camping-kueche-ausstattung/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-mit-hund-holland-meer/",
+      "destination": "/kategorien/camping-familie/camping-mit-hund-holland-meer/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-niederlande-5-sterne/",
+      "destination": "/kategorien/campingplaetze/camping-niederlande-5-sterne/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-rezepte-familie/",
+      "destination": "/kategorien/camping-kueche/camping-rezepte-familie/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/camping-zelt-luxus/",
+      "destination": "/kategorien/zelte-schlafen/camping-zelt-luxus/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/deko-camper/",
+      "destination": "/kategorien/vanlife-camper/deko-camper/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/enduro-wandern/",
+      "destination": "/kategorien/sonstiges/enduro-wandern/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/gemeinsam-wandern-berlin/",
+      "destination": "/kategorien/sonstiges/gemeinsam-wandern-berlin/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/geschenkideen-fuer-camper/",
+      "destination": "/kategorien/geschenke-inspiration/geschenkideen-fuer-camper/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/holland-camping-schwimmbad/",
+      "destination": "/kategorien/campingplaetze/holland-camping-schwimmbad/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/kleinster-camper-mit-wc-und-dusche/",
+      "destination": "/kategorien/vanlife-camper/kleinster-camper-mit-wc-und-dusche/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/lofoten-wandern/",
+      "destination": "/kategorien/sonstiges/lofoten-wandern/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/mit-hund-campen/",
+      "destination": "/kategorien/camping-familie/mit-hund-campen/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/outdoor-bett/",
+      "destination": "/kategorien/zelte-schlafen/outdoor-bett/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/outdoor-spiele/",
+      "destination": "/kategorien/camping-familie/outdoor-spiele/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/sardinien-mit-kindern-camping/",
+      "destination": "/kategorien/camping-familie/sardinien-mit-kindern-camping/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/schlauchboot-fuers-angeln/",
+      "destination": "/kategorien/ausruestung-gear/schlauchboot-fuers-angeln/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/single-wandern-harz/",
+      "destination": "/kategorien/sonstiges/single-wandern-harz/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/sprueche-fuer-camper/",
+      "destination": "/kategorien/geschenke-inspiration/sprueche-fuer-camper/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/top-10-geschenke-fuer-camper/",
+      "destination": "/kategorien/geschenke-inspiration/top-10-geschenke-fuer-camper/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/vogesen-wandern/",
+      "destination": "/kategorien/sonstiges/vogesen-wandern/",
       "permanent": true
     }
   ]
