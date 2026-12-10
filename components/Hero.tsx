@@ -20,7 +20,7 @@ export default function Hero({
   return (
     <div
       className={`relative w-full ${
-        fullHeight ? 'h-[100vh]' : 'h-[60vh] md:h-[70vh]'
+        fullHeight ? 'h-[100vh]' : 'min-h-[64svh] md:min-h-[70svh]'
       } flex items-center justify-center overflow-hidden grain-overlay`}
     >
       {/* Background Image */}
@@ -33,28 +33,28 @@ export default function Hero({
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 pt-24 pb-7 sm:px-6 sm:pt-28 sm:pb-10 lg:px-8 text-center">
         {/* Main Heading - Dramatic Typography */}
-        <h1 className="text-display-xl text-white mb-8 animate-fade-in-up">
+        <h1 className="text-display-xl text-white mb-6 sm:mb-8 animate-fade-in-up">
           {title}
         </h1>
 
         {/* Decorative Line */}
-        <div className="w-24 h-1 bg-gradient-to-r from-transparent via-amber to-transparent mx-auto mb-8 animate-fade-in-up animate-delay-200"></div>
+        <div className="w-24 h-1 bg-gradient-to-r from-transparent via-amber to-transparent mx-auto mb-6 sm:mb-8 animate-fade-in-up animate-delay-200"></div>
 
         {/* Subheading - Editorial Serif */}
-        <p className="text-xl sm:text-2xl md:text-3xl text-white/95 mb-12 max-w-4xl mx-auto leading-relaxed animate-fade-in-up animate-delay-300">
+        <p className="text-lg sm:text-2xl md:text-3xl text-white/95 mb-6 sm:mb-8 max-w-4xl mx-auto leading-relaxed animate-fade-in-up animate-delay-300">
           {subtitle}
         </p>
 
         {/* CTA Button - Amber Accent */}
         <Link
           href={ctaLink}
-          className="inline-flex items-center gap-3 px-10 py-5 bg-amber hover:bg-amber-dark text-forest-deep font-bold text-lg rounded-sm shadow-2xl transition-all duration-300 hover:scale-105 animate-fade-in-up animate-delay-400"
+          className="inline-flex items-center gap-3 px-5 py-4 sm:px-10 sm:py-5 bg-amber hover:bg-amber-dark text-forest-deep font-bold text-base sm:text-lg rounded-sm shadow-2xl transition-all duration-300 hover:scale-105 animate-fade-in-up animate-delay-400"
         >
           {ctaText}
           <svg
-            className="w-5 h-5"
+            className="w-5 h-5 shrink-0"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"

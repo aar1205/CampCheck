@@ -30,7 +30,7 @@ export default async function Home() {
         subtitle="Plane deinen Campingurlaub mit Checklisten zum Abhaken und Ratgebern zu Zelten, Ausrüstung und Camping mit Kindern."
         ctaText="Camping-Packlisten öffnen"
         ctaLink="/checklisten/"
-        fullHeight
+        fullHeight={false}
       />
 
       {/* Featured/Latest Articles Section - Modern Redesign */}
