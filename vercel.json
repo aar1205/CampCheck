@@ -17,6 +17,11 @@
       "permanent": true
     },
     {
+      "source": "/blog/camping-in-norwegen-fuer-anfaenger/",
+      "destination": "/kategorien/campingplaetze/camping-in-norwegen-fuer-anfaenger/",
+      "permanent": true
+    },
+    {
       "source": "/archiv/airlineschiene-camper/",
       "destination": "/kategorien/ausruestung-gear/airlineschiene-camper/",
       "permanent": true
