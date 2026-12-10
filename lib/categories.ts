@@ -10,84 +10,84 @@ export const categories: Category[] = [
   {
     slug: 'camping-grundlagen',
     name: 'Camping-Grundlagen',
-    description: 'Alles für den perfekten Einstieg ins Camping',
+    description: 'Die erste Zeltnacht planen, das Zelt aufbauen und die Packliste vorbereiten.',
     icon: 'Tent',
     emoji: '⛺'
   },
   {
     slug: 'geschenke-inspiration',
     name: 'Geschenke & Inspiration',
-    description: 'Die besten Geschenkideen für Camper und Outdoor-Fans',
+    description: 'Geschenkideen für Zeltcamper und Vanlife-Fans sowie Sprüche für persönliche Karten.',
     icon: 'Gift',
     emoji: '🎁'
   },
   {
     slug: 'vanlife-camper',
     name: 'Vanlife & Camper',
-    description: 'Tipps für Campervans, Vanlife und mobile Abenteuer',
+    description: 'Fahrzeug, Grundriss und Beladung für den eigenen Camper planen.',
     icon: 'Car',
     emoji: '🚐'
   },
   {
     slug: 'nachhaltigkeit',
     name: 'Nachhaltig Campen',
-    description: 'Umweltfreundliches Camping, Leave No Trace und Öko-Tipps',
+    description: 'Ausrüstung weiterverwenden, Abfälle vermeiden und den Platz sauber hinterlassen.',
     icon: 'Leaf',
     emoji: '🌿'
   },
   {
     slug: 'sicherheit-gesundheit',
     name: 'Sicherheit & Gesundheit',
-    description: 'Erste Hilfe, Sicherheitstipps und Gesundheit unterwegs',
+    description: 'Amtliche Wetterwarnungen, Notruf und Sicherheit am Zeltplatz.',
     icon: 'Shield',
     emoji: '🛡️'
   },
   {
     slug: 'ausruestung-gear',
-    name: 'Ausrüstung & Gear',
-    description: 'Die beste Ausrüstung für dein Camping-Abenteuer',
+    name: 'Camping-Ausrüstung',
+    description: 'Grundausstattung für Zelturlaub, Trekking und Touren im Camper.',
     icon: 'Backpack',
     emoji: '🎒'
   },
   {
     slug: 'zelte-schlafen',
     name: 'Zelte & Schlafen',
-    description: 'Alles rund um Zelte, Schlafsäcke und erholsamen Schlaf',
+    description: 'Zeltformen, Schlafsäcke, Isomatten und Campingbetten vergleichen.',
     icon: 'Moon',
     emoji: '🌙'
   },
   {
     slug: 'camping-kueche',
     name: 'Camping-Küche',
-    description: 'Leckere Rezepte und Kochtipps für draußen',
+    description: 'Kocher, Kochgeschirr und einfache Mahlzeiten für unterwegs.',
     icon: 'Flame',
     emoji: '🔥'
   },
   {
     slug: 'camping-familie',
     name: 'Camping mit Familie',
-    description: 'Tipps und Tricks für unvergessliche Familien-Campingurlaube',
+    description: 'Familienfreundliche Plätze finden, passend packen und Spiele für unterwegs auswählen.',
     icon: 'Users',
     emoji: '👨‍👩‍👧‍👦'
   },
   {
     slug: 'wildcamping',
     name: 'Wildcamping',
-    description: 'Abenteuer abseits der Campingplätze - Tipps und rechtliche Infos',
+    description: 'Trekkingplätze finden und die Regeln für Übernachtungen in der Natur prüfen.',
     icon: 'TreePine',
     emoji: '🌲'
   },
   {
     slug: 'campingplaetze',
     name: 'Campingplätze',
-    description: 'Die schönsten Campingplätze in Deutschland und Europa',
+    description: 'Stellplätze, Ausstattung und Buchung vergleichen. Dazu Reiseideen für Europa.',
     icon: 'MapPin',
     emoji: '📍'
   },
   {
     slug: 'sonstiges',
-    name: 'Sonstiges',
-    description: 'Verschiedene Camping-Themen, Tipps und Inspiration',
+    name: 'Outdoor-Aktivitäten',
+    description: 'Wandertouren, Ausflüge und Outdoor-Spiele für den Campingurlaub.',
     icon: 'Sparkles',
     emoji: '✨'
   }

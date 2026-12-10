@@ -19,14 +19,16 @@ export interface Post {
   };
   publishedAt: string;
   updatedAt?: string;
-  image: string;
+  image?: string;
+  imageAlt?: string;
+  imageCaption?: string;
   readingTime: number;
   featured?: boolean;
   tags?: string[];
 }
 
 export type PostSummary = Pick<Post,
-  'slug' | 'title' | 'excerpt' | 'category' | 'author' | 'publishedAt' | 'image' | 'readingTime' | 'tags'
+  'slug' | 'title' | 'excerpt' | 'category' | 'author' | 'publishedAt' | 'image' | 'imageAlt' | 'readingTime' | 'tags'
 >;
 
 const postsDirectory = path.join(process.cwd(), 'content/posts');
@@ -73,7 +75,9 @@ export async function getAllPosts(): Promise<Post[]> {
           author,
           publishedAt: data.date || new Date().toISOString(),
           updatedAt: data.updatedAt,
-          image: data.image || '/icon.svg',
+          image: data.image || undefined,
+          imageAlt: data.imageAlt || undefined,
+          imageCaption: data.imageCaption || undefined,
           readingTime: data.readingTime || calculateReadingTime(content),
           featured: data.featured || false,
           tags: data.tags || [],
@@ -90,8 +94,8 @@ export async function getAllPosts(): Promise<Post[]> {
 
 export async function getPostSummaries(): Promise<PostSummary[]> {
   const posts = await getAllPosts();
-  return posts.map(({ slug, title, excerpt, category, author, publishedAt, image, readingTime, tags }) => ({
-    slug, title, excerpt, category, author, publishedAt, image, readingTime, tags,
+  return posts.map(({ slug, title, excerpt, category, author, publishedAt, image, imageAlt, readingTime, tags }) => ({
+    slug, title, excerpt, category, author, publishedAt, image, imageAlt, readingTime, tags,
   }));
 }
 

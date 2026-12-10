@@ -83,42 +83,44 @@ export default function ArticleCard({ post, variant = 'default' }: ArticleCardPr
       `}
     >
       <div className={cardClasses[variant]}>
-        {/* Image Section */}
-        <div className={imageContainerClasses[variant]}>
-          <Link href={`/kategorien/${post.category}/${post.slug}`}>
-            <Image
-              src={post.image}
-              alt={post.title}
-              fill
-              sizes={
-                variant === 'featured'
-                  ? "(max-width: 768px) 100vw, 50vw"
-                  : variant === 'compact'
-                  ? "128px"
-                  : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-              }
-              className="object-cover hover:scale-105 transition-transform duration-500"
-            />
-          </Link>
-
-          {/* Category Badge - positioned on image */}
-          {category && variant !== 'compact' && (
-            <Link
-              href={`/kategorien/${post.category}`}
-              className={`
-                absolute top-4 left-4 px-4 py-2 rounded-sm text-white text-sm font-bold  uppercase tracking-wide
-                ${getCategoryColor(post.category)} hover:opacity-90 transition-opacity shadow-lg
-              `}
-            >
-              <CategoryIcon name={category.icon} size={16} className="inline-block mr-1" /> {category.name}
+        {/* Image section */}
+        {post.image && (
+          <div className={imageContainerClasses[variant]}>
+            <Link href={`/kategorien/${post.category}/${post.slug}`}>
+              <Image
+                src={post.image}
+                alt={post.imageAlt ?? post.title}
+                fill
+                sizes={
+                  variant === 'featured'
+                    ? "(max-width: 768px) 100vw, 50vw"
+                    : variant === 'compact'
+                    ? "128px"
+                    : "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                }
+                className="object-cover hover:scale-105 transition-transform duration-500"
+              />
             </Link>
-          )}
-        </div>
+
+            {/* Category Badge - positioned on image */}
+            {category && variant !== 'compact' && (
+              <Link
+                href={`/kategorien/${post.category}`}
+                className={`
+                  absolute top-4 left-4 px-4 py-2 rounded-sm text-white text-sm font-bold  uppercase tracking-wide
+                  ${getCategoryColor(post.category)} hover:opacity-90 transition-opacity shadow-lg
+                `}
+              >
+                <CategoryIcon name={category.icon} size={16} className="inline-block mr-1" /> {category.name}
+              </Link>
+            )}
+          </div>
+        )}
 
         {/* Content Section */}
         <div className={contentClasses[variant]}>
-          {/* Category Badge for compact variant */}
-          {category && variant === 'compact' && (
+          {/* Category badge when it is not shown on the image */}
+          {category && (variant === 'compact' || !post.image) && (
             <Link
               href={`/kategorien/${post.category}`}
               className={`

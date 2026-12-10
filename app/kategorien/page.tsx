@@ -1,78 +1,52 @@
-import { Metadata } from 'next';
-import { getAllCategories } from '@/lib/categories';
-import { getAllPosts } from '@/lib/posts';
-import CategoryCard from '@/components/CategoryCard';
+import type { Metadata } from 'next';
+import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import CategoryIcon from '@/components/CategoryIcon';
+import { getAllCategories } from '@/lib/categories';
+
+const title = 'Camping-Ratgeber nach Thema';
+const description = 'Finde Camping-Ratgeber zu Packlisten, Zelten, Ausrüstung, Kochen, Familie, Campingplätzen und weiteren Themen.';
 
 export const metadata: Metadata = {
+  title,
+  description,
   alternates: { canonical: '/kategorien/' },
-  title: 'Kategorien',
-  description: 'Entdecke unsere Camping-Kategorien: Von Camping-Grundlagen über Ausrüstung und Zelte bis zu Camping-Küche, Familie, Wildcamping und den schönsten Campingplätzen.',
+  openGraph: { title, description, url: '/kategorien/', type: 'website' },
 };
 
-export default async function KategorienPage() {
+export default function KategorienPage() {
   const categories = getAllCategories();
-  const allPosts = await getAllPosts();
-
-  // Calculate article count for each category
-  const categoriesWithCount = categories.map((category) => ({
-    category,
-    articleCount: allPosts.filter((post) => post.category === category.slug).length,
-  }));
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-green-50 to-white pt-24">
-      <div className="container mx-auto px-4 py-8 max-w-7xl">
-        {/* Breadcrumbs */}
-        <Breadcrumbs
-          items={[
-            { name: 'Home', href: '/' },
-            { name: 'Kategorien' }
-          ]}
-        />
-
-        {/* Page Header */}
-        <header className="mb-12 mt-6">
-          <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
-            Kategorien
+    <div className="bg-white pt-20 pb-16 sm:pt-24">
+      <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+        <Breadcrumbs items={[{ name: 'Startseite', href: '/' }, { name: 'Kategorien' }]} />
+        <header className="max-w-3xl pt-4 pb-6 sm:pt-8 sm:pb-10">
+          <h1 className="text-3xl font-extrabold tracking-tight text-forest-deep sm:text-5xl">
+            Camping-Ratgeber nach Thema
           </h1>
-          <p className="text-lg text-gray-600 max-w-3xl">
-            Entdecke unsere Camping-Kategorien und finde genau die Artikel, die dich interessieren.
-            Von Tipps für Einsteiger über Ausrüstung bis zu Campingplätzen –
-            hier findest du alle Themen übersichtlich sortiert.
+          <p className="mt-3 leading-relaxed text-gray-700 sm:mt-4 sm:text-lg">
+            Plane deine erste Zeltnacht, stell die Ausrüstung zusammen oder finde Ideen für den nächsten Campingurlaub.
           </p>
         </header>
-
-        {/* Category Count */}
-        <div className="mb-8 text-gray-600">
-          <p className="text-sm">
-            {categories.length} {categories.length === 1 ? 'Kategorie' : 'Kategorien'} verfügbar
-          </p>
-        </div>
-
-        {/* Category Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {categoriesWithCount.map(({ category, articleCount }) => (
-            <CategoryCard
-              key={category.slug}
-              category={category}
-              articleCount={articleCount}
-            />
+        <ul className="grid gap-3 sm:grid-cols-2 sm:gap-4">
+          {categories.map(category => (
+            <li key={category.slug}>
+              <Link
+                href={'/kategorien/' + category.slug + '/'}
+                className="group flex h-full gap-4 rounded-xl border border-forest/15 p-4 transition hover:border-pine/50 hover:bg-beige/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine sm:p-5"
+              >
+                <span className="mt-1 shrink-0 text-forest" aria-hidden="true">
+                  <CategoryIcon name={category.icon} size={24} />
+                </span>
+                <div>
+                  <h2 className="text-lg font-bold text-forest-deep group-hover:underline">{category.name}</h2>
+                  <p className="mt-1 text-sm leading-relaxed text-gray-700">{category.description}</p>
+                </div>
+              </Link>
+            </li>
           ))}
-        </div>
-
-        {/* Empty State (if no categories) */}
-        {categories.length === 0 && (
-          <div className="text-center py-12">
-            <div className="text-6xl mb-4">📂</div>
-            <h2 className="text-2xl font-bold text-gray-900 mb-2">
-              Keine Kategorien gefunden
-            </h2>
-            <p className="text-gray-600">
-              Es wurden noch keine Kategorien erstellt.
-            </p>
-          </div>
-        )}
+        </ul>
       </div>
     </div>
   );
