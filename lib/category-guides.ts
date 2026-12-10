@@ -1,3 +1,12 @@
+import type { PostSummary } from './posts';
+
+export type ResolvedGuideLink = {
+  title: string;
+  href: string;
+  topic: string;
+  description: string;
+};
+
 type Link = {
   title: string;
   href: string;
@@ -5,7 +14,7 @@ type Link = {
 
 type GuideLink =
   | { topic: string; slug: string; description?: string }
-  | (Link & { topic: string; description: string });
+  | ResolvedGuideLink;
 
 type Advice = {
   heading: string;
@@ -427,3 +436,21 @@ export const categoryGuides: Record<string, CategoryGuide> = {
     ],
   },
 };
+
+export function resolveGuideLinks(guides: GuideLink[], posts: PostSummary[]): ResolvedGuideLink[] {
+  const postsBySlug = new Map(posts.map(post => [post.slug, post]));
+
+  return guides.map(guide => {
+    if ('href' in guide) return guide;
+
+    const post = postsBySlug.get(guide.slug);
+    if (!post) throw new Error('Missing guide article: ' + guide.slug);
+
+    return {
+      topic: guide.topic,
+      href: '/kategorien/' + post.category + '/' + post.slug + '/',
+      title: post.title,
+      description: guide.description ?? post.excerpt,
+    };
+  });
+}

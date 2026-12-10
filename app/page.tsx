@@ -1,10 +1,11 @@
 import Hero from '@/components/Hero';
-import ArticleCard from '@/components/ArticleCard';
+import GuideList from '@/components/GuideList';
 import CategoryCarousel from '@/components/CategoryCarousel';
 import AnimatedArchiveCard from '@/components/AnimatedArchiveCard';
 import type { Metadata } from 'next';
 import { getPostSummaries } from '@/lib/posts';
 import { getAllCategories } from '@/lib/categories';
+import { categoryGuides, resolveGuideLinks } from '@/lib/category-guides';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -19,12 +20,11 @@ export default async function Home() {
     return counts;
   }, {});
 
-  // Get latest 6 posts for the "Neueste Artikel" section
-  const latestPosts = allPosts.slice(0, 6);
+  const starterGuide = categoryGuides['camping-grundlagen'];
+  const starterLinks = resolveGuideLinks(starterGuide.guides, allPosts);
 
   return (
     <>
-      {/* Hero Section - Full Height */}
       <Hero
         title="Camping-Tipps und Packlisten"
         subtitle="Plane deinen Campingurlaub mit Checklisten zum Abhaken und Ratgebern zu Zelten, Ausrüstung und Camping mit Kindern."
@@ -33,83 +33,18 @@ export default async function Home() {
         fullHeight={false}
       />
 
-      {/* Featured/Latest Articles Section - Modern Redesign */}
-      <section className="py-20 bg-gradient-to-b from-white via-gray-50/50 to-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          {/* Modern Header with Animation */}
-          <div className="flex flex-col md:flex-row md:items-end md:justify-between mb-16 gap-6">
-            <div className="max-w-2xl">
-              {/* Badge */}
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-[var(--color-pine)]/10 rounded-full mb-6">
-                <span className="w-2 h-2 bg-[var(--color-pine)] rounded-full animate-pulse"></span>
-                <span className="text-[var(--color-pine)] text-sm font-semibold uppercase tracking-wider">
-                  Frisch vom Lagerfeuer
-                </span>
-              </div>
-              
-              {/* Main Title */}
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-4 leading-tight">
-                Artikel
-                <span className="relative inline-block ml-3">
-                  <span className="relative z-10 text-[var(--color-pine)]">entdecken</span>
-                  <svg className="absolute -bottom-2 left-0 w-full h-3 text-[var(--color-amber)] -z-0" viewBox="0 0 200 9" fill="none">
-                    <path d="M2.00025 6.99997C25.7501 9.49997 106.25 9.49997 198.001 2.99997" stroke="currentColor" strokeWidth="3" strokeLinecap="round"/>
-                  </svg>
-                </span>
-              </h2>
-              
-              {/* Subtitle */}
-              <p className="text-xl text-gray-600 leading-relaxed">
-                Entdecke unsere neuesten Camping-Ratgeber, Ausrüstungstipps und Ideen für unterwegs.
-                Von Anfänger-Tipps bis zum Profi-Know-how.
-              </p>
-            </div>
-            
-            {/* Modern CTA Button */}
-            <Link
-              href="/archiv"
-              className="group inline-flex items-center gap-3 px-8 py-4 bg-gray-900 hover:bg-[var(--color-pine)] text-white font-semibold rounded-2xl shadow-xl transition-all duration-500 hover:shadow-2xl hover:-translate-y-1 flex-shrink-0"
-            >
-              <span>Alle Artikel</span>
-              <svg 
-                className="w-5 h-5 transition-transform duration-300 group-hover:translate-x-1" 
-                fill="none" 
-                stroke="currentColor" 
-                viewBox="0 0 24 24"
-              >
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </Link>
-          </div>
-
-          {/* Articles Grid with improved spacing */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
-            {latestPosts.map((post, index) => (
-              <div 
-                key={post.slug}
-                className="opacity-0 animate-fade-in-up"
-                style={{ animationDelay: `${index * 100}ms`, animationFillMode: 'forwards' }}
-              >
-                <ArticleCard post={post} />
-              </div>
-            ))}
-          </div>
-
-          {/* Bottom CTA - Alternative Style */}
-          <div className="mt-16 text-center">
-            <div className="inline-flex flex-col sm:flex-row items-center gap-4 p-6 bg-white rounded-2xl shadow-lg border border-gray-100">
-              <span className="text-gray-600">Noch nicht gefunden, was du suchst?</span>
-              <Link
-                href="/archiv"
-                className="inline-flex items-center gap-2 px-6 py-3 bg-[var(--color-beige)] hover:bg-[var(--color-amber)] text-[var(--color-forest)] font-semibold rounded-xl transition-all duration-300"
-              >
-                <span>Alle Artikel durchsuchen</span>
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-                </svg>
-              </Link>
-            </div>
-          </div>
+      <section className="bg-white py-10 md:py-14" aria-labelledby="startplan">
+        <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <h2 id="startplan" className="mb-5 text-3xl font-bold tracking-tight text-forest-deep sm:text-4xl">
+            {starterGuide.guideHeading}
+          </h2>
+          <GuideList guides={starterLinks} />
+          <Link
+            href="/kategorien/camping-grundlagen/"
+            className="mt-5 inline-block font-semibold text-forest underline underline-offset-4 hover:text-forest-deep"
+          >
+            Alle Tipps für Camping-Anfänger
+          </Link>
         </div>
       </section>
 

@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import GuideList from '@/components/GuideList';
 import { getAllCategories, getCategoryBySlug } from '@/lib/categories';
-import { categoryGuides } from '@/lib/category-guides';
+import { categoryGuides, resolveGuideLinks } from '@/lib/category-guides';
 import { getPostSummaries } from '@/lib/posts';
 import { pageUrl } from '@/lib/site';
 
@@ -44,24 +45,8 @@ export default async function CategoryPage({ params }: Props) {
   const { category: slug } = await params;
   const { category, guide } = getCategoryGuide(slug);
   const posts = await getPostSummaries();
-  const postsBySlug = new Map(posts.map(post => [post.slug, post]));
-  const featuredSlugs = new Set<string>();
-
-  const guides = guide.guides.map(item => {
-    if ('href' in item) return item;
-
-    const post = postsBySlug.get(item.slug);
-    if (!post) throw new Error('Missing article "' + item.slug + '" on category page "' + slug + '"');
-
-    featuredSlugs.add(post.slug);
-    return {
-      topic: item.topic,
-      href: '/kategorien/' + post.category + '/' + post.slug + '/',
-      title: post.title,
-      description: item.description ?? post.excerpt,
-    };
-  });
-
+  const guides = resolveGuideLinks(guide.guides, posts);
+  const featuredSlugs = new Set(guide.guides.flatMap(item => 'slug' in item ? [item.slug] : []));
   const otherPosts = posts.filter(post => post.category === slug && !featuredSlugs.has(post.slug));
   const { advice, comparison, cta } = guide;
 
@@ -93,24 +78,7 @@ export default async function CategoryPage({ params }: Props) {
           <h2 id="ratgeber" className="mb-4 text-2xl font-bold text-forest-deep sm:text-3xl">
             {guide.guideHeading}
           </h2>
-          <ul className="space-y-3">
-            {guides.map(item => (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className="group grid gap-2 rounded-xl border border-forest/15 p-4 transition hover:border-pine/50 hover:bg-beige/30 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pine sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-4 sm:p-5"
-                >
-                  <span className="text-sm font-semibold text-forest">{item.topic}</span>
-                  <div>
-                    <h3 className="text-lg font-bold text-forest-deep group-hover:underline">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1 text-sm leading-relaxed text-gray-700">{item.description}</p>
-                  </div>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <GuideList guides={guides} />
         </section>
 
         {comparison && (
