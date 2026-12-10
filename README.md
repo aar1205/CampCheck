@@ -1,25 +1,28 @@
 # CampCheck
 
 Ein Camping-Ratgeber mit Artikeln, Themenseiten und Packlisten. Next.js exportiert die
-Website als statische Dateien nach \`out/\`. Die veröffentlichte Website läuft auf Vercel.
+Website als statische Dateien nach `out/`. Die veröffentlichte Website läuft auf Vercel.
 
 ## Lokal starten
 
 Unter WSL (Ubuntu) im Projektordner mit Node.js 24:
 
-\`\`\`sh
+```sh
 npm ci
 npm run dev
-\`\`\`
+```
 
-Die Vorschau öffnet sich unter http://localhost:3000. \`npm run build\` baut die statische
-Version für die Veröffentlichung. Beiträge stehen als Markdown in \`content/posts/\`.
+Die Vorschau öffnet sich unter http://localhost:3000. `npm run build` baut die statische
+Version für die Veröffentlichung. Beiträge stehen als Markdown in `content/posts/`.
 Den Dateinamen oder die Kategorie bestehender Beiträge nur ändern, wenn die alte URL
-weitergeleitet wird.
+weitergeleitet wird. Die Reihenfolge der Einstiegs-Ratgeber steht in
+`components/StarterGuides.tsx`. Für ein eigenes Titelbild die Datei unter `public/images/`
+ablegen und im Beitrag `image`, `imageAlt` und bei Bedarf `imageCaption` ergänzen.
+Titelbilder sind optional.
 
 ## Betreiberangaben ergänzen
 
-Die Angaben stehen zentral in \`lib/site-details.ts\`. Die Felder für Betreiber,
+Die Angaben stehen zentral in `lib/site-details.ts`. Die Felder für Betreiber,
 Kontaktadresse, redaktionellen Namen und Datenschutzhinweise sind zur Vorbereitung leer.
 Die Kontaktseite zeigt bei hinterlegter Adresse einen E-Mail-Link. Die leeren Seiten für
 Kontakt, Impressum und Datenschutz bleiben in der Vorschau über ihre direkten URLs

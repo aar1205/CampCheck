@@ -11,7 +11,7 @@ try {
 
   const response = await page.goto(url, { waitUntil: 'domcontentloaded' });
   if (!response?.ok()) throw new Error('Startseite antwortet mit HTTP ' + response?.status());
-  await page.getByRole('heading', { level: 1, name: 'Camping-Tipps und Packlisten' }).waitFor();
+  await page.getByRole('heading', { level: 1, name: 'Camping für Anfänger' }).waitFor();
   if (screenshot) await page.screenshot({ path: screenshot, fullPage: true });
   if (errors.length) throw new Error(errors.join('\n'));
 

@@ -6,6 +6,7 @@ interface HeroProps {
   backgroundImage?: string;
   ctaText?: string;
   ctaLink?: string;
+  secondaryCta?: { label: string; href: string };
   fullHeight?: boolean;
 }
 
@@ -15,12 +16,13 @@ export default function Hero({
   backgroundImage = 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=2000&q=80',
   ctaText = 'Alle Artikel entdecken',
   ctaLink = '/archiv/',
+  secondaryCta,
   fullHeight = true,
 }: HeroProps) {
   return (
     <div
       className={`relative w-full ${
-        fullHeight ? 'h-[100vh]' : 'h-[60vh] md:h-[70vh]'
+        fullHeight ? 'min-h-[100svh]' : 'min-h-[64svh] md:min-h-[70svh]'
       } flex items-center justify-center overflow-hidden grain-overlay`}
     >
       {/* Background Image */}
@@ -33,7 +35,7 @@ export default function Hero({
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div className="relative z-10 max-w-6xl mx-auto px-4 pt-28 pb-10 sm:px-6 lg:px-8 text-center">
         {/* Main Heading - Dramatic Typography */}
         <h1 className="text-display-xl text-white mb-8 animate-fade-in-up">
           {title}
@@ -43,30 +45,40 @@ export default function Hero({
         <div className="w-24 h-1 bg-gradient-to-r from-transparent via-amber to-transparent mx-auto mb-8 animate-fade-in-up animate-delay-200"></div>
 
         {/* Subheading - Editorial Serif */}
-        <p className="text-xl sm:text-2xl md:text-3xl text-white/95 mb-12 max-w-4xl mx-auto leading-relaxed animate-fade-in-up animate-delay-300">
+        <p className="text-xl sm:text-2xl md:text-3xl text-white/95 mb-8 max-w-4xl mx-auto leading-relaxed animate-fade-in-up animate-delay-300">
           {subtitle}
         </p>
 
-        {/* CTA Button - Amber Accent */}
-        <Link
-          href={ctaLink}
-          className="inline-flex items-center gap-3 px-10 py-5 bg-amber hover:bg-amber-dark text-forest-deep font-bold text-lg rounded-sm shadow-2xl transition-all duration-300 hover:scale-105 animate-fade-in-up animate-delay-400"
-        >
-          {ctaText}
-          <svg
-            className="w-5 h-5"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
+        <div className="flex flex-wrap items-center justify-center gap-4">
+          {/* CTA Button - Amber Accent */}
+          <Link
+            href={ctaLink}
+            className="inline-flex items-center gap-3 px-10 py-5 bg-amber hover:bg-amber-dark text-forest-deep font-bold text-lg rounded-sm shadow-2xl transition-all duration-300 hover:scale-105 animate-fade-in-up animate-delay-400"
           >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2.5}
-              d="M17 8l4 4m0 0l-4 4m4-4H3"
-            />
-          </svg>
-        </Link>
+            {ctaText}
+            <svg
+              className="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2.5}
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+              />
+            </svg>
+          </Link>
+          {secondaryCta && (
+            <Link
+              href={secondaryCta.href}
+              className="rounded-sm border border-white/65 px-6 py-3 font-semibold text-white hover:bg-white/15"
+            >
+              {secondaryCta.label}
+            </Link>
+          )}
+        </div>
       </div>
 
       {/* Scroll Indicator - Minimalist */}

@@ -55,13 +55,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
       authors: post.author ? [post.author.name] : undefined,
-      images: [{ url: post.image }],
+      images: post.image ? [{ url: post.image, alt: post.imageAlt ?? post.title }] : undefined,
     },
     twitter: {
-      card: 'summary_large_image',
+      card: post.image ? 'summary_large_image' : 'summary',
       title,
       description,
-      images: [post.image],
+      images: post.image ? [post.image] : undefined,
     },
   };
 }
@@ -91,7 +91,7 @@ export default async function ArticlePage({ params }: Props) {
     headline: post.title,
     description: post.metaDescription || post.excerpt,
     inLanguage: 'de',
-    image: new URL(post.image, siteUrl).href,
+    image: post.image ? new URL(post.image, siteUrl).href : undefined,
     datePublished: post.publishedAt,
     dateModified: post.updatedAt,
     author: post.author ? {
@@ -180,16 +180,23 @@ export default async function ArticlePage({ params }: Props) {
               </span>
             </div>
 
-            {/* Featured Image */}
-            <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden shadow-xl mb-8">
-              <Image
-                src={post.image}
-                alt={post.title}
-                fill
-                className="object-cover"
-                priority
-              />
-            </div>
+            {post.image && (
+              <figure className="mb-8">
+                <div className="relative w-full aspect-[16/9] rounded-2xl overflow-hidden shadow-xl">
+                  <Image
+                    src={post.image}
+                    alt={post.imageAlt ?? post.title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 896px"
+                    className="object-cover"
+                    priority
+                  />
+                </div>
+                {post.imageCaption && (
+                  <figcaption className="mt-3 text-sm text-gray-600">{post.imageCaption}</figcaption>
+                )}
+              </figure>
+            )}
           </header>
 
           {/* Content */}

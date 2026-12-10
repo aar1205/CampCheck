@@ -27,8 +27,8 @@ const jetbrains = JetBrains_Mono({
   weight: ["400", "500"],
 });
 
-const siteTitle = "CampCheck – Camping-Tipps, Packlisten und Ausrüstung";
-const siteDescription = "Plane deinen nächsten Campingurlaub mit Checklisten zum Abhaken und Ausdrucken sowie Ratgebern zu Zelten, Ausrüstung und Camping mit Kindern.";
+const siteTitle = "CampCheck – Camping für Anfänger und Packlisten";
+const siteDescription = "Plane deine erste Tour mit Camping-Packlisten zum Abhaken und Ratgebern zu Zeltaufbau, Schlafplatz und Campingküche.";
 const shareImage = "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=1200&h=630&q=80";
 
 export const metadata: Metadata = {

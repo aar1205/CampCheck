@@ -165,6 +165,21 @@
       "source": "/archiv/vogesen-wandern/",
       "destination": "/kategorien/sonstiges/vogesen-wandern/",
       "permanent": true
+    },
+    {
+      "source": "/archiv/erstes-campingwochenende/",
+      "destination": "/kategorien/camping-grundlagen/erstes-campingwochenende/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/schlafsack-isomatte/",
+      "destination": "/kategorien/camping-grundlagen/schlafsack-isomatte/",
+      "permanent": true
+    },
+    {
+      "source": "/archiv/zelt-aufbauen/",
+      "destination": "/kategorien/camping-grundlagen/zelt-aufbauen/",
+      "permanent": true
     }
   ]
 }
